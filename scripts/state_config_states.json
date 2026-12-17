@@ -197,7 +197,15 @@
       "idaho-pick4-evening"
     ],
     "routedCourierPlatform": "none",
-    "schemaVersion": 1
+    "schemaVersion": 1,
+    "gameOverrides": {
+      "powerball": {
+        "pickRule": {
+          "price": 3,
+          "priceIncludes": "Power Play"
+        }
+      }
+    }
   },
   "IL": {
     "folder": "illinois",
@@ -340,7 +348,27 @@
       "tri-state-megabucks-plus"
     ],
     "routedCourierPlatform": "none",
-    "schemaVersion": 1
+    "schemaVersion": 1,
+    "gameOverrides": {
+      "tri-state-megabucks-plus": {
+        "liveMapping": {
+          "nextDrawDate": {
+            "field": "next_draw_date",
+            "dateFormat": "yyyy-MM-dd",
+            "truncateToLength": null,
+            "timeZoneIdentifier": "America/New_York",
+            "anchorHour": 19,
+            "anchorMinute": 59,
+            "anchorHourBySession": null,
+            "sessionField": null
+          },
+          "nextJackpot": {
+            "field": "next_jackpot_amount",
+            "moneyFormat": "compactWords"
+          }
+        }
+      }
+    }
   },
   "MI": {
     "folder": "michigan",
@@ -423,7 +451,15 @@
       "mt-montana-cash"
     ],
     "routedCourierPlatform": "jackpocket",
-    "schemaVersion": 1
+    "schemaVersion": 1,
+    "gameOverrides": {
+      "powerball": {
+        "pickRule": {
+          "price": 3,
+          "priceIncludes": "Power Play"
+        }
+      }
+    }
   },
   "NC": {
     "folder": "north-carolina",

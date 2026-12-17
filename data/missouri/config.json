@@ -430,72 +430,80 @@
           "isJackpotTier": true,
           "label": "5 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 302,575,350",
+          "odds": "1 in 290,472,336",
           "tierKey": "5+1"
         },
         {
-          "basePrize": 1000000,
+          "basePrize": 2000000,
           "isJackpotTier": false,
           "label": "5 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 12,607,306",
-          "tierKey": "5+0"
+          "odds": "1 in 12,629,232",
+          "tierKey": "5+0",
+          "unmultipliedPrize": 1000000
         },
         {
-          "basePrize": 10000,
+          "basePrize": 20000,
           "isJackpotTier": false,
           "label": "4 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 931,001",
-          "tierKey": "4+1"
+          "odds": "1 in 893,761",
+          "tierKey": "4+1",
+          "unmultipliedPrize": 10000
         },
         {
-          "basePrize": 500,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 38,792",
-          "tierKey": "4+0"
+          "odds": "1 in 38,859",
+          "tierKey": "4+0",
+          "unmultipliedPrize": 500
         },
         {
-          "basePrize": 200,
+          "basePrize": 400,
           "isJackpotTier": false,
           "label": "3 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 14,547",
-          "tierKey": "3+1"
+          "odds": "1 in 13,965",
+          "tierKey": "3+1",
+          "unmultipliedPrize": 200
         },
         {
-          "basePrize": 10,
+          "basePrize": 20,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 606",
-          "tierKey": "3+0"
+          "odds": "1 in 607",
+          "tierKey": "3+0",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "label": "2 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 665",
+          "tierKey": "2+1",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "label": "1 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 86",
+          "tierKey": "1+1",
+          "unmultipliedPrize": 7
         },
         {
           "basePrize": 10,
           "isJackpotTier": false,
-          "label": "2 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 693",
-          "tierKey": "2+1"
-        },
-        {
-          "basePrize": 4,
-          "isJackpotTier": false,
-          "label": "1 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 89",
-          "tierKey": "1+1"
-        },
-        {
-          "basePrize": 2,
-          "isJackpotTier": false,
           "label": "0 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 37",
-          "tierKey": "0+1"
+          "odds": "1 in 35",
+          "tierKey": "0+1",
+          "unmultipliedPrize": 5
         }
       ],
       "pickRule": {
@@ -503,11 +511,12 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 70,
-        "price": 2,
+        "price": 5,
         "specialCount": 1,
         "specialName": "Mega Ball",
         "specialRangeLower": 1,
-        "specialRangeUpper": 25
+        "specialRangeUpper": 24,
+        "priceIncludes": "built-in multiplier"
       },
       "stateCodes": [
         "AR",
@@ -559,13 +568,14 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "builtInMultiplier": true
     },
     {
       "buyTicketBaseURLs": {},
       "drawSchedule": "Monday, Wednesday and Saturday at approximately 11:30 PM Eastern Time, right after the main Powerball drawing.",
       "id": "powerball-double-play",
-      "jackpotDescription": "Double Play's top prize is a fixed $10 million cash prize \u2014 unlike the main Powerball drawing, it does not roll over and grow.",
+      "jackpotDescription": "Double Play's top prize is a fixed $10 million cash prize — unlike the main Powerball drawing, it does not roll over and grow.",
       "liveMapping": {
         "cachePath": "live/powerball-double-play/latest.json",
         "cashValue": {
@@ -840,7 +850,7 @@
         "verifiedAgainstRealTicket": true
       },
       "overallOddsText": "Overall Odds: 1 in 12.16",
-      "payoutNote": "$5 per play. Prizes for 4-7 of 8 matches are the standard listed amount (powerball.com/xo-prize-chart); lower-tier prizes may become pari-mutuel in some circumstances, so the actual amount paid can be less on a given drawing \u2014 this app always shows the standard amount, not a live pari-mutuel recalculation.",
+      "payoutNote": "$5 per play. Prizes for 4-7 of 8 matches are the standard listed amount (powerball.com/xo-prize-chart); lower-tier prizes may become pari-mutuel in some circumstances, so the actual amount paid can be less on a given drawing — this app always shows the standard amount, not a live pari-mutuel recalculation.",
       "payoutTable": [
         {
           "basePrize": null,
@@ -996,7 +1006,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "MO Millions jackpots start at $1 million and grow until someone wins, by at least $100,000 each drawing.",
       "overallOddsText": "Overall Odds: 1 in 11.74",
-      "payoutNote": "Each drawing, one of the 6 winning numbers is randomly designated the \"Bulls-Eye\" \u2014 matching it boosts the prize for that match-count tier. EZ Match (a separate $1 instant-win add-on) isn't modeled here.",
+      "payoutNote": "Each drawing, one of the 6 winning numbers is randomly designated the \"Bulls-Eye\" — matching it boosts the prize for that match-count tier. EZ Match (a separate $1 instant-win add-on) isn't modeled here.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1164,7 +1174,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": "Overall Odds: 1 in 11.74",
-      "payoutNote": "Double Play is a $1 add-on to an MO Millions play: a second, separate drawing (own numbers, own Bulls-Eye, own fixed-prize table \u2014 no jackpot) using the same picks.",
+      "payoutNote": "Double Play is a $1 add-on to an MO Millions play: a second, separate drawing (own numbers, own Bulls-Eye, own fixed-prize table — no jackpot) using the same picks.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1300,7 +1310,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Show Me Cash's minimum jackpot is $50,000, increasing by $5,000 each drawing until won.",
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from molottery.com's own published chart this round \u2014 shown as tier placeholders pending that figure.",
+      "payoutNote": "Non-jackpot prize amounts weren't confirmed from molottery.com's own published chart this round — shown as tier placeholders pending that figure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1419,7 +1429,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1547,7 +1557,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1691,7 +1701,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1837,7 +1847,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1951,7 +1961,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Cash Pop is not a \"match count\" game: you choose any number of the 15 numbers to play, one number is drawn, and you win if the drawn number is among your chosen set. The dollar prize is a random per-ticket multiplier the public draw data can't reveal \u2014 see NumberMatchingService.matchMembershipPick.",
+      "payoutNote": "Cash Pop is not a \"match count\" game: you choose any number of the 15 numbers to play, one number is drawn, and you win if the drawn number is among your chosen set. The dollar prize is a random per-ticket multiplier the public draw data can't reveal — see NumberMatchingService.matchMembershipPick.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

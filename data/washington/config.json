@@ -430,72 +430,80 @@
           "isJackpotTier": true,
           "label": "5 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 302,575,350",
+          "odds": "1 in 290,472,336",
           "tierKey": "5+1"
         },
         {
-          "basePrize": 1000000,
+          "basePrize": 2000000,
           "isJackpotTier": false,
           "label": "5 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 12,607,306",
-          "tierKey": "5+0"
+          "odds": "1 in 12,629,232",
+          "tierKey": "5+0",
+          "unmultipliedPrize": 1000000
         },
         {
-          "basePrize": 10000,
+          "basePrize": 20000,
           "isJackpotTier": false,
           "label": "4 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 931,001",
-          "tierKey": "4+1"
+          "odds": "1 in 893,761",
+          "tierKey": "4+1",
+          "unmultipliedPrize": 10000
         },
         {
-          "basePrize": 500,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 38,792",
-          "tierKey": "4+0"
+          "odds": "1 in 38,859",
+          "tierKey": "4+0",
+          "unmultipliedPrize": 500
         },
         {
-          "basePrize": 200,
+          "basePrize": 400,
           "isJackpotTier": false,
           "label": "3 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 14,547",
-          "tierKey": "3+1"
+          "odds": "1 in 13,965",
+          "tierKey": "3+1",
+          "unmultipliedPrize": 200
         },
         {
-          "basePrize": 10,
+          "basePrize": 20,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 606",
-          "tierKey": "3+0"
+          "odds": "1 in 607",
+          "tierKey": "3+0",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "label": "2 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 665",
+          "tierKey": "2+1",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "label": "1 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 86",
+          "tierKey": "1+1",
+          "unmultipliedPrize": 7
         },
         {
           "basePrize": 10,
           "isJackpotTier": false,
-          "label": "2 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 693",
-          "tierKey": "2+1"
-        },
-        {
-          "basePrize": 4,
-          "isJackpotTier": false,
-          "label": "1 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 89",
-          "tierKey": "1+1"
-        },
-        {
-          "basePrize": 2,
-          "isJackpotTier": false,
           "label": "0 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 37",
-          "tierKey": "0+1"
+          "odds": "1 in 35",
+          "tierKey": "0+1",
+          "unmultipliedPrize": 5
         }
       ],
       "pickRule": {
@@ -503,11 +511,12 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 70,
-        "price": 2,
+        "price": 5,
         "specialCount": 1,
         "specialName": "Mega Ball",
         "specialRangeLower": 1,
-        "specialRangeUpper": 25
+        "specialRangeUpper": 24,
+        "priceIncludes": "built-in multiplier"
       },
       "stateCodes": [
         "AR",
@@ -559,13 +568,14 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "builtInMultiplier": true
     },
     {
       "buyTicketBaseURLs": {},
       "drawSchedule": "Monday, Wednesday and Saturday at approximately 11:30 PM Eastern Time, right after the main Powerball drawing.",
       "id": "powerball-double-play",
-      "jackpotDescription": "Double Play's top prize is a fixed $10 million cash prize \u2014 unlike the main Powerball drawing, it does not roll over and grow.",
+      "jackpotDescription": "Double Play's top prize is a fixed $10 million cash prize — unlike the main Powerball drawing, it does not roll over and grow.",
       "liveMapping": {
         "cachePath": "live/powerball-double-play/latest.json",
         "cashValue": {
@@ -878,7 +888,7 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 49,
-        "price": 1,
+        "price": 0.5,
         "specialCount": 0
       },
       "powerPlay": null,
@@ -1080,7 +1090,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Real figures confirmed from walottery.com's own Match 4 page. Genuinely fixed prizes at every tier (does not divide among multiple winners, does not accumulate between drawings) \u2014 unlike most of this project's other 'N of M' in-state games.",
+      "payoutNote": "Real figures confirmed from walottery.com's own Match 4 page. Genuinely fixed prizes at every tier (does not divide among multiple winners, does not accumulate between drawings) — unlike most of this project's other 'N of M' in-state games.",
       "payoutTable": [
         {
           "basePrize": 10000,
@@ -1200,7 +1210,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "walottery.com's own page confirms no Fireball-style bonus digit, and gives Straight=$250/$500 and Box=$40/$80 across its two wager levels without specifying which box way-count each applies to \u2014 this app uses its standard Pick 3 default table ($1-play tier) pending that exact breakdown.",
+      "payoutNote": "walottery.com's own page confirms no Fireball-style bonus digit, and gives Straight=$250/$500 and Box=$40/$80 across its two wager levels without specifying which box way-count each applies to — this app uses its standard Pick 3 default table ($1-play tier) pending that exact breakdown.",
       "payoutTable": [
         {
           "basePrize": 500,

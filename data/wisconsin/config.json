@@ -430,72 +430,80 @@
           "isJackpotTier": true,
           "label": "5 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 302,575,350",
+          "odds": "1 in 290,472,336",
           "tierKey": "5+1"
         },
         {
-          "basePrize": 1000000,
+          "basePrize": 2000000,
           "isJackpotTier": false,
           "label": "5 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 12,607,306",
-          "tierKey": "5+0"
+          "odds": "1 in 12,629,232",
+          "tierKey": "5+0",
+          "unmultipliedPrize": 1000000
         },
         {
-          "basePrize": 10000,
+          "basePrize": 20000,
           "isJackpotTier": false,
           "label": "4 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 931,001",
-          "tierKey": "4+1"
+          "odds": "1 in 893,761",
+          "tierKey": "4+1",
+          "unmultipliedPrize": 10000
         },
         {
-          "basePrize": 500,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 38,792",
-          "tierKey": "4+0"
+          "odds": "1 in 38,859",
+          "tierKey": "4+0",
+          "unmultipliedPrize": 500
         },
         {
-          "basePrize": 200,
+          "basePrize": 400,
           "isJackpotTier": false,
           "label": "3 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 14,547",
-          "tierKey": "3+1"
+          "odds": "1 in 13,965",
+          "tierKey": "3+1",
+          "unmultipliedPrize": 200
         },
         {
-          "basePrize": 10,
+          "basePrize": 20,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 606",
-          "tierKey": "3+0"
+          "odds": "1 in 607",
+          "tierKey": "3+0",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "label": "2 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 665",
+          "tierKey": "2+1",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "label": "1 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 86",
+          "tierKey": "1+1",
+          "unmultipliedPrize": 7
         },
         {
           "basePrize": 10,
           "isJackpotTier": false,
-          "label": "2 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 693",
-          "tierKey": "2+1"
-        },
-        {
-          "basePrize": 4,
-          "isJackpotTier": false,
-          "label": "1 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 89",
-          "tierKey": "1+1"
-        },
-        {
-          "basePrize": 2,
-          "isJackpotTier": false,
           "label": "0 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 37",
-          "tierKey": "0+1"
+          "odds": "1 in 35",
+          "tierKey": "0+1",
+          "unmultipliedPrize": 5
         }
       ],
       "pickRule": {
@@ -503,11 +511,12 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 70,
-        "price": 2,
+        "price": 5,
         "specialCount": 1,
         "specialName": "Mega Ball",
         "specialRangeLower": 1,
-        "specialRangeUpper": 25
+        "specialRangeUpper": 24,
+        "priceIncludes": "built-in multiplier"
       },
       "stateCodes": [
         "AR",
@@ -559,7 +568,8 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "builtInMultiplier": true
     },
     {
       "buyTicketBaseURLs": {},
@@ -640,7 +650,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "payoutTable": [
         {
           "basePrize": 500,
@@ -760,7 +770,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "payoutTable": [
         {
           "basePrize": 500,
@@ -882,7 +892,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "payoutTable": [
         {
           "basePrize": 5000,
@@ -1020,7 +1030,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) \u2014 confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending Wisconsin's own exact published figures (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment) — confirm against the state's real prize chart before trusting exact dollar amounts.",
       "payoutTable": [
         {
           "basePrize": 5000,
@@ -1252,7 +1262,7 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 39,
-        "price": 1,
+        "price": 0.5,
         "specialCount": 0
       },
       "powerPlay": null,
@@ -1266,7 +1276,7 @@
       "doublePlay": null,
       "drawSchedule": "Wed/Sat 9:00 PM CT",
       "id": "wi-megabucks",
-      "jackpotDescription": "Wisconsin's own 6-of-49 in-state jackpot game (branded \"Very Own Megabucks\" \u2014 distinct from any multi-state game of a similar name).",
+      "jackpotDescription": "Wisconsin's own 6-of-49 in-state jackpot game (branded \"Very Own Megabucks\" — distinct from any multi-state game of a similar name).",
       "liveMapping": {
         "addOnDigitField": null,
         "cachePath": "live/wisconsin/megabucks/latest.json",
@@ -1344,7 +1354,7 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 49,
-        "price": 1,
+        "price": 0.5,
         "specialCount": 0
       },
       "powerPlay": null,

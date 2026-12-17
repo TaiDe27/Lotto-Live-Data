@@ -430,72 +430,80 @@
           "isJackpotTier": true,
           "label": "5 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 302,575,350",
+          "odds": "1 in 290,472,336",
           "tierKey": "5+1"
         },
         {
-          "basePrize": 1000000,
+          "basePrize": 2000000,
           "isJackpotTier": false,
           "label": "5 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 12,607,306",
-          "tierKey": "5+0"
+          "odds": "1 in 12,629,232",
+          "tierKey": "5+0",
+          "unmultipliedPrize": 1000000
         },
         {
-          "basePrize": 10000,
+          "basePrize": 20000,
           "isJackpotTier": false,
           "label": "4 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 931,001",
-          "tierKey": "4+1"
+          "odds": "1 in 893,761",
+          "tierKey": "4+1",
+          "unmultipliedPrize": 10000
         },
         {
-          "basePrize": 500,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 38,792",
-          "tierKey": "4+0"
+          "odds": "1 in 38,859",
+          "tierKey": "4+0",
+          "unmultipliedPrize": 500
         },
         {
-          "basePrize": 200,
+          "basePrize": 400,
           "isJackpotTier": false,
           "label": "3 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 14,547",
-          "tierKey": "3+1"
+          "odds": "1 in 13,965",
+          "tierKey": "3+1",
+          "unmultipliedPrize": 200
         },
         {
-          "basePrize": 10,
+          "basePrize": 20,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": null,
-          "odds": "1 in 606",
-          "tierKey": "3+0"
+          "odds": "1 in 607",
+          "tierKey": "3+0",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "label": "2 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 665",
+          "tierKey": "2+1",
+          "unmultipliedPrize": 10
+        },
+        {
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "label": "1 + Mega Ball",
+          "multiplierPrizes": null,
+          "odds": "1 in 86",
+          "tierKey": "1+1",
+          "unmultipliedPrize": 7
         },
         {
           "basePrize": 10,
           "isJackpotTier": false,
-          "label": "2 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 693",
-          "tierKey": "2+1"
-        },
-        {
-          "basePrize": 4,
-          "isJackpotTier": false,
-          "label": "1 + Mega Ball",
-          "multiplierPrizes": null,
-          "odds": "1 in 89",
-          "tierKey": "1+1"
-        },
-        {
-          "basePrize": 2,
-          "isJackpotTier": false,
           "label": "0 + Mega Ball",
           "multiplierPrizes": null,
-          "odds": "1 in 37",
-          "tierKey": "0+1"
+          "odds": "1 in 35",
+          "tierKey": "0+1",
+          "unmultipliedPrize": 5
         }
       ],
       "pickRule": {
@@ -503,11 +511,12 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 70,
-        "price": 2,
+        "price": 5,
         "specialCount": 1,
         "specialName": "Mega Ball",
         "specialRangeLower": 1,
-        "specialRangeUpper": 25
+        "specialRangeUpper": 24,
+        "priceIncludes": "built-in multiplier"
       },
       "stateCodes": [
         "AR",
@@ -559,7 +568,8 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "builtInMultiplier": true
     },
     {
       "buyTicketBaseURLs": {},
@@ -707,130 +717,130 @@
       "type": "multiStateJackpot"
     },
     {
-      "buyTicketBaseURLs": {},
-      "drawSchedule": "Daily, Monday through Sunday.",
       "id": "2by2",
-      "jackpotDescription": "Match all four numbers to win the top prize of $22,000. The 2by2 Tuesday feature doubles all Tuesday prizes to $44,000 for eligible multi-draw tickets.",
-      "liveMapping": {
-        "cachePath": "live/2by2/latest.json",
-        "cashValue": {
-          "field": null,
-          "guardField": null,
-          "moneyFormat": null,
-          "source": "none"
-        },
-        "drawDate": {
-          "anchorHour": 22,
-          "anchorHourBySession": null,
-          "anchorMinute": 30,
-          "dateFormat": "EEE, MMM d, yyyy",
-          "field": "draw_date",
-          "sessionField": null,
-          "timeZoneIdentifier": "America/New_York",
-          "truncateToLength": null
-        },
-        "jackpot": {
-          "field": "next_drawing.top_prize",
-          "guardField": null,
-          "moneyFormat": "compactWords",
-          "source": "directField"
-        },
-        "mainNumbersField": "white_balls",
-        "multiplierField": null,
-        "nextCashValue": {
-          "field": null,
-          "guardField": null,
-          "moneyFormat": null,
-          "source": "none"
-        },
-        "nextDrawDate": {
-          "anchorHour": 22,
-          "anchorHourBySession": null,
-          "anchorMinute": 30,
-          "dateFormat": "EEE, MMM d, yyyy",
-          "field": "next_drawing.next_draw_date",
-          "sessionField": null,
-          "timeZoneIdentifier": "America/New_York",
-          "truncateToLength": null
-        },
-        "nextJackpot": {
-          "field": "next_drawing.top_prize",
-          "guardField": null,
-          "moneyFormat": "compactWords",
-          "source": "directField"
-        },
-        "sessionFilter": null,
-        "shape": "numeric",
-        "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/multistate/2by2/latest.json",
-        "specialNumbers": {
-          "field": "red_balls",
-          "wrapScalar": false
-        },
-        "winnersByTier": {
-          "countMode": "plain",
-          "divisionKey": null,
-          "field": "winners_by_tier",
-          "mode": "dictionaryByTierName",
-          "nearMissTier": null,
-          "tierKeyRemap": {
-            "Top Prize": "{mainCount}+{specialCount}"
-          },
-          "tierKeyTemplate": null
-        },
-        "winningTeamsField": null
-      },
-      "name": "2by2",
-      "ocrRule": {
-        "addOnMarkerPattern": null,
-        "boardLabelPattern": null,
-        "boardSplitKind": "letterLabelElseTwoDigitStart",
-        "verifiedAgainstRealTicket": true
-      },
-      "payoutTable": [
-        {
-          "basePrize": 22000,
-          "isJackpotTier": false,
-          "label": "Match 4",
-          "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "2+2"
-        },
-        {
-          "basePrize": 100,
-          "isJackpotTier": false,
-          "label": "Match 3",
-          "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "2+1"
-        },
-        {
-          "basePrize": 3,
-          "isJackpotTier": false,
-          "label": "Match 2",
-          "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "1+1"
-        }
-      ],
-      "pickRule": {
-        "addOns": [],
-        "mainCount": 2,
-        "mainMustBeUnique": true,
-        "mainRangeLower": 1,
-        "mainRangeUpper": 26,
-        "price": 1,
-        "specialCount": 2,
-        "specialName": "Red Ball",
-        "specialRangeLower": 1,
-        "specialRangeUpper": 26
-      },
       "stateCodes": [
         "KS",
         "NE",
         "ND",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "name": "2by2",
+      "type": "multiStateJackpot",
+      "pickRule": {
+        "mainCount": 2,
+        "mainRangeLower": 1,
+        "mainRangeUpper": 26,
+        "mainMustBeUnique": true,
+        "specialCount": 2,
+        "price": 1,
+        "specialRangeLower": 1,
+        "specialRangeUpper": 26,
+        "specialName": "Red Ball",
+        "addOns": []
+      },
+      "drawSchedule": "Daily, Monday through Sunday.",
+      "payoutTable": [
+        {
+          "tierKey": "2+2",
+          "label": "Match 4",
+          "basePrize": 22000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 3",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "Match 2",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
+      "buyTicketBaseURLs": {},
+      "jackpotDescription": "Match all four numbers to win the top prize of $22,000. The 2by2 Tuesday feature doubles all Tuesday prizes to $44,000 for eligible multi-draw tickets.",
+      "liveMapping": {
+        "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/multistate/2by2/latest.json",
+        "cachePath": "live/2by2/latest.json",
+        "shape": "numeric",
+        "sessionFilter": null,
+        "drawDate": {
+          "field": "draw_date",
+          "dateFormat": "EEE, MMM d, yyyy",
+          "truncateToLength": null,
+          "timeZoneIdentifier": "America/New_York",
+          "anchorHour": 22,
+          "anchorMinute": 30,
+          "anchorHourBySession": null,
+          "sessionField": null
+        },
+        "nextDrawDate": {
+          "field": "next_drawing.next_draw_date",
+          "dateFormat": "EEE, MMM d, yyyy",
+          "truncateToLength": null,
+          "timeZoneIdentifier": "America/New_York",
+          "anchorHour": 22,
+          "anchorMinute": 30,
+          "anchorHourBySession": null,
+          "sessionField": null
+        },
+        "mainNumbersField": "white_balls",
+        "specialNumbers": {
+          "field": "red_balls",
+          "wrapScalar": false
+        },
+        "winningTeamsField": null,
+        "jackpot": {
+          "source": "directField",
+          "field": "next_drawing.top_prize",
+          "moneyFormat": "compactWords",
+          "guardField": null
+        },
+        "cashValue": {
+          "source": "none",
+          "field": null,
+          "moneyFormat": null,
+          "guardField": null
+        },
+        "nextJackpot": {
+          "source": "directField",
+          "field": "next_drawing.top_prize",
+          "moneyFormat": "compactWords",
+          "guardField": null
+        },
+        "nextCashValue": {
+          "source": "none",
+          "field": null,
+          "moneyFormat": null,
+          "guardField": null
+        },
+        "multiplierField": null,
+        "winnersByTier": {
+          "mode": "dictionaryByTierName",
+          "field": "winners_by_tier",
+          "countMode": "plain",
+          "tierKeyRemap": {
+            "Top Prize": "{mainCount}+{specialCount}"
+          },
+          "divisionKey": null,
+          "tierKeyTemplate": null,
+          "nearMissTier": null
+        }
+      },
+      "ocrRule": {
+        "boardSplitKind": "letterLabelElseTwoDigitStart",
+        "boardLabelPattern": null,
+        "verifiedAgainstRealTicket": true,
+        "addOnMarkerPattern": null
+      }
     },
     {
       "buyTicketBaseURLs": {},
@@ -908,7 +918,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": "Overall odds of winning any prize are 1 in 6 (confirmed via lotteryusa.com's own Cowboy Draw page).",
-      "payoutNote": "Real prize figures confirmed via lotteryusa.com's own Cowboy Draw page (wyolotto.com's own game page is a client-rendered SPA with no rules in its static HTML). Live data feed wired via wyolotto.com's real Gambyt-hosted draw-data API, using the public x-api-key/x-client-id headers its own frontend sends on every request (not a server secret, same value for every visitor) \u2014 see scripts/wy_scraper.py.",
+      "payoutNote": "Real prize figures confirmed via lotteryusa.com's own Cowboy Draw page (wyolotto.com's own game page is a client-rendered SPA with no rules in its static HTML). Live data feed wired via wyolotto.com's real Gambyt-hosted draw-data API, using the public x-api-key/x-client-id headers its own frontend sends on every request (not a server secret, same value for every visitor) — see scripts/wy_scraper.py.",
       "payoutTable": [
         {
           "basePrize": null,
@@ -948,7 +958,7 @@
         "mainMustBeUnique": true,
         "mainRangeLower": 1,
         "mainRangeUpper": 45,
-        "price": 5,
+        "price": 2.5,
         "specialCount": 0
       },
       "powerPlay": null,

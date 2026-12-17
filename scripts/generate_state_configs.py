@@ -34,13 +34,31 @@ with open(os.path.join(SCRIPT_DIR, "state_config_states.json")) as f:
     STATES = json.load(f)
 
 
-def build_game(game_id):
+def deep_merge(base, override):
+    """Returns a copy of `base` with `override` merged in: nested objects merge key by key, anything
+    else (values, lists, null) replaces. Keys keep `base`'s order; new keys are appended."""
+    merged = dict(base)
+    for key, value in override.items():
+        if isinstance(value, dict) and isinstance(merged.get(key), dict):
+            merged[key] = deep_merge(merged[key], value)
+        else:
+            merged[key] = value
+    return merged
+
+
+def build_game(game_id, overrides=None):
     if game_id not in BASE_GAMES:
         raise KeyError(
             f"'{game_id}' is listed in state_config_states.json but has no entry in "
             f"state_config_base_games.json — add its full game object there first."
         )
-    return BASE_GAMES[game_id]
+    game = BASE_GAMES[game_id]
+    # Per-state differences (e.g. Idaho/Montana sell Powerball only bundled with Power Play) live in
+    # state_config_states.json as "gameOverrides": {gameId: {partial game object}}, deep-merged here,
+    # so the shared base definition stays the one edit point for everything else.
+    if overrides and game_id in overrides:
+        game = deep_merge(game, overrides[game_id])
+    return game
 
 
 def main():
@@ -49,7 +67,7 @@ def main():
             "schemaVersion": meta.get("schemaVersion", 1),
             "stateCode": state_code,
             "routedCourierPlatform": meta["routedCourierPlatform"],
-            "games": [build_game(gid) for gid in meta["games"]],
+            "games": [build_game(gid, meta.get("gameOverrides")) for gid in meta["games"]],
         }
         out_dir = os.path.join(ROOT, "data", meta["folder"])
         os.makedirs(out_dir, exist_ok=True)
