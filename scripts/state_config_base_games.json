@@ -18156,7 +18156,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "ticketPrice": 2
   },
   "millionaire-for-life": {
     "buyTicketBaseURLs": {},
@@ -22218,7 +22219,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": false,
       "addOnMarkerPattern": null
-    }
+    },
+    "ticketPrice": 1
   },
   "ne-pick3": {
     "id": "ne-pick3",
@@ -31073,7 +31075,8 @@
       "VT",
       "WV"
     ],
-    "type": "other"
+    "type": "other",
+    "ticketPrice": 5
   },
   "pr-loto-cash": {
     "id": "pr-loto-cash",

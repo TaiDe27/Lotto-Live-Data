@@ -1321,7 +1321,8 @@
         "VT",
         "WV"
       ],
-      "type": "other"
+      "type": "other",
+      "ticketPrice": 5
     },
     {
       "id": "2by2",
@@ -1972,7 +1973,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "ticketPrice": 1
     }
   ]
 }
