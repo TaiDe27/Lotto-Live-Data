@@ -340,7 +340,11 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "multiplierIncludedStates": [
+        "ID",
+        "MT"
+      ]
     },
     {
       "buyTicketBaseURLs": {},
@@ -569,7 +573,11 @@
         "WY"
       ],
       "type": "multiStateJackpot",
-      "builtInMultiplier": true
+      "builtInMultiplier": true,
+      "builtInMultiplierRange": [
+        2,
+        10
+      ]
     },
     {
       "id": "tx-lotto-texas",

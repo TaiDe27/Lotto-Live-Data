@@ -2860,7 +2860,11 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "builtInMultiplier": true
+    "builtInMultiplier": true,
+    "builtInMultiplierRange": [
+      2,
+      5
+    ]
   },
   "co-pick3-evening": {
     "id": "co-pick3-evening",
@@ -17313,7 +17317,11 @@
       "WY"
     ],
     "type": "multiStateJackpot",
-    "builtInMultiplier": true
+    "builtInMultiplier": true,
+    "builtInMultiplierRange": [
+      2,
+      10
+    ]
   },
   "mi-classic-lotto-47": {
     "id": "mi-classic-lotto-47",
@@ -24205,7 +24213,7 @@
       "mainRangeUpper": 9,
       "mainMustBeUnique": false,
       "specialCount": 0,
-      "price": 0.5
+      "price": 1
     },
     "drawSchedule": "Daily 10:30 PM ET",
     "payoutTable": [
@@ -24317,7 +24325,7 @@
       "mainRangeUpper": 9,
       "mainMustBeUnique": false,
       "specialCount": 0,
-      "price": 0.5
+      "price": 1
     },
     "drawSchedule": "Daily 2:30 PM ET",
     "payoutTable": [
@@ -24778,7 +24786,7 @@
       "mainRangeUpper": 9,
       "mainMustBeUnique": false,
       "specialCount": 0,
-      "price": 0.5
+      "price": 1
     },
     "drawSchedule": "Daily 10:30 PM ET",
     "payoutTable": [
@@ -24890,7 +24898,7 @@
       "mainRangeUpper": 9,
       "mainMustBeUnique": false,
       "specialCount": 0,
-      "price": 0.5
+      "price": 1
     },
     "drawSchedule": "Daily 2:30 PM ET",
     "payoutTable": [
@@ -30711,7 +30719,11 @@
       "WV",
       "WY"
     ],
-    "type": "multiStateJackpot"
+    "type": "multiStateJackpot",
+    "multiplierIncludedStates": [
+      "ID",
+      "MT"
+    ]
   },
   "powerball-double-play": {
     "buyTicketBaseURLs": {},
@@ -32808,7 +32820,11 @@
       "verifiedAgainstRealTicket": false,
       "addOnMarkerPattern": null
     },
-    "builtInMultiplier": true
+    "builtInMultiplier": true,
+    "builtInMultiplierRange": [
+      2,
+      10
+    ]
   },
   "sc-pick3-evening": {
     "id": "sc-pick3-evening",

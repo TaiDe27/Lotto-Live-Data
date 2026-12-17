@@ -340,7 +340,11 @@
         "WV",
         "WY"
       ],
-      "type": "multiStateJackpot"
+      "type": "multiStateJackpot",
+      "multiplierIncludedStates": [
+        "ID",
+        "MT"
+      ]
     },
     {
       "buyTicketBaseURLs": {},
@@ -569,7 +573,11 @@
         "WY"
       ],
       "type": "multiStateJackpot",
-      "builtInMultiplier": true
+      "builtInMultiplier": true,
+      "builtInMultiplierRange": [
+        2,
+        10
+      ]
     },
     {
       "buyTicketBaseURLs": {},
@@ -930,7 +938,7 @@
         "mainRangeUpper": 9,
         "mainMustBeUnique": false,
         "specialCount": 0,
-        "price": 0.5
+        "price": 1
       },
       "drawSchedule": "Daily 2:30 PM ET",
       "payoutTable": [
@@ -1042,7 +1050,7 @@
         "mainRangeUpper": 9,
         "mainMustBeUnique": false,
         "specialCount": 0,
-        "price": 0.5
+        "price": 1
       },
       "drawSchedule": "Daily 10:30 PM ET",
       "payoutTable": [
@@ -1154,7 +1162,7 @@
         "mainRangeUpper": 9,
         "mainMustBeUnique": false,
         "specialCount": 0,
-        "price": 0.5
+        "price": 1
       },
       "drawSchedule": "Daily 2:30 PM ET",
       "payoutTable": [
@@ -1266,7 +1274,7 @@
         "mainRangeUpper": 9,
         "mainMustBeUnique": false,
         "specialCount": 0,
-        "price": 0.5
+        "price": 1
       },
       "drawSchedule": "Daily 10:30 PM ET",
       "payoutTable": [
