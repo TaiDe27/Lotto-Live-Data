@@ -5071,22 +5071,28 @@
    "pendingReason": null
   },
   "ks-pick3-midday": {
-   "status": "pending",
+   "status": "verified",
    "pariMutuel": [],
-   "fixed": [],
-   "evidence": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&size=8&sort=externalId,drawDate,desc -> prizeTiers [] (2026-12-14..21); /jackpot-results/games -> Pick3 Midday/Evening prizesAndOdds [].",
+   "fixed": [
+    "straight $500 ($1)",
+    "box6way $80",
+    "box3way $160"
+   ],
+   "evidence": "kslottery.com -> playonkansas.com/games/draw-games (owner-approved 2026-12-22), embedded prizeLegend for Pick 3, topPrizeType STATIC: 'Exact order (Straight) $500 / Any order (6-way box) $80 / Any order (3-way box) $160' per $1 wager",
    "configMismatches": [],
-   "perDrawSource": null,
-   "pendingReason": "Only verified sources are the playonkansas gateway API endpoints; jackpot-results returns prizeTiers: [] for gameId 9/10 (checked 8 recent draws) and /games returns prizesAndOdds: [] - no prize data. Did not use other domains per source rule."
+   "perDrawSource": null
   },
   "ks-pick3-evening": {
-   "status": "pending",
+   "status": "verified",
    "pariMutuel": [],
-   "fixed": [],
-   "evidence": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&size=8&sort=externalId,drawDate,desc -> prizeTiers [] (2026-12-14..21); /jackpot-results/games -> Pick3 Midday/Evening prizesAndOdds [].",
+   "fixed": [
+    "straight $500 ($1)",
+    "box6way $80",
+    "box3way $160"
+   ],
+   "evidence": "kslottery.com -> playonkansas.com/games/draw-games (owner-approved 2026-12-22), embedded prizeLegend for Pick 3, topPrizeType STATIC: 'Exact order (Straight) $500 / Any order (6-way box) $80 / Any order (3-way box) $160' per $1 wager",
    "configMismatches": [],
-   "perDrawSource": null,
-   "pendingReason": "Only verified sources are the playonkansas gateway API endpoints; jackpot-results returns prizeTiers: [] for gameId 9/10 (checked 8 recent draws) and /games returns prizesAndOdds: [] - no prize data. Did not use other domains per source rule."
+   "perDrawSource": null
   },
   "fl-pick2-midday": {
    "status": "verified",
@@ -5765,26 +5771,48 @@
    "perDrawSource": "https://nmlotterydynamic.sks.com/rts/games/pastdrawings/search/?game=pick3plus|pick4plus lists numbers only (no prize data)."
   },
   "ri-numbers-midday": {
-   "status": "pending",
+   "status": "verified",
    "pariMutuel": [],
-   "fixed": [],
-   "evidence": "Only verified site is https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2 : Numbers draws carry results.primary + gameRuleSet (basePrice 50 cents, stakes [1,2,4,10], betTypes str/box24/box12/box6/box4/combos/front3/back3/front2...) but no prize amounts or prize tiers. /api/v2/draw-games/games lists games only; guessed per-draw prize endpoints returned 404/400.",
-   "configMismatches": [
-    "basePrize null for straight/box; RI Numbers is a 4-digit game with box 4/6/12/24 and front/back 3 and pair bets - single 'box' tier insufficient"
+   "fixed": [
+    "4-digit straight $5,000 ($1)",
+    "3-digit straight $500",
+    "2-digit straight $50",
+    "4-digit box 24-way $208",
+    "4-digit box 12-way $416",
+    "4-digit box 6-way (2 pairs) $834",
+    "4-digit box 4-way $1,250",
+    "3-digit box 6-way $84",
+    "3-digit box 3-way $166"
    ],
-   "perDrawSource": null,
-   "pendingReason": "Verified source (RI IGT draw API) exposes no prize amounts or prize chart; rilot.com is not in verifiedSites. Need owner approval to use rilot.com (or another source)."
+   "evidence": "rilot.com/content/interactive/ilottery/en/the-numbers.html Odds & Prizes modal (owner-approved 2026-12-22): '$.50 / $1 / $2 / $5' columns, e.g. 4 Digit Straight $5,000 at $1; prizes listed as set amounts; lottery may limit betting on a series (liability), not pari-mutuel",
+   "configMismatches": [
+    "straight basePrize null (real $5,000 for 4-digit at $1)",
+    "single 'box' tier with null amount cannot hold the four 4-digit box prizes ($208/$416/$834/$1,250)",
+    "3-digit and 2-digit straight and 3-digit box play types missing"
+   ],
+   "perDrawSource": null
   },
   "ri-numbers-evening": {
-   "status": "pending",
+   "status": "verified",
    "pariMutuel": [],
-   "fixed": [],
-   "evidence": "Only verified site is https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2 : Numbers draws carry results.primary + gameRuleSet (basePrice 50 cents, stakes [1,2,4,10], betTypes str/box24/box12/box6/box4/combos/front3/back3/front2...) but no prize amounts or prize tiers. /api/v2/draw-games/games lists games only; guessed per-draw prize endpoints returned 404/400.",
-   "configMismatches": [
-    "basePrize null for straight/box; RI Numbers is a 4-digit game with box 4/6/12/24 and front/back 3 and pair bets - single 'box' tier insufficient"
+   "fixed": [
+    "4-digit straight $5,000 ($1)",
+    "3-digit straight $500",
+    "2-digit straight $50",
+    "4-digit box 24-way $208",
+    "4-digit box 12-way $416",
+    "4-digit box 6-way (2 pairs) $834",
+    "4-digit box 4-way $1,250",
+    "3-digit box 6-way $84",
+    "3-digit box 3-way $166"
    ],
-   "perDrawSource": null,
-   "pendingReason": "Verified source (RI IGT draw API) exposes no prize amounts or prize chart; rilot.com is not in verifiedSites. Need owner approval to use rilot.com (or another source)."
+   "evidence": "rilot.com/content/interactive/ilottery/en/the-numbers.html Odds & Prizes modal (owner-approved 2026-12-22): '$.50 / $1 / $2 / $5' columns, e.g. 4 Digit Straight $5,000 at $1; prizes listed as set amounts; lottery may limit betting on a series (liability), not pari-mutuel",
+   "configMismatches": [
+    "straight basePrize null (real $5,000 for 4-digit at $1)",
+    "single 'box' tier with null amount cannot hold the four 4-digit box prizes ($208/$416/$834/$1,250)",
+    "3-digit and 2-digit straight and 3-digit box play types missing"
+   ],
+   "perDrawSource": null
   }
  }
 }
