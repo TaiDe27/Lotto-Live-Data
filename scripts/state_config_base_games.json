@@ -25,26 +25,66 @@
     "payoutTable": [
       {
         "tierKey": "2+2",
-        "label": "Match 4",
+        "label": "Match 4 (2 white + 2 red)",
         "basePrize": 22000,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 105,625",
         "multiplierPrizes": null
       },
       {
         "tierKey": "2+1",
-        "label": "Match 3",
+        "label": "Match 3 (2 white + 1 red)",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,200.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "1+2",
+        "label": "Match 3 (1 white + 2 red)",
+        "basePrize": 100,
+        "isJackpotTier": false,
+        "odds": "1 in 2,200.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "2+0",
+        "label": "Match 2 (2 white + 0 red)",
+        "basePrize": 3,
+        "isJackpotTier": false,
+        "odds": "1 in 382.70",
         "multiplierPrizes": null
       },
       {
         "tierKey": "1+1",
-        "label": "Match 2",
+        "label": "Match 2 (1 white + 1 red)",
         "basePrize": 3,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 45.84",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "0+2",
+        "label": "Match 2 (0 white + 2 red)",
+        "basePrize": 3,
+        "isJackpotTier": false,
+        "odds": "1 in 382.70",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "1+0",
+        "label": "Match 1 (1 white + 0 red) - free ticket",
+        "basePrize": 1,
+        "isJackpotTier": false,
+        "odds": "1 in 7.97",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "0+1",
+        "label": "Match 1 (0 white + 1 red) - free ticket",
+        "basePrize": 1,
+        "isJackpotTier": false,
+        "odds": "1 in 7.97",
         "multiplierPrizes": null
       }
     ],
@@ -123,7 +163,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "Prizes for a $1 play. Matching one number wins a free ticket (shown at its $1 value). All prizes double on 2by2 Tuesday for qualifying tickets."
   },
   "ar-cash3-evening": {
     "id": "ar-cash3-evening",
@@ -46105,7 +46146,27 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 1000,
+        "straight-2nd": 300,
+        "straight-3rd": 200,
+        "box3way-1st": 400,
+        "box3way-2nd": 70,
+        "box3way-3rd": 40,
+        "box6way-1st": 200,
+        "box6way-2nd": 30,
+        "box6way-3rd": 25,
+        "front-pair-1st": 120,
+        "front-pair-2nd": 24,
+        "front-pair-3rd": 15,
+        "back-pair-1st": 120,
+        "back-pair-2nd": 24,
+        "back-pair-3rd": 15,
+        "split-pair-1st": 120,
+        "split-pair-2nd": 24,
+        "split-pair-3rd": 15
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -46364,7 +46425,27 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 1000,
+        "straight-2nd": 300,
+        "straight-3rd": 200,
+        "box3way-1st": 400,
+        "box3way-2nd": 70,
+        "box3way-3rd": 40,
+        "box6way-1st": 200,
+        "box6way-2nd": 30,
+        "box6way-3rd": 25,
+        "front-pair-1st": 120,
+        "front-pair-2nd": 24,
+        "front-pair-3rd": 15,
+        "back-pair-1st": 120,
+        "back-pair-2nd": 24,
+        "back-pair-3rd": 15,
+        "split-pair-1st": 120,
+        "split-pair-2nd": 24,
+        "split-pair-3rd": 15
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -46623,7 +46704,27 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 1000,
+        "straight-2nd": 300,
+        "straight-3rd": 200,
+        "box3way-1st": 400,
+        "box3way-2nd": 70,
+        "box3way-3rd": 40,
+        "box6way-1st": 200,
+        "box6way-2nd": 30,
+        "box6way-3rd": 25,
+        "front-pair-1st": 120,
+        "front-pair-2nd": 24,
+        "front-pair-3rd": 15,
+        "back-pair-1st": 120,
+        "back-pair-2nd": 24,
+        "back-pair-3rd": 15,
+        "split-pair-1st": 120,
+        "split-pair-2nd": 24,
+        "split-pair-3rd": 15
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -46882,7 +46983,27 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 1000,
+        "straight-2nd": 300,
+        "straight-3rd": 200,
+        "box3way-1st": 400,
+        "box3way-2nd": 70,
+        "box3way-3rd": 40,
+        "box6way-1st": 200,
+        "box6way-2nd": 30,
+        "box6way-3rd": 25,
+        "front-pair-1st": 120,
+        "front-pair-2nd": 24,
+        "front-pair-3rd": 15,
+        "back-pair-1st": 120,
+        "back-pair-2nd": 24,
+        "back-pair-3rd": 15,
+        "split-pair-1st": 120,
+        "split-pair-2nd": 24,
+        "split-pair-3rd": 15
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -47263,7 +47384,24 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 10000,
+        "straight-2nd": 3000,
+        "straight-3rd": 1000,
+        "box4way-1st": 3000,
+        "box4way-2nd": 600,
+        "box4way-3rd": 200,
+        "box6way-1st": 2000,
+        "box6way-2nd": 400,
+        "box6way-3rd": 120,
+        "box12way-1st": 1000,
+        "box12way-2nd": 250,
+        "box12way-3rd": 50,
+        "box24way-1st": 500,
+        "box24way-2nd": 100,
+        "box24way-3rd": 50
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -47644,7 +47782,24 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 10000,
+        "straight-2nd": 3000,
+        "straight-3rd": 1000,
+        "box4way-1st": 3000,
+        "box4way-2nd": 600,
+        "box4way-3rd": 200,
+        "box6way-1st": 2000,
+        "box6way-2nd": 400,
+        "box6way-3rd": 120,
+        "box12way-1st": 1000,
+        "box12way-2nd": 250,
+        "box12way-3rd": 50,
+        "box24way-1st": 500,
+        "box24way-2nd": 100,
+        "box24way-3rd": 50
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -48025,7 +48180,24 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 10000,
+        "straight-2nd": 3000,
+        "straight-3rd": 1000,
+        "box4way-1st": 3000,
+        "box4way-2nd": 600,
+        "box4way-3rd": 200,
+        "box6way-1st": 2000,
+        "box6way-2nd": 400,
+        "box6way-3rd": 120,
+        "box12way-1st": 1000,
+        "box12way-2nd": 250,
+        "box12way-3rd": 50,
+        "box24way-1st": 500,
+        "box24way-2nd": 100,
+        "box24way-3rd": 50
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -48406,7 +48578,24 @@
       "teamMatchTierKeyTemplate": null,
       "teamJackpotTierKey": null,
       "addOnStraightTierKey": null,
-      "addOnBoxTierKeysByWayCount": null
+      "addOnBoxTierKeysByWayCount": null,
+      "megaBallBonusByTierKey": {
+        "straight-1st": 10000,
+        "straight-2nd": 3000,
+        "straight-3rd": 1000,
+        "box4way-1st": 3000,
+        "box4way-2nd": 600,
+        "box4way-3rd": 200,
+        "box6way-1st": 2000,
+        "box6way-2nd": 400,
+        "box6way-3rd": 120,
+        "box12way-1st": 1000,
+        "box12way-2nd": 250,
+        "box12way-3rd": 50,
+        "box24way-1st": 500,
+        "box24way-2nd": 100,
+        "box24way-3rd": 50
+      }
     },
     "ocrRule": {
       "boardSplitKind": "letterLabelElseTwoDigitStart",

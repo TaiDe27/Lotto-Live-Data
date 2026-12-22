@@ -4,6 +4,7 @@ name: Official results (NY Open Data + Texas CSVs)
 # yearly archives (data/<game>/archive/<year>.json) straight from the lotteries' official bulk data, so these
 # games stay current even when their own scrapers are not running. latest.json is not touched (the app reads
 # it); the website merges archive draws newer than latest.json. See scripts/backfill_history.py.
+# Also stores each draw's actual prize per tier for pari-mutuel games in data/prizes/ (scripts/update_prizes.py).
 on:
   schedule:
     - cron: "17 */2 * * *"
@@ -28,6 +29,9 @@ jobs:
         run: pip install -r requirements.txt
       - name: Fetch the last 60 days of official results
         run: python3 scripts/backfill_history.py --recent 60
+      # Actual prize per tier for games whose prizes change every draw (scripts/prizes/*.py, official sources).
+      - name: Fetch per-draw prizes
+        run: python3 scripts/update_prizes.py --days 10
       - name: Commit and push if changed
         run: |
           git config user.name "lotto-bot"

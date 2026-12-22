@@ -1408,26 +1408,66 @@
       "payoutTable": [
         {
           "tierKey": "2+2",
-          "label": "Match 4",
+          "label": "Match 4 (2 white + 2 red)",
           "basePrize": 22000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105,625",
           "multiplierPrizes": null
         },
         {
           "tierKey": "2+1",
-          "label": "Match 3",
+          "label": "Match 3 (2 white + 1 red)",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,200.52",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+2",
+          "label": "Match 3 (1 white + 2 red)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 2,200.52",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "Match 2 (2 white + 0 red)",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 382.70",
           "multiplierPrizes": null
         },
         {
           "tierKey": "1+1",
-          "label": "Match 2",
+          "label": "Match 2 (1 white + 1 red)",
           "basePrize": 3,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 45.84",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "0+2",
+          "label": "Match 2 (0 white + 2 red)",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 382.70",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+0",
+          "label": "Match 1 (1 white + 0 red) - free ticket",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 7.97",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "0+1",
+          "label": "Match 1 (0 white + 1 red) - free ticket",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 7.97",
           "multiplierPrizes": null
         }
       ],
@@ -1506,7 +1546,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": true,
         "addOnMarkerPattern": null
-      }
+      },
+      "payoutNote": "Prizes for a $1 play. Matching one number wins a free ticket (shown at its $1 value). All prizes double on 2by2 Tuesday for qualifying tickets."
     },
     {
       "id": "az-the-pick",
