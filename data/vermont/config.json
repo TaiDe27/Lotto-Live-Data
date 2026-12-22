@@ -661,20 +661,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -949,16 +1007,72 @@
           "isJackpotTier": true,
           "label": "Match 5 + MB",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 4,496,388",
           "tierKey": "5+1"
         },
         {
-          "basePrize": null,
+          "basePrize": 30000,
           "isJackpotTier": false,
           "label": "Match 5",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 899,277.60",
           "tierKey": "5+0"
+        },
+        {
+          "tierKey": "4+1",
+          "label": "Match 4 + MB",
+          "basePrize": 1300,
+          "isJackpotTier": false,
+          "odds": "1 in 24,979.93",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "Match 4",
+          "basePrize": 150,
+          "isJackpotTier": false,
+          "odds": "1 in 4,995.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "Match 3 + MB",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 713.71",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "Match 3",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 142.74",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 2 + MB",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 62.97",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "Match 2",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 12.59",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "Match 1 + MB",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 15.27",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1065,7 +1179,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
       "payoutTable": [
         {
           "basePrize": 500,
@@ -1076,7 +1190,7 @@
           "tierKey": "straight"
         },
         {
-          "basePrize": 160,
+          "basePrize": 166,
           "isJackpotTier": false,
           "label": "Any Order, 3-way box",
           "multiplierPrizes": null,
@@ -1084,12 +1198,28 @@
           "tierKey": "box3way"
         },
         {
-          "basePrize": 80,
+          "basePrize": 84,
           "isJackpotTier": false,
           "label": "Any Order, 6-way box",
           "multiplierPrizes": null,
           "odds": null,
           "tierKey": "box6way"
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1193,7 +1323,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
       "payoutTable": [
         {
           "basePrize": 500,
@@ -1204,7 +1334,7 @@
           "tierKey": "straight"
         },
         {
-          "basePrize": 160,
+          "basePrize": 166,
           "isJackpotTier": false,
           "label": "Any Order, 3-way box",
           "multiplierPrizes": null,
@@ -1212,12 +1342,28 @@
           "tierKey": "box3way"
         },
         {
-          "basePrize": 80,
+          "basePrize": 84,
           "isJackpotTier": false,
           "label": "Any Order, 6-way box",
           "multiplierPrizes": null,
           "odds": null,
           "tierKey": "box6way"
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1323,7 +1469,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
       "payoutTable": [
         {
           "basePrize": 5000,
@@ -1334,7 +1480,7 @@
           "tierKey": "straight"
         },
         {
-          "basePrize": 1198,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "label": "Any Order, 4-way box",
           "multiplierPrizes": null,
@@ -1342,7 +1488,7 @@
           "tierKey": "box4way"
         },
         {
-          "basePrize": 798,
+          "basePrize": 834,
           "isJackpotTier": false,
           "label": "Any Order, 6-way box",
           "multiplierPrizes": null,
@@ -1350,7 +1496,7 @@
           "tierKey": "box6way"
         },
         {
-          "basePrize": 399,
+          "basePrize": 416,
           "isJackpotTier": false,
           "label": "Any Order, 12-way box",
           "multiplierPrizes": null,
@@ -1358,12 +1504,36 @@
           "tierKey": "box12way"
         },
         {
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "label": "Any Order, 24-way box",
           "multiplierPrizes": null,
           "odds": null,
           "tierKey": "box24way"
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair",
+          "label": "Middle Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1469,7 +1639,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
       "payoutTable": [
         {
           "basePrize": 5000,
@@ -1480,7 +1650,7 @@
           "tierKey": "straight"
         },
         {
-          "basePrize": 1198,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "label": "Any Order, 4-way box",
           "multiplierPrizes": null,
@@ -1488,7 +1658,7 @@
           "tierKey": "box4way"
         },
         {
-          "basePrize": 798,
+          "basePrize": 834,
           "isJackpotTier": false,
           "label": "Any Order, 6-way box",
           "multiplierPrizes": null,
@@ -1496,7 +1666,7 @@
           "tierKey": "box6way"
         },
         {
-          "basePrize": 399,
+          "basePrize": 416,
           "isJackpotTier": false,
           "label": "Any Order, 12-way box",
           "multiplierPrizes": null,
@@ -1504,12 +1674,36 @@
           "tierKey": "box12way"
         },
         {
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "label": "Any Order, 24-way box",
           "multiplierPrizes": null,
           "odds": null,
           "tierKey": "box24way"
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair",
+          "label": "Middle Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1607,12 +1801,36 @@
       "payoutNote": null,
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 100000,
+          "isJackpotTier": false,
           "label": "Match 5",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 575,757",
           "tierKey": "5"
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 3,387",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 103",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {

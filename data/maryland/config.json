@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -970,12 +970,28 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1096,12 +1112,28 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1210,7 +1242,7 @@
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1218,7 +1250,7 @@
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1226,7 +1258,7 @@
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1243,7 +1275,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1354,7 +1386,7 @@
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1362,7 +1394,7 @@
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1370,7 +1402,7 @@
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1387,7 +1419,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1496,6 +1528,22 @@
           "multiplierPrizes": null
         },
         {
+          "tierKey": "box5way",
+          "label": "Any Order, 5-way box",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Any Order, 10-way box",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
           "tierKey": "box20way",
           "label": "Any Order, 20-way box",
           "basePrize": 2500,
@@ -1506,7 +1554,7 @@
         {
           "tierKey": "box30way",
           "label": "Any Order, 30-way box",
-          "basePrize": 1667,
+          "basePrize": 1650,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1514,7 +1562,7 @@
         {
           "tierKey": "box60way",
           "label": "Any Order, 60-way box",
-          "basePrize": 833,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1522,16 +1570,64 @@
         {
           "tierKey": "box120way",
           "label": "Any Order, 120-way box",
-          "basePrize": 417,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1599,7 +1695,9 @@
           "20": "box20way",
           "30": "box30way",
           "60": "box60way",
-          "120": "box120way"
+          "120": "box120way",
+          "5": "box5way",
+          "10": "box10way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
@@ -1640,6 +1738,22 @@
           "multiplierPrizes": null
         },
         {
+          "tierKey": "box5way",
+          "label": "Any Order, 5-way box",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Any Order, 10-way box",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
           "tierKey": "box20way",
           "label": "Any Order, 20-way box",
           "basePrize": 2500,
@@ -1650,7 +1764,7 @@
         {
           "tierKey": "box30way",
           "label": "Any Order, 30-way box",
-          "basePrize": 1667,
+          "basePrize": 1650,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1658,7 +1772,7 @@
         {
           "tierKey": "box60way",
           "label": "Any Order, 60-way box",
-          "basePrize": 833,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1666,16 +1780,64 @@
         {
           "tierKey": "box120way",
           "label": "Any Order, 120-way box",
-          "basePrize": 417,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Maryland Lottery's official prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1743,7 +1905,9 @@
           "20": "box20way",
           "30": "box30way",
           "60": "box60way",
-          "120": "box120way"
+          "120": "box120way",
+          "5": "box5way",
+          "10": "box10way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
@@ -1779,11 +1943,59 @@
       "drawSchedule": "Daily 7:56 PM ET",
       "payoutTable": [
         {
-          "tierKey": "5",
+          "tierKey": "5+0",
           "label": "Match 5",
-          "basePrize": null,
-          "isJackpotTier": true,
-          "odds": null,
+          "basePrize": 50000,
+          "isJackpotTier": false,
+          "odds": "1 in 575,757",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5+1",
+          "label": "Match 5 + Bonus",
+          "basePrize": 50000,
+          "isJackpotTier": false,
+          "odds": "1 in 575,757",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+1",
+          "label": "Match 4 + Bonus",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 115,151",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "Match 4",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 3,489",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "Match 3 + Bonus",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 1,745",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "Match 3",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 109",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 2 + Bonus",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 109",
           "multiplierPrizes": null
         }
       ],
@@ -1889,6 +2101,30 @@
           "isJackpotTier": true,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5",
+          "label": "Match 5 (one line)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4 (one line)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3 (one line)",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1982,11 +2218,84 @@
         "price": 1
       },
       "drawSchedule": "4x daily: 9 AM, 1 PM, 6 PM, 11 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 2.04",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Cash POP is not a \"match count\" game: you choose any number of the 15 numbers to play (1 up to all 15), one number is drawn, and you win if the drawn number is among your chosen set. Maryland lets you wager $1, $2, $5, or $10 per POP (confirmed from the official Maryland Lottery How-to-Play page) and the dollar prize is NOT determined by how many numbers you chose or your wager amount alone — it's a random multiplier assigned per ticket at play time, which this app has no way to know from the public draw results alone. The exact multiplier/odds reference table for Maryland specifically was not located and is deliberately left blank here rather than guessed or copied from another state's table; the app can only tell you whether your number matched, not your exact prize.",
+      "payoutNote": "Cash POP is not a \"match count\" game: you choose any of the 15 numbers (1 up to all 15), one number is drawn, and you win if it is among your picks. Maryland wagers are $1, $2, $5 or $10 per POP. The prize is printed beneath each POP at purchase (5x-250x your wager), so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels from the official Maryland Lottery prize structure.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

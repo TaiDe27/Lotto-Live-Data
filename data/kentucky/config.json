@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1095,32 +1153,56 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 500,
+          "basePrize": 600,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
           "label": "Any Order, 3-way box",
-          "basePrize": 160,
+          "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333.3",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 80,
+          "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Kentucky Lottery's Pick 3 odds and prizes page. A 50c play wins half (except Straight/Box); larger wagers multiply the prize.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1221,32 +1303,56 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 500,
+          "basePrize": 600,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
           "label": "Any Order, 3-way box",
-          "basePrize": 160,
+          "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333.3",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 80,
+          "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Kentucky Lottery's Pick 3 odds and prizes page. A 50c play wins half (except Straight/Box); larger wagers multiply the prize.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1349,31 +1455,31 @@
           "label": "Exact Order (Straight)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,666.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         },
         {
@@ -1381,14 +1487,14 @@
           "label": "Any Order, 24-way box",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 416.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Kentucky Lottery's Pick 4 odds and prizes page.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1493,31 +1599,31 @@
           "label": "Exact Order (Straight)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,666.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         },
         {
@@ -1525,14 +1631,14 @@
           "label": "Any Order, 24-way box",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 416.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Kentucky Lottery's Pick 4 odds and prizes page.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1636,11 +1742,11 @@
       "drawSchedule": "Daily 11:00 PM ET",
       "payoutTable": [
         {
-          "tierKey": "4",
-          "label": "Match 4",
-          "basePrize": null,
-          "isJackpotTier": true,
-          "odds": null,
+          "tierKey": "4+1",
+          "label": "4 + Cash Ball",
+          "basePrize": 225000,
+          "isJackpotTier": false,
+          "odds": "1 in 1,309,000",
           "multiplierPrizes": null
         }
       ],

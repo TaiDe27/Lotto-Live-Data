@@ -601,7 +601,33 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 5,245,786",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 24,286",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 555",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 36.7",
           "multiplierPrizes": null
         }
       ],
@@ -702,7 +728,31 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 435,897",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 2,724",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 87.9",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 8.8",
           "multiplierPrizes": null
         }
       ],
@@ -803,7 +853,7 @@
           "label": "Exact Order (Straight)",
           "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
@@ -811,7 +861,7 @@
           "label": "Any Order, 3-way box",
           "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333.3",
           "multiplierPrizes": null
         },
         {
@@ -819,14 +869,14 @@
           "label": "Any Order, 6-way box",
           "basePrize": 80,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Louisiana Lottery's Pick 3 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -923,31 +973,31 @@
           "label": "Exact Order (Straight)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,666.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         },
         {
@@ -955,14 +1005,14 @@
           "label": "Any Order, 24-way box",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 416.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Louisiana Lottery's Pick 4 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1061,7 +1111,23 @@
           "label": "Exact Order (Straight)",
           "basePrize": 50000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box5way",
+          "label": "Any Order, 5-way box",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Any Order, 10-way box",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
@@ -1069,38 +1135,38 @@
           "label": "Any Order, 20-way box",
           "basePrize": 2500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 5,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box30way",
           "label": "Any Order, 30-way box",
-          "basePrize": 1667,
+          "basePrize": 1600,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 3,333.3",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box60way",
           "label": "Any Order, 60-way box",
-          "basePrize": 833,
+          "basePrize": 800,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,666.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box120way",
           "label": "Any Order, 120-way box",
-          "basePrize": 417,
+          "basePrize": 400,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Louisiana Lottery's Pick 5 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1159,6 +1225,8 @@
         "kind": "positionalDigits",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
+          "5": "box5way",
+          "10": "box10way",
           "20": "box20way",
           "30": "box30way",
           "60": "box60way",

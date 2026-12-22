@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -799,7 +799,72 @@
         "specialName": "Super Ball"
       },
       "drawSchedule": "Tue/Fri 9:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5+1",
+          "label": "Match 5 + Super Ball",
+          "basePrize": null,
+          "isJackpotTier": true,
+          "odds": "1 in 3,246,320",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5+0",
+          "label": "Match 5",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 360,702",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+1",
+          "label": "Match 4 + Super Ball",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,642",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "Match 4",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 2,405",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "Match 3 + Super Ball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 746",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "Match 3",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 82.92",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 2 + Super Ball",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 79.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "Match 1 + Super Ball",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 23.69",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's shared Super Lotto jackpot game, offered in USVI.",
       "overallOddsText": null,
@@ -896,11 +961,36 @@
         "price": 2.0
       },
       "drawSchedule": "Daily 8:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": null,
+          "isJackpotTier": true,
+          "odds": "1 in 98,280",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 855",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 38.85",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Lucky Pick jackpot game, offered in USVI. Starting jackpot US$40,000.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from thecaribbeanlottery.com/game-schedules (Lucky Pick populated daily at 8:00 p.m.). Pick shape + price confirmed from the game's own \"How to Play\" text: \"Each panel contains numbers 1 to 28 ... Select five (5) numbers\" and \"Lucky Pick tickets cost US $2.00 (EC$5.00) per play with a starting Jackpot of US$40,000\". A per-ticket Multiplier exists but isn't modelable from public draw data. Each draw also produces a separately drawn \"Lucky Pick Double Play\" set, built as its own game (vi-lucky-pick-double-play).",
+      "payoutNote": "Match 4 pays $120-$600 and Match 3 $6-$30, depending on the 2X-10X multiplier printed on each ticket. The Match 5 jackpot starts at US$40,000 and is split equally among winners.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -990,11 +1080,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 8:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 98,280",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 855",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 38.85",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Lucky Pick's companion Double Play drawing.",
       "overallOddsText": null,
-      "payoutNote": "Same session as Lucky Pick - a second, separately drawn 5-number set (same pattern as Powerball Double Play / Puerto Rico's Revancha), confirmed from the game's own text: \"Double Play add-on is a second drawing that occurs right after [Lucky Pick]... allows a player to win up to a fixed top prize of US$10,000. Double Play cost US$1.00\".",
+      "payoutNote": "Fixed top prize of US$10,000. Match 4 pays $120-$600 and Match 3 $8-$40, depending on the 2X-10X multiplier printed on each ticket.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1087,11 +1202,60 @@
         "specialName": "Cash Ball"
       },
       "drawSchedule": "Daily 7:30 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "4+1",
+          "label": "Match 4 + Cash Ball",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 314,160",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 62,832",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "Match 3 + Cash Ball",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 2,534",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "Match 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 507",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 2 + Cash Ball",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 113",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "Match 2",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 22.52",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pay Day jackpot game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from the game's own \"How to Play\" text: \"Drawings are held daily at 7:30p.m.\" Pick shape confirmed from the same text: \"the first set from 1 to 35 and the second set from 1 to 6 ... Choose 4 numbers from the first set ... then choose 1 number from the set ... on the right\". A per-ticket Multiplier (2X-10X) exists but isn't modelable from public draw data.",
+      "payoutNote": "Top prize $2,000 a month for 5 years; Match 4 pays $1,000 a month for 1 year. Lower prizes are fixed base amounts ($50/$15/$5/$2) multiplied by the 2X-10X multiplier printed on each ticket.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1184,11 +1348,156 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 10:00 AM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-1st",
+          "label": "3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-2nd",
+          "label": "3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-3rd",
+          "label": "3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-1st",
+          "label": "Front Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-1st",
+          "label": "Back Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-1st",
+          "label": "Split Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-2nd",
+          "label": "Front Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-2nd",
+          "label": "Back Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-2nd",
+          "label": "Split Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-3rd",
+          "label": "Front Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-3rd",
+          "label": "Back Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-3rd",
+          "label": "Split Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 3 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-3's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$1,000 on a 1st-prize Straight. Pair bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1298,11 +1607,276 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 10:00 AM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 4000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-1st",
+          "label": "4-way box (1st prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 666,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-1st",
+          "label": "12-way box (1st prize)",
+          "basePrize": 333,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-1st",
+          "label": "24-way box (1st prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-2nd",
+          "label": "4-way box (2nd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-2nd",
+          "label": "12-way box (2nd prize)",
+          "basePrize": 83,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-2nd",
+          "label": "24-way box (2nd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-3rd",
+          "label": "4-way box (3rd prize)",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-3rd",
+          "label": "12-way box (3rd prize)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-3rd",
+          "label": "24-way box (3rd prize)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-1st",
+          "label": "Front 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-1st",
+          "label": "Front 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-1st",
+          "label": "Front 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-1st",
+          "label": "Back 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-1st",
+          "label": "Back 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-1st",
+          "label": "Back 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-2nd",
+          "label": "Front 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-2nd",
+          "label": "Front 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-2nd",
+          "label": "Front 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-2nd",
+          "label": "Back 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-2nd",
+          "label": "Back 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-2nd",
+          "label": "Back 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-3rd",
+          "label": "Front 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-3rd",
+          "label": "Front 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-3rd",
+          "label": "Front 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-3rd",
+          "label": "Back 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-3rd",
+          "label": "Back 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-3rd",
+          "label": "Back 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 4 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-4's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$10,000 on a 1st-prize Straight. Front 3/Back 3 bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1414,11 +1988,156 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-1st",
+          "label": "3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-2nd",
+          "label": "3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-3rd",
+          "label": "3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-1st",
+          "label": "Front Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-1st",
+          "label": "Back Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-1st",
+          "label": "Split Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-2nd",
+          "label": "Front Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-2nd",
+          "label": "Back Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-2nd",
+          "label": "Split Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-3rd",
+          "label": "Front Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-3rd",
+          "label": "Back Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-3rd",
+          "label": "Split Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 3 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-3's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$1,000 on a 1st-prize Straight. Pair bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1528,11 +2247,276 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 4000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-1st",
+          "label": "4-way box (1st prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 666,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-1st",
+          "label": "12-way box (1st prize)",
+          "basePrize": 333,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-1st",
+          "label": "24-way box (1st prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-2nd",
+          "label": "4-way box (2nd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-2nd",
+          "label": "12-way box (2nd prize)",
+          "basePrize": 83,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-2nd",
+          "label": "24-way box (2nd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-3rd",
+          "label": "4-way box (3rd prize)",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-3rd",
+          "label": "12-way box (3rd prize)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-3rd",
+          "label": "24-way box (3rd prize)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-1st",
+          "label": "Front 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-1st",
+          "label": "Front 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-1st",
+          "label": "Front 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-1st",
+          "label": "Back 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-1st",
+          "label": "Back 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-1st",
+          "label": "Back 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-2nd",
+          "label": "Front 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-2nd",
+          "label": "Front 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-2nd",
+          "label": "Front 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-2nd",
+          "label": "Back 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-2nd",
+          "label": "Back 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-2nd",
+          "label": "Back 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-3rd",
+          "label": "Front 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-3rd",
+          "label": "Front 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-3rd",
+          "label": "Front 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-3rd",
+          "label": "Back 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-3rd",
+          "label": "Back 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-3rd",
+          "label": "Back 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 4 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-4's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$10,000 on a 1st-prize Straight. Front 3/Back 3 bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1644,11 +2628,156 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-1st",
+          "label": "3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-2nd",
+          "label": "3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-3rd",
+          "label": "3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-1st",
+          "label": "Front Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-1st",
+          "label": "Back Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-1st",
+          "label": "Split Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-2nd",
+          "label": "Front Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-2nd",
+          "label": "Back Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-2nd",
+          "label": "Split Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-3rd",
+          "label": "Front Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-3rd",
+          "label": "Back Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-3rd",
+          "label": "Split Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 3 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-3's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$1,000 on a 1st-prize Straight. Pair bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1758,11 +2887,276 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 4000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-1st",
+          "label": "4-way box (1st prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 666,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-1st",
+          "label": "12-way box (1st prize)",
+          "basePrize": 333,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-1st",
+          "label": "24-way box (1st prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-2nd",
+          "label": "4-way box (2nd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-2nd",
+          "label": "12-way box (2nd prize)",
+          "basePrize": 83,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-2nd",
+          "label": "24-way box (2nd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-3rd",
+          "label": "4-way box (3rd prize)",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-3rd",
+          "label": "12-way box (3rd prize)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-3rd",
+          "label": "24-way box (3rd prize)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-1st",
+          "label": "Front 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-1st",
+          "label": "Front 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-1st",
+          "label": "Front 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-1st",
+          "label": "Back 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-1st",
+          "label": "Back 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-1st",
+          "label": "Back 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-2nd",
+          "label": "Front 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-2nd",
+          "label": "Front 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-2nd",
+          "label": "Front 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-2nd",
+          "label": "Back 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-2nd",
+          "label": "Back 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-2nd",
+          "label": "Back 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-3rd",
+          "label": "Front 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-3rd",
+          "label": "Front 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-3rd",
+          "label": "Front 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-3rd",
+          "label": "Back 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-3rd",
+          "label": "Back 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-3rd",
+          "label": "Back 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 4 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-4's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$10,000 on a 1st-prize Straight. Front 3/Back 3 bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1874,11 +3268,156 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-1st",
+          "label": "3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-2nd",
+          "label": "3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-3rd",
+          "label": "3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-1st",
+          "label": "Front Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-1st",
+          "label": "Back Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-1st",
+          "label": "Split Pair (1st prize)",
+          "basePrize": 40,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-2nd",
+          "label": "Front Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-2nd",
+          "label": "Back Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-2nd",
+          "label": "Split Pair (2nd prize)",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair-3rd",
+          "label": "Front Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair-3rd",
+          "label": "Back Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair-3rd",
+          "label": "Split Pair (3rd prize)",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 3 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-3's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$1,000 on a 1st-prize Straight. Pair bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1988,11 +3527,276 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9:00 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight-1st",
+          "label": "Straight (1st prize)",
+          "basePrize": 4000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-1st",
+          "label": "4-way box (1st prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-1st",
+          "label": "6-way box (1st prize)",
+          "basePrize": 666,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-1st",
+          "label": "12-way box (1st prize)",
+          "basePrize": 333,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-1st",
+          "label": "24-way box (1st prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-2nd",
+          "label": "Straight (2nd prize)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-2nd",
+          "label": "4-way box (2nd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-2nd",
+          "label": "6-way box (2nd prize)",
+          "basePrize": 166,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-2nd",
+          "label": "12-way box (2nd prize)",
+          "basePrize": 83,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-2nd",
+          "label": "24-way box (2nd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-3rd",
+          "label": "Straight (3rd prize)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-3rd",
+          "label": "4-way box (3rd prize)",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-3rd",
+          "label": "6-way box (3rd prize)",
+          "basePrize": 41,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-3rd",
+          "label": "12-way box (3rd prize)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-3rd",
+          "label": "24-way box (3rd prize)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-1st",
+          "label": "Front 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-1st",
+          "label": "Front 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-1st",
+          "label": "Front 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-1st",
+          "label": "Back 3 Straight (1st prize)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-1st",
+          "label": "Back 3 3-way box (1st prize)",
+          "basePrize": 135,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-1st",
+          "label": "Back 3 6-way box (1st prize)",
+          "basePrize": 65,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-2nd",
+          "label": "Front 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-2nd",
+          "label": "Front 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-2nd",
+          "label": "Front 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-2nd",
+          "label": "Back 3 Straight (2nd prize)",
+          "basePrize": 75,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-2nd",
+          "label": "Back 3 3-way box (2nd prize)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-2nd",
+          "label": "Back 3 6-way box (2nd prize)",
+          "basePrize": 12,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-straight-3rd",
+          "label": "Front 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box3way-3rd",
+          "label": "Front 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3-box6way-3rd",
+          "label": "Front 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-straight-3rd",
+          "label": "Back 3 Straight (3rd prize)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box3way-3rd",
+          "label": "Back 3 3-way box (3rd prize)",
+          "basePrize": 17,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3-box6way-3rd",
+          "label": "Back 3 6-way box (3rd prize)",
+          "basePrize": 9,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Pick 4 digit game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule + mechanic confirmed from thecaribbeanlottery.com/games/pick-4's own \"How to Play\" text: 4 sessions daily (Morning 10AM/Midday 1PM/Sunset 6PM/Evening 9PM), and each session genuinely draws THREE independent digit sets (\"1st\"/\"2nd\"/\"3rd\" spot) checked against one ticket, confirmed via the site's own check-history results and its real prize table (which pays a different, descending amount per spot). \"Mega Ball\" add-on IS modeled (a real binary per-draw outcome, confirmed hitting 14/32 sessions in a wider real sample, not rare/inactive as an earlier narrower sample wrongly concluded) - a flat $1000 bonus on top of an already-won base prize, gated by the player purchasing it. Pair bets (Front/Back/Split Pair) not modeled, consistent with every other Pick3-style game in this app.",
+      "payoutNote": "4 sessions daily (Morning 10AM, Midday 1PM, Sunset 6PM, Evening 9PM). Each session draws three digit sets (1st/2nd/3rd prize), each paying a different fixed amount per $1 play. The optional Mega Ball (doubles the cost) adds a tier-specific bonus, e.g. +$10,000 on a 1st-prize Straight. Front 3/Back 3 bets shown for reference.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

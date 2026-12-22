@@ -1171,8 +1171,41 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Exact per-tier prize amounts are not confirmed (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment); jackpot/top-prize figure is pulled live, lower tiers pending the state's own published figures.",
-      "payoutTable": [],
+      "payoutNote": "Match 2-4 prizes are fixed. The Match 5 jackpot starts at $10,000 and grows until won.",
+      "payoutTable": [
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": null,
+          "isJackpotTier": true,
+          "odds": "1 in 169,911",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 1,307",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 52.28",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 6.54",
+          "multiplierPrizes": null
+        }
+      ],
       "pickRule": {
         "mainCount": 5,
         "mainMustBeUnique": true,
@@ -1356,7 +1389,16 @@
       },
       "overallOddsText": null,
       "payoutNote": "Exact per-tier prize amounts are not confirmed (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment); jackpot/top-prize figure is pulled live, lower tiers pending the state's own published figures.",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "6",
+          "label": "Match 6",
+          "basePrize": null,
+          "isJackpotTier": true,
+          "odds": "1 in 13,983,816",
+          "multiplierPrizes": null
+        }
+      ],
       "pickRule": {
         "mainCount": 6,
         "mainMustBeUnique": true,

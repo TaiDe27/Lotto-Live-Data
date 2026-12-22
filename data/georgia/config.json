@@ -661,20 +661,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -763,6 +821,22 @@
           "basePrize": 80,
           "isJackpotTier": false,
           "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
@@ -1002,6 +1076,22 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1240,6 +1330,22 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1460,60 +1566,124 @@
           "label": "Straight (exact match)",
           "basePrize": 10000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box5way",
-          "label": "Box (5-way)",
-          "basePrize": 2000,
+          "tierKey": "first4",
+          "label": "First 4 (exact)",
+          "basePrize": 225,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box10way",
-          "label": "Box (10-way)",
-          "basePrize": 1000,
+          "tierKey": "last4",
+          "label": "Last 4 (exact)",
+          "basePrize": 225,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box20way",
-          "label": "Box (20-way)",
-          "basePrize": 500,
+          "tierKey": "first3last1",
+          "label": "First 3 + Last 1",
+          "basePrize": 21,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box30way",
-          "label": "Box (30-way)",
-          "basePrize": 340,
+          "tierKey": "first1last3",
+          "label": "First 1 + Last 3",
+          "basePrize": 21,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box60way",
-          "label": "Box (60-way)",
-          "basePrize": 170,
+          "tierKey": "first2last2",
+          "label": "First 2 + Last 2",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box120way",
-          "label": "Box (120-way)",
-          "basePrize": 85,
+          "tierKey": "first3",
+          "label": "First 3 (exact)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last3",
+          "label": "Last 3 (exact)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first2last1",
+          "label": "First 2 + Last 1",
+          "basePrize": 11,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1last2",
+          "label": "First 1 + Last 2",
+          "basePrize": 11,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first2",
+          "label": "First 2 (exact)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last2",
+          "label": "Last 2 (exact)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1last1",
+          "label": "First 1 + Last 1",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1",
+          "label": "First 1",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last1",
+          "label": "Last 1",
+          "basePrize": 1,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Straight prize ($10,000) confirmed from the live API; box-tier prizes use an estimated scaling since Georgia's own box-tier figures weren't confirmed from the site.",
+      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
         "cachePath": "live/ga-georgia-five/latest.json",
@@ -1566,14 +1736,7 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": {
-          "120": "box120way",
-          "60": "box60way",
-          "30": "box30way",
-          "20": "box20way",
-          "10": "box10way",
-          "5": "box5way"
-        },
+        "boxTierKeysByWayCount": null,
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null
@@ -1607,60 +1770,124 @@
           "label": "Straight (exact match)",
           "basePrize": 10000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box5way",
-          "label": "Box (5-way)",
-          "basePrize": 2000,
+          "tierKey": "first4",
+          "label": "First 4 (exact)",
+          "basePrize": 225,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box10way",
-          "label": "Box (10-way)",
-          "basePrize": 1000,
+          "tierKey": "last4",
+          "label": "Last 4 (exact)",
+          "basePrize": 225,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box20way",
-          "label": "Box (20-way)",
-          "basePrize": 500,
+          "tierKey": "first3last1",
+          "label": "First 3 + Last 1",
+          "basePrize": 21,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box30way",
-          "label": "Box (30-way)",
-          "basePrize": 340,
+          "tierKey": "first1last3",
+          "label": "First 1 + Last 3",
+          "basePrize": 21,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box60way",
-          "label": "Box (60-way)",
-          "basePrize": 170,
+          "tierKey": "first2last2",
+          "label": "First 2 + Last 2",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box120way",
-          "label": "Box (120-way)",
-          "basePrize": 85,
+          "tierKey": "first3",
+          "label": "First 3 (exact)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last3",
+          "label": "Last 3 (exact)",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first2last1",
+          "label": "First 2 + Last 1",
+          "basePrize": 11,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1last2",
+          "label": "First 1 + Last 2",
+          "basePrize": 11,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first2",
+          "label": "First 2 (exact)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last2",
+          "label": "Last 2 (exact)",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1last1",
+          "label": "First 1 + Last 1",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first1",
+          "label": "First 1",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "last1",
+          "label": "Last 1",
+          "basePrize": 1,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Straight prize ($10,000) confirmed from the live API; box-tier prizes use an estimated scaling since Georgia's own box-tier figures weren't confirmed from the site.",
+      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
         "cachePath": "live/ga-georgia-five/latest.json",
@@ -1713,14 +1940,7 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": {
-          "120": "box120way",
-          "60": "box60way",
-          "30": "box30way",
-          "20": "box20way",
-          "10": "box10way",
-          "5": "box5way"
-        },
+        "boxTierKeysByWayCount": null,
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null
@@ -1754,31 +1974,33 @@
           "label": "5 of 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 850,668",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "4 of 5",
-          "basePrize": 100,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 4,598",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
           "label": "3 of 5",
-          "basePrize": 6,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 128",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "2",
-          "label": "2 of 5",
+          "label": "2 of 5 (free ticket)",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10.9",
           "multiplierPrizes": null
         }
       ],

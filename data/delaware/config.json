@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -885,7 +885,7 @@
           "tierKey": "5+0"
         },
         {
-          "basePrize": 1250,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + Star Ball",
           "multiplierPrizes": {
@@ -924,7 +924,7 @@
           "tierKey": "3+1"
         },
         {
-          "basePrize": 10,
+          "basePrize": 5,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": {
@@ -950,7 +950,7 @@
           "tierKey": "2+1"
         },
         {
-          "basePrize": 4,
+          "basePrize": 2,
           "isJackpotTier": false,
           "label": "1 + Star Ball",
           "multiplierPrizes": {
@@ -1219,10 +1219,26 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 3 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-3/latest.json",
         "cachePath": "live/de-play3/latest.json",
@@ -1318,7 +1334,7 @@
         {
           "tierKey": "box4way",
           "label": "Box (4-way)",
-          "basePrize": 1200,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "odds": "1 in 2,500",
           "multiplierPrizes": null
@@ -1326,7 +1342,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 800,
+          "basePrize": 834,
           "isJackpotTier": false,
           "odds": "1 in 1,667",
           "multiplierPrizes": null
@@ -1334,7 +1350,7 @@
         {
           "tierKey": "box12way",
           "label": "Box (12-way)",
-          "basePrize": 400,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": "1 in 833",
           "multiplierPrizes": null
@@ -1342,14 +1358,14 @@
         {
           "tierKey": "box24way",
           "label": "Box (24-way)",
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "odds": "1 in 417",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 4 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-4/latest.json",
         "cachePath": "live/de-play4/latest.json",
@@ -1471,7 +1487,7 @@
         {
           "tierKey": "box30way",
           "label": "Box (30-way)",
-          "basePrize": 1700,
+          "basePrize": 1650,
           "isJackpotTier": false,
           "odds": "1 in 3,333",
           "multiplierPrizes": null
@@ -1479,7 +1495,7 @@
         {
           "tierKey": "box60way",
           "label": "Box (60-way)",
-          "basePrize": 850,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": "1 in 1,667",
           "multiplierPrizes": null
@@ -1487,14 +1503,62 @@
         {
           "tierKey": "box120way",
           "label": "Box (120-way)",
-          "basePrize": 425,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 5 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-5/latest.json",
         "cachePath": "live/de-play5/latest.json",
@@ -1606,10 +1670,26 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 3 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-3/latest.json",
         "cachePath": "live/de-play3/latest.json",
@@ -1705,7 +1785,7 @@
         {
           "tierKey": "box4way",
           "label": "Box (4-way)",
-          "basePrize": 1200,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "odds": "1 in 2,500",
           "multiplierPrizes": null
@@ -1713,7 +1793,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 800,
+          "basePrize": 834,
           "isJackpotTier": false,
           "odds": "1 in 1,667",
           "multiplierPrizes": null
@@ -1721,7 +1801,7 @@
         {
           "tierKey": "box12way",
           "label": "Box (12-way)",
-          "basePrize": 400,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": "1 in 833",
           "multiplierPrizes": null
@@ -1729,14 +1809,14 @@
         {
           "tierKey": "box24way",
           "label": "Box (24-way)",
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "odds": "1 in 417",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 4 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-4/latest.json",
         "cachePath": "live/de-play4/latest.json",
@@ -1858,7 +1938,7 @@
         {
           "tierKey": "box30way",
           "label": "Box (30-way)",
-          "basePrize": 1700,
+          "basePrize": 1650,
           "isJackpotTier": false,
           "odds": "1 in 3,333",
           "multiplierPrizes": null
@@ -1866,7 +1946,7 @@
         {
           "tierKey": "box60way",
           "label": "Box (60-way)",
-          "basePrize": 850,
+          "basePrize": 800,
           "isJackpotTier": false,
           "odds": "1 in 1,667",
           "multiplierPrizes": null
@@ -1874,14 +1954,62 @@
         {
           "tierKey": "box120way",
           "label": "Box (120-way)",
-          "basePrize": 425,
+          "basePrize": 400,
           "isJackpotTier": false,
           "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back 4 (exact)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3 (exact)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown use the standard nationwide Pick 5 fixed-prize structure for a $1 Straight/Box play — Delaware's own Prizes & Odds page is an image chart, not text, so its real figures weren't confirmed.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Delaware Lottery's official prize chart.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/delaware/play-5/latest.json",
         "cachePath": "live/de-play5/latest.json",

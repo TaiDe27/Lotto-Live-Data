@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -1288,38 +1288,38 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 575,757",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 3,387",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 103",
           "multiplierPrizes": null
         },
         {
           "tierKey": "2",
           "label": "Match 2",
-          "basePrize": null,
+          "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 9.6",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Show Me Cash's minimum jackpot is $50,000, increasing by $5,000 each drawing until won.",
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from molottery.com's own published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Match 4, 3 and 2 pay fixed cash prizes; only the jackpot varies.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1413,23 +1413,71 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 500,
+          "basePrize": 600,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
           "label": "Any Order, 3-way box",
-          "basePrize": 160,
+          "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 80,
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-addon",
+          "label": "3-way box + Wild Ball",
+          "basePrize": 68,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 34,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Pair + Wild Ball",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1438,7 +1486,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Missouri Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1541,23 +1589,71 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 500,
+          "basePrize": 600,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
           "label": "Any Order, 3-way box",
-          "basePrize": 160,
+          "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 80,
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-addon",
+          "label": "3-way box + Wild Ball",
+          "basePrize": 68,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 34,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Pair + Wild Ball",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1566,7 +1662,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Missouri Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1669,39 +1765,119 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 5000,
+          "basePrize": 6000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 1000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,667",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box24way",
           "label": "Any Order, 24-way box",
-          "basePrize": 200,
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "middle-pair",
+          "label": "Middle Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Wild Ball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 380,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 126,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 62,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1710,7 +1886,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Missouri Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1815,39 +1991,119 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": 5000,
+          "basePrize": 6000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 1000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,667",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box24way",
           "label": "Any Order, 24-way box",
-          "basePrize": 200,
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front 3",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back 3",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "Front Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "middle-pair",
+          "label": "Middle Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Back Pair",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Wild Ball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 380,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 126,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 62,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1856,7 +2112,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Missouri Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

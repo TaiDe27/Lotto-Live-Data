@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -946,11 +946,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 12:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight",
+          "label": "Exact Order (Straight)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way",
+          "label": "Any Order, 3-way box",
+          "basePrize": 160,
+          "isJackpotTier": false,
+          "odds": "1 in 333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 80,
+          "isJackpotTier": false,
+          "odds": "1 in 166.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + FIREBALL",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + FIREBALL",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + FIREBALL",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Front/Back Pair + FIREBALL",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Straight/3-way-box/6-way-box prize amounts not confirmed from sceducationlottery.com this round — shown as empty tiers pending that figure.",
+      "payoutNote": "Fixed prizes for a $1 play; FIREBALL amounts are for a $1 base play plus $1 FIREBALL (one winning combination). Source: SC Education Lottery Pick 3 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1019,12 +1092,18 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1049,11 +1128,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight",
+          "label": "Exact Order (Straight)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way",
+          "label": "Any Order, 3-way box",
+          "basePrize": 160,
+          "isJackpotTier": false,
+          "odds": "1 in 333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 80,
+          "isJackpotTier": false,
+          "odds": "1 in 166.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + FIREBALL",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + FIREBALL",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + FIREBALL",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Front/Back Pair + FIREBALL",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Straight/3-way-box/6-way-box prize amounts not confirmed from sceducationlottery.com this round — shown as empty tiers pending that figure.",
+      "payoutNote": "Fixed prizes for a $1 play; FIREBALL amounts are for a $1 base play plus $1 FIREBALL (one winning combination). Source: SC Education Lottery Pick 3 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1122,12 +1274,18 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1152,11 +1310,92 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 12:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight",
+          "label": "Exact Order (Straight)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + FIREBALL",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + FIREBALL",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + FIREBALL",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + FIREBALL",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + FIREBALL",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Straight/3-way-box/6-way-box prize amounts not confirmed from sceducationlottery.com this round — shown as empty tiers pending that figure.",
+      "payoutNote": "Fixed prizes for a $1 play; FIREBALL amounts are for a $1 base play plus $1 FIREBALL (one winning combination). Source: SC Education Lottery Pick 4 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1225,12 +1464,22 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1255,11 +1504,92 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "straight",
+          "label": "Exact Order (Straight)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + FIREBALL",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + FIREBALL",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + FIREBALL",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + FIREBALL",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + FIREBALL",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Straight/3-way-box/6-way-box prize amounts not confirmed from sceducationlottery.com this round — shown as empty tiers pending that figure.",
+      "payoutNote": "Fixed prizes for a $1 play; FIREBALL amounts are for a $1 base play plus $1 FIREBALL (one winning combination). Source: SC Education Lottery Pick 4 prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1328,12 +1658,22 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1358,7 +1698,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 12:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
@@ -1461,7 +1874,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
@@ -1605,7 +2091,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Jackpots start at $100,000 and increase daily by a minimum of $10,000 until won.",
       "overallOddsText": null,
-      "payoutNote": "Match 2-4 prizes confirmed from sceducationlottery.com's own results page (fixed, not pari-mutuel for these tiers). A random per-play multiplier ('Palmetto Cash 5 Multiplier') prints on some tickets and is not modeled — same class of unmodeled add-on as other states' optional secondary multipliers.",
+      "payoutNote": "Match 2-4 prizes are fixed base amounts ($300/$5/$1) always paid x2, x3, x5 or x10 per a random multiplier printed on each ticket; amounts shown are the x2 minimum.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

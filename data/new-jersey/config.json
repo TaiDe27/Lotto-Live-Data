@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1115,12 +1173,84 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Fireball",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-addon",
+          "label": "Box (3-way) + Fireball",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair-addon",
+          "label": "Split Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Fireball add-on (doubles cost) not modeled as a separate purchasable option; drawn Fireball digit is captured.",
+      "payoutNote": "Prizes shown are for a $1 play. Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1189,12 +1319,18 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-addon",
+          "6": "box6way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1243,12 +1379,84 @@
           "isJackpotTier": false,
           "odds": "1 in 167",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Fireball",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-addon",
+          "label": "Box (3-way) + Fireball",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair-addon",
+          "label": "Split Pair + Fireball",
+          "basePrize": 18,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "Prizes shown are for a $1 play. Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1317,12 +1525,18 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-addon",
+          "6": "box6way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1355,12 +1569,116 @@
           "isJackpotTier": false,
           "odds": "1 in 10,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Box (4-way)",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Box (6-way)",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Box (12-way)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Box (24-way)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Fireball",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "Box (4-way) + Fireball",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "Box (12-way) + Fireball",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "Box (24-way) + Fireball",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play. Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1429,12 +1747,22 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1467,12 +1795,116 @@
           "isJackpotTier": false,
           "odds": "1 in 10,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Box (4-way)",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Box (6-way)",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Box (12-way)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Box (24-way)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Straight + Fireball",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "Box (4-way) + Fireball",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "Box (12-way) + Fireball",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "Box (24-way) + Fireball",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 14,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play. Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1541,12 +1973,22 @@
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1736,18 +2178,20 @@
         {
           "tierKey": "5",
           "label": "Match 5",
-          "basePrize": 1500,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 39,028",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": 30,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 801",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
@@ -1854,17 +2298,44 @@
       "payoutTable": [
         {
           "tierKey": "6",
-          "label": "Match 6",
-          "basePrize": 250000,
-          "isJackpotTier": true,
-          "odds": null,
+          "label": "Match 6 (top prize, est. $250,000)",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 9,366,819",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 39,028",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 801",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 47.4",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed $250,000 top prize (pari-mutuel), separate second drawing from the same 6/46 pool.",
       "overallOddsText": null,
-      "payoutNote": "Lower-tier (match 3-5) prizes weren't confirmed this round; confirmed larger than the base Pick-6 game's but exact amounts not pulled. Optional XTRA not modeled.",
+      "payoutNote": "Match 6, 5 and 4 prizes are pari-mutuel and vary each draw (top prize about $250,000, does not roll); Match 3 pays a fixed $3. Optional XTRA not modeled.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

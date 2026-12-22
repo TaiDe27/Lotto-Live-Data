@@ -684,7 +684,7 @@
           "tierKey": "5+0"
         },
         {
-          "basePrize": 1250,
+          "basePrize": 1000,
           "isJackpotTier": false,
           "label": "4 + Star Ball",
           "multiplierPrizes": {
@@ -723,7 +723,7 @@
           "tierKey": "3+1"
         },
         {
-          "basePrize": 10,
+          "basePrize": 5,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": {
@@ -749,7 +749,7 @@
           "tierKey": "2+1"
         },
         {
-          "basePrize": 4,
+          "basePrize": 2,
           "isJackpotTier": false,
           "label": "1 + Star Ball",
           "multiplierPrizes": {
@@ -1006,32 +1006,32 @@
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 7,304",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 178",
           "multiplierPrizes": null
         },
         {
           "tierKey": "2",
           "label": "Match 2",
-          "basePrize": null,
+          "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 13.4",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Gopher 5 jackpot starts at $100,000 and grows until it's won.",
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from mnlottery.com's own published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Non-jackpot prizes are fixed. The jackpot is split equally among winning tickets; minimum jackpot $100,000.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1127,38 +1127,38 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 278,256",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,919",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 68.5",
           "multiplierPrizes": null
         },
         {
           "tierKey": "2",
           "label": "Match 2",
-          "basePrize": null,
+          "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 7.6",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The North 5 jackpot starts at $25,000 and grows until it's won.",
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from mnlottery.com's own published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Non-jackpot prizes are fixed. The jackpot is split equally among winning tickets; minimum jackpot $25,000.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1254,7 +1254,7 @@
           "label": "Exact Order (Straight)",
           "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
@@ -1262,7 +1262,7 @@
           "label": "Any Order, 3-way box",
           "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
@@ -1270,14 +1270,38 @@
           "label": "Any Order, 6-way box",
           "basePrize": 80,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "first-digit",
+          "label": "First Digit",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Minnesota Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

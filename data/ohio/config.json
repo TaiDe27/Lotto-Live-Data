@@ -661,20 +661,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -746,38 +804,38 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 13,983,816",
           "multiplierPrizes": null
         },
         {
           "tierKey": "5",
           "label": "Match 5",
-          "basePrize": null,
+          "basePrize": 1500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 54,201",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 70,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,032",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 2,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 56.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Classic Lotto jackpot grows until won.",
       "overallOddsText": null,
-      "payoutNote": "Prize amounts weren't confirmed this round. Optional $1 Kicker add-on (a separately-purchased 6-digit number compared position-by-position against a drawn 6-digit string) not modeled — a genuinely different mechanic from every add-on already built in this project; left as a documented gap.",
+      "payoutNote": "Non-jackpot prizes are fixed. Optional $1 Kicker add-on not modeled.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -879,7 +937,7 @@
         {
           "tierKey": "box3way",
           "label": "3-Way Box",
-          "basePrize": 160,
+          "basePrize": 167,
           "isJackpotTier": false,
           "odds": "1 in 333",
           "multiplierPrizes": null
@@ -887,9 +945,33 @@
         {
           "tierKey": "box6way",
           "label": "6-Way Box",
-          "basePrize": 80,
+          "basePrize": 83,
           "isJackpotTier": false,
           "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
@@ -965,7 +1047,10 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1007,7 +1092,7 @@
         {
           "tierKey": "box3way",
           "label": "3-Way Box",
-          "basePrize": 160,
+          "basePrize": 167,
           "isJackpotTier": false,
           "odds": "1 in 333",
           "multiplierPrizes": null
@@ -1015,9 +1100,33 @@
         {
           "tierKey": "box6way",
           "label": "6-Way Box",
-          "basePrize": 80,
+          "basePrize": 83,
           "isJackpotTier": false,
           "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
@@ -1093,7 +1202,10 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "3": "box3way",
+          "6": "box6way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1131,12 +1243,44 @@
           "isJackpotTier": false,
           "odds": "1 in 10,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Box (4-way)",
+          "basePrize": 1198,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Box (6-way)",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Box (12-way)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Box (24-way)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1205,7 +1349,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1243,12 +1392,44 @@
           "isJackpotTier": false,
           "odds": "1 in 10,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Box (4-way)",
+          "basePrize": 1198,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Box (6-way)",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Box (12-way)",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Box (24-way)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1317,7 +1498,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1355,12 +1541,108 @@
           "isJackpotTier": false,
           "odds": "1 in 100,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box5way",
+          "label": "Box (5-way)",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Box (10-way)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way",
+          "label": "Box (20-way)",
+          "basePrize": 2500,
+          "isJackpotTier": false,
+          "odds": "1 in 5,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way",
+          "label": "Box (30-way)",
+          "basePrize": 1668,
+          "isJackpotTier": false,
+          "odds": "1 in 3,333.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way",
+          "label": "Box (60-way)",
+          "basePrize": 834,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way",
+          "label": "Box (120-way)",
+          "basePrize": 417,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box/pair-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1429,7 +1711,14 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "5": "box5way",
+          "10": "box10way",
+          "20": "box20way",
+          "30": "box30way",
+          "60": "box60way",
+          "120": "box120way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1467,12 +1756,108 @@
           "isJackpotTier": false,
           "odds": "1 in 100,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box5way",
+          "label": "Box (5-way)",
+          "basePrize": 10000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Box (10-way)",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way",
+          "label": "Box (20-way)",
+          "basePrize": 2500,
+          "isJackpotTier": false,
+          "odds": "1 in 5,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way",
+          "label": "Box (30-way)",
+          "basePrize": 1668,
+          "isJackpotTier": false,
+          "odds": "1 in 3,333.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way",
+          "label": "Box (60-way)",
+          "basePrize": 834,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way",
+          "label": "Box (120-way)",
+          "basePrize": 417,
+          "isJackpotTier": false,
+          "odds": "1 in 833.33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front4",
+          "label": "Front Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back4",
+          "label": "Back Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3",
+          "label": "Front Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3",
+          "label": "Back Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Box/pair-tier prizes weren't confirmed this round.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1541,7 +1926,14 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "5": "box5way",
+          "10": "box10way",
+          "20": "box20way",
+          "30": "box30way",
+          "60": "box60way",
+          "120": "box120way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1577,14 +1969,38 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 575,757",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 300,
+          "isJackpotTier": false,
+          "odds": "1 in 3,387",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 103",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 9.62",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Rolling Cash 5 jackpot grows until won.",
       "overallOddsText": null,
-      "payoutNote": "Lower-tier (match 2-4) prizes weren't confirmed this round.",
+      "payoutNote": "Match 2-4 prizes are fixed. The Match 5 jackpot starts at $100,000, rolls until won and is split equally among multiple winners.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

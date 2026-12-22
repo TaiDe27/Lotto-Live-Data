@@ -610,18 +610,20 @@
         {
           "tierKey": "5",
           "label": "5 of 6",
-          "basePrize": 2500,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "4 of 6",
-          "basePrize": 100,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
@@ -632,20 +634,30 @@
           "multiplierPrizes": null
         },
         {
+          "tierKey": "2",
+          "label": "2 of 6",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 8.3",
+          "multiplierPrizes": null
+        },
+        {
           "tierKey": "5+1",
           "label": "5 of 6 + Extra Shot",
-          "basePrize": 203975,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 1,504,801",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4+1",
           "label": "4 of 6 + Extra Shot",
-          "basePrize": 1487.5,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 27,996",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3+1",
@@ -682,18 +694,20 @@
         {
           "tierKey": "5+0",
           "label": "5 of 6",
-          "basePrize": 2500,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4+0",
           "label": "4 of 6",
-          "basePrize": 100,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3+0",
@@ -702,11 +716,19 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 of 6",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $2 million and grows until it's won.",
-      "payoutNote": "Extra Shot is now modeled: pay $1 for an independently-drawn 1-25 bonus number (confirmed real prize table via lotteryusa-class aggregator data - jackpot ('6') is never affected by Extra Shot). Lower-tier dollar amounts for the base game are approximate, not independently re-verified against Illinois's official rules. The two 'Lotto Million' bonus number sets drawn alongside this game are not modeled - they aren't an independent game/schedule.",
+      "payoutNote": "Extra Shot is a $1 add-on with an independently drawn 1-25 number; it never affects the jackpot. Match 5 and Match 4 prizes (with or without Extra Shot) are pari-mutuel and vary each draw. The two Lotto Million draws are not modeled.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/lotto/latest.json",
         "cachePath": "live/il-lotto/latest.json",
@@ -1052,7 +1074,7 @@
         {
           "tierKey": "straight-addon",
           "label": "Straight + Fireball",
-          "basePrize": 250,
+          "basePrize": 200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1060,14 +1082,54 @@
         {
           "tierKey": "box3way-addon",
           "label": "Box (3-way) + Fireball",
-          "basePrize": 80,
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes). Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/pick3/latest.json",
         "cachePath": "live/il-pick3/latest.json",
@@ -1122,14 +1184,16 @@
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "3": "box3way"
+          "3": "box3way",
+          "6": "box6way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1183,7 +1247,7 @@
         {
           "tierKey": "straight-addon",
           "label": "Straight + Fireball",
-          "basePrize": 250,
+          "basePrize": 200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1191,14 +1255,54 @@
         {
           "tierKey": "box3way-addon",
           "label": "Box (3-way) + Fireball",
-          "basePrize": 80,
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Fireball",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes). Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/pick3/latest.json",
         "cachePath": "live/il-pick3/latest.json",
@@ -1253,14 +1357,16 @@
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "3": "box3way"
+          "3": "box3way",
+          "6": "box6way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1362,14 +1468,14 @@
         {
           "tierKey": "box24way-addon",
           "label": "Box (24-way) + Fireball",
-          "basePrize": 80,
+          "basePrize": 60,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes). Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/pick4/latest.json",
         "cachePath": "live/il-pick4/latest.json",
@@ -1539,14 +1645,14 @@
         {
           "tierKey": "box24way-addon",
           "label": "Box (24-way) + Fireball",
-          "basePrize": 80,
+          "basePrize": 60,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes). Fireball add-on ($1 extra) prizes shown are for a single Fireball win.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/pick4/latest.json",
         "cachePath": "live/il-pick4/latest.json",

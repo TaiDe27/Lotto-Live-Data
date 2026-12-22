@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -945,18 +945,20 @@
         {
           "tierKey": "5",
           "label": "5 of 6",
-          "basePrize": 870,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 29,000",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "4 of 6",
-          "basePrize": 21,
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 629",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
@@ -1062,7 +1064,8 @@
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 2,383",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
@@ -1070,7 +1073,8 @@
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 83",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "2",
@@ -1179,7 +1183,8 @@
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 2,383",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
@@ -1187,7 +1192,8 @@
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 83",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "2",
@@ -1296,6 +1302,22 @@
           "basePrize": 25,
           "isJackpotTier": false,
           "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontnumber",
+          "label": "Front Number",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backnumber",
+          "label": "Back Number",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
           "multiplierPrizes": null
         }
       ],
@@ -1412,6 +1434,22 @@
           "basePrize": 25,
           "isJackpotTier": false,
           "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontnumber",
+          "label": "Front Number",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backnumber",
+          "label": "Back Number",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
           "multiplierPrizes": null
         }
       ],
@@ -1537,6 +1575,22 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1660,6 +1714,22 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1771,7 +1841,7 @@
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1200,
+          "basePrize": 1198,
           "isJackpotTier": false,
           "odds": "1 in 2,500",
           "multiplierPrizes": null
@@ -1798,6 +1868,30 @@
           "basePrize": 200,
           "isJackpotTier": false,
           "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair",
+          "label": "Mid Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
@@ -1912,7 +2006,7 @@
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1200,
+          "basePrize": 1198,
           "isJackpotTier": false,
           "odds": "1 in 2,500",
           "multiplierPrizes": null
@@ -1939,6 +2033,30 @@
           "basePrize": 200,
           "isJackpotTier": false,
           "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair",
+          "label": "Mid Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
           "multiplierPrizes": null
         }
       ],
@@ -2077,7 +2195,7 @@
         {
           "tierKey": "box30way",
           "label": "Any Order, 30-way box",
-          "basePrize": 1700,
+          "basePrize": 1660,
           "isJackpotTier": false,
           "odds": "1 in 3,333.33",
           "multiplierPrizes": null
@@ -2085,7 +2203,7 @@
         {
           "tierKey": "box60way",
           "label": "Any Order, 60-way box",
-          "basePrize": 850,
+          "basePrize": 830,
           "isJackpotTier": false,
           "odds": "1 in 1,666.67",
           "multiplierPrizes": null
@@ -2093,7 +2211,7 @@
         {
           "tierKey": "box120way",
           "label": "Any Order, 120-way box",
-          "basePrize": 425,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": "1 in 833.33",
           "multiplierPrizes": null
@@ -2236,7 +2354,7 @@
         {
           "tierKey": "box30way",
           "label": "Any Order, 30-way box",
-          "basePrize": 1700,
+          "basePrize": 1660,
           "isJackpotTier": false,
           "odds": "1 in 3,333.33",
           "multiplierPrizes": null
@@ -2244,7 +2362,7 @@
         {
           "tierKey": "box60way",
           "label": "Any Order, 60-way box",
-          "basePrize": 850,
+          "basePrize": 830,
           "isJackpotTier": false,
           "odds": "1 in 1,666.67",
           "multiplierPrizes": null
@@ -2252,7 +2370,7 @@
         {
           "tierKey": "box120way",
           "label": "Any Order, 120-way box",
-          "basePrize": 425,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": "1 in 833.33",
           "multiplierPrizes": null

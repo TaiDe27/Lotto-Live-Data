@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1467,10 +1525,50 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Superball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Superball",
+          "basePrize": 26,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Superball",
+          "basePrize": 26,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard straight/box payout figures confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. An optional 'SUPERBALL' add-on digit, plus '1-off' and 'combo' bet types the site also offers, are not modeled (same deliberate scope cut as California's Daily Derby).",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily3/latest.json",
         "cachePath": "live/in-daily3/latest.json",
@@ -1532,7 +1630,8 @@
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1598,10 +1697,50 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "Box (6-way) + Superball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-addon",
+          "label": "Front Pair + Superball",
+          "basePrize": 26,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-addon",
+          "label": "Back Pair + Superball",
+          "basePrize": 26,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard straight/box payout figures confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. An optional 'SUPERBALL' add-on digit, plus '1-off' and 'combo' bet types the site also offers, are not modeled (same deliberate scope cut as California's Daily Derby).",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily3/latest.json",
         "cachePath": "live/in-daily3/latest.json",
@@ -1663,7 +1802,8 @@
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1772,7 +1912,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard straight/box payout figures confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. An optional 'SUPERBALL' add-on digit, plus '1-off' and 'combo' bet types the site also offers, are not modeled (same deliberate scope cut as California's Daily Derby).",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily4/latest.json",
         "cachePath": "live/in-daily4/latest.json",
@@ -1949,7 +2089,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard straight/box payout figures confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. An optional 'SUPERBALL' add-on digit, plus '1-off' and 'combo' bet types the site also offers, are not modeled (same deliberate scope cut as California's Daily Derby).",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily4/latest.json",
         "cachePath": "live/in-daily4/latest.json",

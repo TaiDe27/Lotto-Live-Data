@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1103,7 +1161,7 @@
         {
           "tierKey": "box3way",
           "label": "Box (3-way)",
-          "basePrize": 160,
+          "basePrize": 167,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1111,7 +1169,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 80,
+          "basePrize": 83,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1131,10 +1189,34 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Wild Ball add-on prize amounts are not confirmed.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play3/latest.json",
         "cachePath": "live/ct-play3/latest.json",
@@ -1234,7 +1316,7 @@
         {
           "tierKey": "box3way",
           "label": "Box (3-way)",
-          "basePrize": 160,
+          "basePrize": 167,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1242,7 +1324,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 80,
+          "basePrize": 83,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1262,10 +1344,34 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Wild Ball add-on prize amounts are not confirmed.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play3/latest.json",
         "cachePath": "live/ct-play3/latest.json",
@@ -1365,7 +1471,7 @@
         {
           "tierKey": "box4way",
           "label": "Box (4-way)",
-          "basePrize": 1200,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1373,7 +1479,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 800,
+          "basePrize": 834,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1381,7 +1487,7 @@
         {
           "tierKey": "box12way",
           "label": "Box (12-way)",
-          "basePrize": 400,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1389,7 +1495,7 @@
         {
           "tierKey": "box24way",
           "label": "Box (24-way)",
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1433,10 +1539,34 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Wild Ball add-on prize amounts are not confirmed.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
         "cachePath": "live/ct-play4/latest.json",
@@ -1542,7 +1672,7 @@
         {
           "tierKey": "box4way",
           "label": "Box (4-way)",
-          "basePrize": 1200,
+          "basePrize": 1250,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1550,7 +1680,7 @@
         {
           "tierKey": "box6way",
           "label": "Box (6-way)",
-          "basePrize": 800,
+          "basePrize": 834,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1558,7 +1688,7 @@
         {
           "tierKey": "box12way",
           "label": "Box (12-way)",
-          "basePrize": 400,
+          "basePrize": 416,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1566,7 +1696,7 @@
         {
           "tierKey": "box24way",
           "label": "Box (24-way)",
-          "basePrize": 200,
+          "basePrize": 208,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1610,10 +1740,34 @@
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "splitpair",
+          "label": "Split Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Standard $1 straight/box payout figures (confirmed top-prize amount matches the live source page); box-tier amounts not independently re-verified against the state's own official rules PDF. An optional paid add-on digit (Fireball/Superball/Wild Ball) is captured by the live scraper but not yet modeled for match-checking.",
+      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Wild Ball add-on prize amounts are not confirmed.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
         "cachePath": "live/ct-play4/latest.json",
@@ -1711,26 +1865,29 @@
         {
           "tierKey": "5",
           "label": "5 of 5",
-          "basePrize": 100000,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 324,632",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "4 of 5",
-          "basePrize": 400,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 2,164",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
           "label": "3 of 5",
-          "basePrize": 18,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 74.6",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "2",
@@ -1742,7 +1899,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Top prize ($100,000, fixed rather than pari-mutuel) confirmed from the live source page; lower-tier amounts are approximate, not independently re-verified against Connecticut's official rules PDF.",
+      "payoutNote": "All Cash5 prizes are pari-mutuel and vary each draw.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/cash5/latest.json",
         "cachePath": "live/ct-cash5/latest.json",
@@ -1827,37 +1984,39 @@
           "label": "6 of 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 7,059,052",
           "multiplierPrizes": null
         },
         {
           "tierKey": "5",
           "label": "5 of 6",
-          "basePrize": 2000,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 30,961",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "4 of 6",
-          "basePrize": 50,
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 669",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3",
           "label": "3 of 6",
           "basePrize": 2,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 41.8",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $1 million and grows until it's won. Draws only Tuesday and Friday.",
-      "payoutNote": "Lower-tier dollar amounts are approximate, not independently re-verified against Connecticut's official rules PDF.",
+      "payoutNote": "Match 5 and Match 4 prizes are pari-mutuel and vary each draw; Match 3 pays a fixed $2.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/lotto/latest.json",
         "cachePath": "live/ct-lotto/latest.json",

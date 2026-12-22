@@ -601,7 +601,7 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 12,271,512",
           "multiplierPrizes": null
         },
         {
@@ -609,15 +609,25 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 48,696",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4",
           "label": "Match 4",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 950",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 53.45",
           "multiplierPrizes": null
         }
       ],
@@ -726,7 +736,7 @@
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 25,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -734,7 +744,7 @@
         {
           "tierKey": "2",
           "label": "Match 2",
-          "basePrize": null,
+          "basePrize": 2,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -837,15 +847,111 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box (no repeats)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box (one pair)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box (two pairs)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box (three the same)",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3straight",
+          "label": "First 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3straight",
+          "label": "Last 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box6way",
+          "label": "First 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box3way",
+          "label": "First 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box6way",
+          "label": "Last 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box3way",
+          "label": "Last 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo4",
+          "label": "Easy 4 Combo: All 4 Exact Order",
+          "basePrize": 2000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "easy4combo3",
+          "label": "Easy 4 Combo: First or Last 3 Exact Order",
+          "basePrize": 150,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo2",
+          "label": "Easy 4 Combo: First, Middle or Last 2 Exact Order",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -861,7 +967,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "24": "box24way",
+          "12": "box12way",
+          "6": "box6way",
+          "4": "box4way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -956,15 +1067,111 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box (no repeats)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box (one pair)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box (two pairs)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box (three the same)",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3straight",
+          "label": "First 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3straight",
+          "label": "Last 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box6way",
+          "label": "First 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box3way",
+          "label": "First 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box6way",
+          "label": "Last 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box3way",
+          "label": "Last 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo4",
+          "label": "Easy 4 Combo: All 4 Exact Order",
+          "basePrize": 2000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "easy4combo3",
+          "label": "Easy 4 Combo: First or Last 3 Exact Order",
+          "basePrize": 150,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo2",
+          "label": "Easy 4 Combo: First, Middle or Last 2 Exact Order",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -980,7 +1187,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "24": "box24way",
+          "12": "box12way",
+          "6": "box6way",
+          "4": "box4way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1075,15 +1287,111 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box (no repeats)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box (one pair)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box (two pairs)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box (three the same)",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3straight",
+          "label": "First 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3straight",
+          "label": "Last 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box6way",
+          "label": "First 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box3way",
+          "label": "First 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box6way",
+          "label": "Last 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box3way",
+          "label": "Last 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo4",
+          "label": "Easy 4 Combo: All 4 Exact Order",
+          "basePrize": 2000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "easy4combo3",
+          "label": "Easy 4 Combo: First or Last 3 Exact Order",
+          "basePrize": 150,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo2",
+          "label": "Easy 4 Combo: First, Middle or Last 2 Exact Order",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1099,7 +1407,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "24": "box24way",
+          "12": "box12way",
+          "6": "box6way",
+          "4": "box4way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
@@ -1194,15 +1507,111 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box (no repeats)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box (one pair)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 833",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box (two pairs)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 1,667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box (three the same)",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3straight",
+          "label": "First 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3straight",
+          "label": "Last 3 Exact Order",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box6way",
+          "label": "First 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front3box3way",
+          "label": "First 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box6way",
+          "label": "Last 3 Any Order (no repeats)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back3box3way",
+          "label": "Last 3 Any Order (a pair)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo4",
+          "label": "Easy 4 Combo: All 4 Exact Order",
+          "basePrize": 2000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "easy4combo3",
+          "label": "Easy 4 Combo: First or Last 3 Exact Order",
+          "basePrize": 150,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "easy4combo2",
+          "label": "Easy 4 Combo: First, Middle or Last 2 Exact Order",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1218,7 +1627,12 @@
       "matchRule": {
         "kind": "positionalDigits",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "24": "box24way",
+          "12": "box12way",
+          "6": "box6way",
+          "4": "box4way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,

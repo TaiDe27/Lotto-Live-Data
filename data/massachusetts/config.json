@@ -661,20 +661,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -746,7 +804,7 @@
           "label": "Exact Order (Straight)",
           "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
@@ -754,13 +812,69 @@
           "label": "Any Order, 3-way box",
           "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
           "basePrize": 80,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "front-pair",
+          "label": "First 2",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "back-pair",
+          "label": "Last 2",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "split-pair",
+          "label": "First & Last",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact + Wicked Bonus",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-addon",
+          "label": "3-way + Wicked Bonus",
+          "basePrize": 66,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way + Wicked Bonus",
+          "basePrize": 34,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "First 2/Last 2/First & Last + Wicked Bonus",
+          "basePrize": 20,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -769,7 +883,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -866,37 +980,77 @@
           "label": "Exact Order (Straight)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box4way",
           "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box6way",
           "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "basePrize": 800,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,667",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box12way",
           "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "basePrize": 400,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box24way",
           "label": "Any Order, 24-way box",
           "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 417",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact + Wicked Bonus",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way + Wicked Bonus",
+          "basePrize": 380,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way + Wicked Bonus",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way + Wicked Bonus",
+          "basePrize": 128,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way + Wicked Bonus",
+          "basePrize": 64,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -905,7 +1059,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1001,49 +1155,72 @@
       "payoutTable": [
         {
           "tierKey": "straight",
-          "label": "Exact Order (Straight)",
-          "basePrize": 5000,
+          "label": "Exact 4",
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box4way",
-          "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "tierKey": "any4",
+          "label": "Any 4 (any order)",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box6way",
-          "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "tierKey": "exact3",
+          "label": "Exact 3",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box12way",
-          "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "tierKey": "exact2",
+          "label": "Exact 2",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box24way",
-          "label": "Any Order, 24-way box",
-          "basePrize": 200,
+          "tierKey": "exact1",
+          "label": "Exact 1",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "anyFirst3",
+          "label": "Any First 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "anyLast3",
+          "label": "Any Last 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null,
+          "pariMutuel": true
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Pari-mutuel: prizes vary each draw (pool is 63% of that draw's sales), all per $1 wager.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1108,10 +1285,10 @@
         "kind": "positionalDigits",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "4": "box4way",
-          "6": "box6way",
-          "12": "box12way",
-          "24": "box24way"
+          "4": "any4",
+          "6": "any4",
+          "12": "any4",
+          "24": "any4"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
@@ -1145,49 +1322,72 @@
       "payoutTable": [
         {
           "tierKey": "straight",
-          "label": "Exact Order (Straight)",
-          "basePrize": 5000,
+          "label": "Exact 4",
+          "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box4way",
-          "label": "Any Order, 4-way box",
-          "basePrize": 1198,
+          "tierKey": "any4",
+          "label": "Any 4 (any order)",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box6way",
-          "label": "Any Order, 6-way box",
-          "basePrize": 798,
+          "tierKey": "exact3",
+          "label": "Exact 3",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box12way",
-          "label": "Any Order, 12-way box",
-          "basePrize": 399,
+          "tierKey": "exact2",
+          "label": "Exact 2",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
-          "tierKey": "box24way",
-          "label": "Any Order, 24-way box",
-          "basePrize": 200,
+          "tierKey": "exact1",
+          "label": "Exact 1",
+          "basePrize": null,
           "isJackpotTier": false,
           "odds": null,
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "anyFirst3",
+          "label": "Any First 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "anyLast3",
+          "label": "Any Last 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null,
+          "pariMutuel": true
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown use this app's standard Pick-game prize table pending this state's own exact published figures — confirm against the state's real prize chart before trusting exact dollar amounts.",
+      "payoutNote": "Pari-mutuel: prizes vary each draw (pool is 63% of that draw's sales), all per $1 wager.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1252,10 +1452,10 @@
         "kind": "positionalDigits",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "4": "box4way",
-          "6": "box6way",
-          "12": "box12way",
-          "24": "box24way"
+          "4": "any4",
+          "6": "any4",
+          "12": "any4",
+          "24": "any4"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
@@ -1290,9 +1490,9 @@
         {
           "tierKey": "5",
           "label": "Match 5",
-          "basePrize": null,
-          "isJackpotTier": true,
-          "odds": null,
+          "basePrize": 100000,
+          "isJackpotTier": false,
+          "odds": "1 in 324,632",
           "multiplierPrizes": null
         }
       ],
@@ -1394,9 +1594,9 @@
         {
           "tierKey": "5",
           "label": "Match 5",
-          "basePrize": null,
-          "isJackpotTier": true,
-          "odds": null,
+          "basePrize": 100000,
+          "isJackpotTier": false,
+          "odds": "1 in 324,632",
           "multiplierPrizes": null
         }
       ],

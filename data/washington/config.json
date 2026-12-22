@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -864,7 +864,7 @@
           "label": "Match 6 of 6",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "6of6"
+          "tierKey": "6"
         },
         {
           "basePrize": 1000,
@@ -872,7 +872,7 @@
           "label": "Match 5 of 6",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "5of6"
+          "tierKey": "5"
         },
         {
           "basePrize": 30,
@@ -880,7 +880,7 @@
           "label": "Match 4 of 6",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "4of6"
+          "tierKey": "4"
         },
         {
           "basePrize": 3,
@@ -888,7 +888,7 @@
           "label": "Match 3 of 6",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "3of6"
+          "tierKey": "3"
         }
       ],
       "pickRule": {
@@ -989,7 +989,7 @@
           "label": "Match 5 of 5",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "5of5"
+          "tierKey": "5"
         },
         {
           "basePrize": 150,
@@ -997,7 +997,7 @@
           "label": "Match 4 of 5",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "4of5"
+          "tierKey": "4"
         },
         {
           "basePrize": 15,
@@ -1005,7 +1005,7 @@
           "label": "Match 3 of 5",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "3of5"
+          "tierKey": "3"
         }
       ],
       "pickRule": {
@@ -1106,7 +1106,7 @@
           "label": "Match 4 of 4",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "4of4"
+          "tierKey": "4"
         },
         {
           "basePrize": 20,
@@ -1114,7 +1114,7 @@
           "label": "Match 3 of 4",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "3of4"
+          "tierKey": "3"
         },
         {
           "basePrize": 2,
@@ -1122,7 +1122,7 @@
           "label": "Match 2 of 4",
           "multiplierPrizes": null,
           "odds": null,
-          "tierKey": "2of4"
+          "tierKey": "2"
         }
       ],
       "pickRule": {
@@ -1218,14 +1218,14 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "walottery.com's own page confirms no Fireball-style bonus digit, and gives Straight=$250/$500 and Box=$40/$80 across its two wager levels without specifying which box way-count each applies to — this app uses its standard Pick 3 default table ($1-play tier) pending that exact breakdown.",
+      "payoutNote": "Prizes for a $1 play, from walottery.com's Pick 3 odds table ($0.50 plays win half). No Fireball-style add-on.",
       "payoutTable": [
         {
           "basePrize": 500,
           "isJackpotTier": false,
           "label": "Exact Order (Straight)",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 1,000",
           "tierKey": "straight"
         },
         {
@@ -1233,7 +1233,7 @@
           "isJackpotTier": false,
           "label": "Any Order, 3-way box",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 333.3",
           "tierKey": "box3way"
         },
         {
@@ -1241,8 +1241,24 @@
           "isJackpotTier": false,
           "label": "Any Order, 6-way box",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 166.7",
           "tierKey": "box6way"
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1336,7 +1352,80 @@
       },
       "overallOddsText": "Overall odds of winning any prize are 1 in 15.0 (confirmed from walottery.com's own Cash Pop page).",
       "payoutNote": "Same mechanic as other states' Cash Pop: a random prize ($25-$500, confirmed from walottery.com's own page) is printed under each POP at purchase time, not determined by which number you picked. Unlike most other states' Cash Pop, WA draws only ONCE per day (confirmed, not assumed). The app can only tell you whether your number matched, not your exact prize.",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "$25 (5x your $5 POP)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "$35 (7x your $5 POP)",
+          "basePrize": 35,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "$50 (10x your $5 POP)",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "14x",
+          "label": "$70 (14x your $5 POP)",
+          "basePrize": 70,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "$100 (20x your $5 POP)",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "$125 (25x your $5 POP)",
+          "basePrize": 125,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "40x",
+          "label": "$200 (40x your $5 POP)",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "$250 (50x your $5 POP)",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "$500 (100x your $5 POP)",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "pickRule": {
         "mainCount": 1,
         "mainMustBeUnique": true,

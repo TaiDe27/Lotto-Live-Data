@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1395,14 +1453,32 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 575,757",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 3,387",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 103",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Take 5 jackpot is pari-mutuel, starting around $100,000.",
       "overallOddsText": null,
-      "payoutNote": "Lower-tier (match 2-4) prizes weren't confirmed this round.",
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1498,14 +1574,32 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 575,757",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 3,387",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 103",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Take 5 jackpot is pari-mutuel, starting around $100,000.",
       "overallOddsText": null,
-      "payoutNote": "Lower-tier (match 2-4) prizes weren't confirmed this round.",
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1747,7 +1841,7 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": "1 in 92.05",
+          "odds": "1 in 45,057,474",
           "multiplierPrizes": null
         },
         {
@@ -1755,38 +1849,41 @@
           "label": "Match 5 + Bonus",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 7,509,579",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "5+0",
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 144,415",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "4+0",
           "label": "Match 4",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 2,180",
+          "multiplierPrizes": null,
+          "pariMutuel": true
         },
         {
           "tierKey": "3+0",
           "label": "Match 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 96.2",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "New York's own in-state jackpot game, 6 of 1-59 plus a Bonus Number drawn from the same pool. Confirmed real example: Est. jackpot $10.2 million shown for the 2026-10-14 draw on lotteryusa.com.",
       "overallOddsText": "Overall Odds: 1 in 92.05",
-      "payoutNote": "Non-jackpot tier prize amounts weren't confirmed from a real published payout chart this round (nylottery.ny.gov's own games-catalog API returned an empty odds_prizes array for this game) — shown as tier placeholders pending that figure. Real price is $0.50/play (official site states \"Two Plays: $1\"), not $1 like most other states' own pool games — confirmed, not a typo.",
+      "payoutNote": "Match 5 + Bonus, Match 5 and Match 4 prizes are pari-mutuel and vary each draw. Price is $0.50 per play (two plays for $1).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

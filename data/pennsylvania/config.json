@@ -662,8 +662,8 @@
       "payoutNote": "The Power Play multiplier does not apply to Double Play prizes.",
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
+          "basePrize": 10000000,
+          "isJackpotTier": false,
           "label": "5 + Powerball",
           "multiplierPrizes": null,
           "odds": "292,201,338.00",
@@ -862,20 +862,78 @@
       },
       "payoutTable": [
         {
-          "basePrize": null,
-          "isJackpotTier": true,
-          "label": "Top Prize",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "label": "5 + Millionaire Ball, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+1"
+          "odds": "1 in 22,910,580",
+          "tierKey": "5+1",
+          "cashOption": 18000000
         },
         {
-          "basePrize": null,
+          "basePrize": 100000,
           "isJackpotTier": false,
-          "label": "Match 5",
+          "label": "5 + 0, for life",
           "multiplierPrizes": null,
-          "odds": null,
-          "tierKey": "5+0"
+          "odds": "1 in 5,727,645",
+          "tierKey": "5+0",
+          "cashOption": 2200000
+        },
+        {
+          "tierKey": "4+1",
+          "label": "4 + Millionaire Ball",
+          "basePrize": 7500,
+          "isJackpotTier": false,
+          "odds": "1 in 86,455.02",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 21,613.75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Millionaire Ball",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 1,662.60",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 415.65",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Millionaire Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 97.80",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 24.45",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Millionaire Ball",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 15.65",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -1097,30 +1155,38 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 962,598",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 5,066",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 137",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 11.41",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from the official published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Match 2-4 prizes are fixed. The Match 5 jackpot rolls until won.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1216,21 +1282,85 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 13,983,816",
           "multiplierPrizes": null
         },
         {
           "tierKey": "5",
           "label": "Match 5",
-          "basePrize": null,
+          "basePrize": 1000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 54,201",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 1,032",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 56.66",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10of18",
+          "label": "Match 10+ of 18",
+          "basePrize": 2500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "9of18",
+          "label": "Match 9 of 18",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "8of18",
+          "label": "Match 8 of 18",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7of18",
+          "label": "Match 7 of 18",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "6of18",
+          "label": "Match 6 of 18",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5of18",
+          "label": "Match 5 of 18",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4of18",
+          "label": "Match 4 of 18",
+          "basePrize": 2,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1239,7 +1369,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from the official published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Match 3-5 prizes are fixed. Each play includes three lines (18 numbers); the 'of 18' prizes count matches across all three lines. The Match 6 jackpot rolls until won.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1335,30 +1465,38 @@
           "label": "Match 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 142,506",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,140",
           "multiplierPrizes": null
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 6,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 47.5",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 6.2",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Non-jackpot prize amounts weren't confirmed from the official published chart this round — shown as tier placeholders pending that figure.",
+      "payoutNote": "Match 2-4 prizes are fixed. The Match 5 top prize varies and is split among winners.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1452,15 +1590,63 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box",
+          "label": "Any Order (Box, 2 different digits)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact Order + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box-addon",
+          "label": "Any Order + Wild Ball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontdigit",
+          "label": "Front Digit",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backdigit",
+          "label": "Back Digit",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontdigit-addon",
+          "label": "Front Digit + Wild Ball",
+          "basePrize": 6,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backdigit-addon",
+          "label": "Back Digit + Wild Ball",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1469,19 +1655,23 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "2": "box"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "2": "box-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1569,15 +1759,63 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box",
+          "label": "Any Order (Box, 2 different digits)",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact Order + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box-addon",
+          "label": "Any Order + Wild Ball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontdigit",
+          "label": "Front Digit",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backdigit",
+          "label": "Back Digit",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 10",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontdigit-addon",
+          "label": "Front Digit + Wild Ball",
+          "basePrize": 6,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backdigit-addon",
+          "label": "Back Digit + Wild Ball",
+          "basePrize": 6,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1586,19 +1824,23 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "2": "box"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "2": "box-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1686,31 +1928,71 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "label": "Any Order, 3-way box",
+          "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 80,
+          "isJackpotTier": false,
+          "odds": "1 in 166.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "label": "3-way box + Wild Ball",
+          "basePrize": 72,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 36,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Front/Back Pair + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1719,7 +2001,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1727,14 +2009,16 @@
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "3": "box3way"
+          "3": "box3way",
+          "6": "box6way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1823,31 +2107,71 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "label": "Any Order, 3-way box",
+          "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 80,
+          "isJackpotTier": false,
+          "odds": "1 in 166.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 200,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
           "tierKey": "box3way-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "label": "3-way box + Wild Ball",
+          "basePrize": 72,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 36,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Front/Back Pair + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1856,7 +2180,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1864,14 +2188,16 @@
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
-          "3": "box3way"
+          "3": "box3way",
+          "6": "box6way"
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "3": "box3way-addon"
+          "3": "box3way-addon",
+          "6": "box6way-addon"
         }
       },
       "ocrRule": {
@@ -1960,31 +2286,79 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box",
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 1500,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 390,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 260,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 130,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 60,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -1993,19 +2367,29 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2093,31 +2477,79 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box4way",
+          "label": "Any Order, 4-way box",
+          "basePrize": 1200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way",
+          "label": "Any Order, 6-way box",
+          "basePrize": 800,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way",
+          "label": "Any Order, 12-way box",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way",
+          "label": "Any Order, 24-way box",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 416.7",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 1500,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 390,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 260,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 130,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 60,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -2126,19 +2558,29 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "4": "box4way",
+          "6": "box6way",
+          "12": "box12way",
+          "24": "box24way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2226,31 +2668,183 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 50000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box5way",
+          "label": "Any Order, 5-way box",
+          "basePrize": 10000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Any Order, 10-way box",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way",
+          "label": "Any Order, 20-way box",
+          "basePrize": 2500,
+          "isJackpotTier": false,
+          "odds": "1 in 5,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way",
+          "label": "Any Order, 30-way box",
+          "basePrize": 1700,
+          "isJackpotTier": false,
+          "odds": "1 in 3,333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way",
+          "label": "Any Order, 60-way box",
+          "basePrize": 850,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way",
+          "label": "Any Order, 120-way box",
+          "basePrize": 425,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 12000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "tierKey": "box5way-addon",
+          "label": "5-way box + Wild Ball",
+          "basePrize": 2400,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way-addon",
+          "label": "10-way box + Wild Ball",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way-addon",
+          "label": "20-way box + Wild Ball",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way-addon",
+          "label": "30-way box + Wild Ball",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way-addon",
+          "label": "60-way box + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way-addon",
+          "label": "120-way box + Wild Ball",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontfour",
+          "label": "Front Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontthree",
+          "label": "Front Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backfour",
+          "label": "Back Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backthree",
+          "label": "Back Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "four-addon",
+          "label": "Front/Back Four + Wild Ball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "three-addon",
+          "label": "Front/Back Three + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Front/Back Pair + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -2259,19 +2853,33 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "5": "box5way",
+          "10": "box10way",
+          "20": "box20way",
+          "30": "box30way",
+          "60": "box60way",
+          "120": "box120way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "5": "box5way-addon",
+          "10": "box10way-addon",
+          "20": "box20way-addon",
+          "30": "box30way-addon",
+          "60": "box60way-addon",
+          "120": "box120way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2359,31 +2967,183 @@
         {
           "tierKey": "straight",
           "label": "Exact Order (Straight)",
-          "basePrize": null,
+          "basePrize": 50000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,000",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box",
-          "label": "Any Order (Box)",
-          "basePrize": null,
+          "tierKey": "box5way",
+          "label": "Any Order, 5-way box",
+          "basePrize": 10000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way",
+          "label": "Any Order, 10-way box",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way",
+          "label": "Any Order, 20-way box",
+          "basePrize": 2500,
+          "isJackpotTier": false,
+          "odds": "1 in 5,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way",
+          "label": "Any Order, 30-way box",
+          "basePrize": 1700,
+          "isJackpotTier": false,
+          "odds": "1 in 3,333.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way",
+          "label": "Any Order, 60-way box",
+          "basePrize": 850,
+          "isJackpotTier": false,
+          "odds": "1 in 1,666.7",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way",
+          "label": "Any Order, 120-way box",
+          "basePrize": 425,
+          "isJackpotTier": false,
+          "odds": "1 in 833.3",
           "multiplierPrizes": null
         },
         {
           "tierKey": "straight-addon",
           "label": "Exact Order + Wild Ball",
-          "basePrize": null,
+          "basePrize": 12000,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
         {
-          "tierKey": "box-addon",
-          "label": "Any Order + Wild Ball",
-          "basePrize": null,
+          "tierKey": "box5way-addon",
+          "label": "5-way box + Wild Ball",
+          "basePrize": 2400,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way-addon",
+          "label": "10-way box + Wild Ball",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way-addon",
+          "label": "20-way box + Wild Ball",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way-addon",
+          "label": "30-way box + Wild Ball",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way-addon",
+          "label": "60-way box + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way-addon",
+          "label": "120-way box + Wild Ball",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontfour",
+          "label": "Front Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontthree",
+          "label": "Front Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair",
+          "label": "Front Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backfour",
+          "label": "Back Four",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 10,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backthree",
+          "label": "Back Three",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair",
+          "label": "Back Pair",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "four-addon",
+          "label": "Front/Back Four + Wild Ball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "three-addon",
+          "label": "Front/Back Three + Wild Ball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-addon",
+          "label": "Front/Back Pair + Wild Ball",
+          "basePrize": 30,
           "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
@@ -2392,19 +3152,33 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Wild Ball add-on digit confirmed (lotteryusa.com); non-jackpot/addon prize amounts not yet confirmed from PA's own published chart.",
+      "payoutNote": "Fixed prizes for a $1 play; Wild Ball amounts are for a $1 base play with Wild Ball. Source: lottery.net's published Pennsylvania prize chart. Day and Evening share one chart.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
       "matchRule": {
         "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
-        "boxTierKeysByWayCount": null,
+        "boxTierKeysByWayCount": {
+          "5": "box5way",
+          "10": "box10way",
+          "20": "box20way",
+          "30": "box30way",
+          "60": "box60way",
+          "120": "box120way"
+        },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
-        "addOnBoxTierKeysByWayCount": null
+        "addOnBoxTierKeysByWayCount": {
+          "5": "box5way-addon",
+          "10": "box10way-addon",
+          "20": "box20way-addon",
+          "30": "box30way-addon",
+          "60": "box60way-addon",
+          "120": "box120way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2488,7 +3262,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9:00 AM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
@@ -2591,7 +3438,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1:35 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
@@ -2694,7 +3614,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6:59 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
@@ -2797,7 +3790,80 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 11:00 PM ET",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
