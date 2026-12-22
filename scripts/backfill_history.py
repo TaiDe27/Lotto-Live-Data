@@ -12,7 +12,9 @@ the same way), plus "backfill_source" ("ny-open-data:<dataset id>" = https://dat
 "tx-csv:<file>" = the Texas CSV of that name). latest.json is never touched. Entries already in the archive from a
 scraper win over backfilled ones for the same draw (they carry jackpot and prize data).
 
-Usage: python3 scripts/backfill_history.py [--only powerball,texas-pick3,...]
+Usage: python3 scripts/backfill_history.py [--only powerball,new-york,...] [--recent 60]
+--recent is what .github/workflows/official-results.yml runs every 2 hours, so these games keep getting new
+draws in their archive even when their own scrapers are not running.
 """
 from __future__ import annotations
 
@@ -21,7 +23,7 @@ import csv
 import io
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -31,10 +33,14 @@ from archive_draws import ROOT, draw_key, dump_rows, parse_date, sort_key  # noq
 
 UA = "Mozilla/5.0 (compatible; LottoLiveData/1.0)"
 NY = "https://data.ny.gov/resource/{}.json?$limit=50000&$order=draw_date%20DESC"
+RECENT_DAYS = None  # set by --recent: keep only draws from the last N days (and ask NY Open Data for just those)
 TX = "https://www.texaslottery.com/export/sites/lottery/Games/{}"
 
 
 def get(url: str) -> str:
+    if RECENT_DAYS and url.startswith("https://data.ny.gov/"):
+        since = (datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%dT00:00:00")
+        url += f"&$where=draw_date%3E%3D%27{since}%27"
     r = requests.get(url, headers={"User-Agent": UA}, timeout=120)
     r.raise_for_status()
     return r.text
@@ -178,6 +184,9 @@ SOURCES = {"powerball": ny_powerball, "mega-millions": ny_mega_millions, "new-yo
 def write(game_dir: str, entries: list) -> tuple[int, int]:
     """Adds backfilled draws to the archive; a draw already archived (from a scraper) is kept as is."""
     root = ROOT / game_dir
+    if RECENT_DAYS:
+        cutoff = datetime.now(timezone.utc).replace(tzinfo=None) - timedelta(days=RECENT_DAYS)
+        entries = [e for e in entries if (parse_date(e["draw_date"]) or datetime.min) >= cutoff]
     by_year: dict[int, list] = {}
     for e in entries:
         d = parse_date(e["draw_date"])
@@ -202,10 +211,20 @@ def write(game_dir: str, entries: list) -> tuple[int, int]:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="comma-separated: " + ",".join(SOURCES))
+    ap.add_argument("--recent", type=int, metavar="DAYS", help="only draws from the last DAYS days (scheduled refresh)")
     args = ap.parse_args()
+    global RECENT_DAYS
+    RECENT_DAYS = args.recent
     names = args.only.split(",") if args.only else list(SOURCES)
+    failed = []
     for name in names:
-        for game_dir, entries in SOURCES[name]().items():
+        try:
+            games = SOURCES[name]()
+        except (requests.RequestException, ValueError) as err:
+            print(f"::warning::{name}: {err}")
+            failed.append(name)
+            continue
+        for game_dir, entries in games.items():
             if not (ROOT / game_dir / "latest.json").exists():
                 print(f"skip {game_dir}: no latest.json")
                 continue
@@ -213,7 +232,7 @@ def main() -> int:
             years = sorted({parse_date(e["draw_date"]).year for e in entries if parse_date(e["draw_date"])})
             print(f"{game_dir}: {len(entries)} draws from source ({years[0] if years else '-'}–{years[-1] if years else '-'}), "
                   f"{added} new in archive, {files} file(s) written")
-    return 0
+    return 1 if failed and len(failed) == len(names) else 0
 
 
 if __name__ == "__main__":

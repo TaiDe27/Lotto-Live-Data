@@ -1,0 +1,47 @@
+name: Official results (NY Open Data + Texas CSVs)
+
+# Adds new draws for Powerball, Double Play, Mega Millions, the New York games and the Texas games to their
+# yearly archives (data/<game>/archive/<year>.json) straight from the lotteries' official bulk data, so these
+# games stay current even when their own scrapers are not running. latest.json is not touched (the app reads
+# it); the website merges archive draws newer than latest.json. See scripts/backfill_history.py.
+on:
+  schedule:
+    - cron: "17 */2 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: official-results
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Fetch the last 60 days of official results
+        run: python3 scripts/backfill_history.py --recent 60
+      - name: Commit and push if changed
+        run: |
+          git config user.name "lotto-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No new draws"
+            exit 0
+          fi
+          git commit -m "Official results update $(date -u +%Y-%m-%dT%H:%MZ)"
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            sleep $(( (RANDOM % 120) + 30 ))
+            git pull --rebase origin main
+          done
+          echo "::error::git push failed after 3 attempts"
+          exit 1
