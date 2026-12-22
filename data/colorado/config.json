@@ -1035,12 +1035,47 @@
           "odds": "1 in 32",
           "multiplierPrizes": null,
           "unmultipliedPrize": 3
+        },
+        {
+          "tierKey": "plus-6",
+          "label": "Plus: 6 of 6",
+          "basePrize": 250000,
+          "isJackpotTier": false,
+          "odds": "1 in 3,838,380",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "plus-5",
+          "label": "Plus: 5 of 6",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 18,816",
+          "multiplierPrizes": null,
+          "unmultipliedPrize": 300
+        },
+        {
+          "tierKey": "plus-4",
+          "label": "Plus: 4 of 6",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 456",
+          "multiplierPrizes": null,
+          "unmultipliedPrize": 30
+        },
+        {
+          "tierKey": "plus-3",
+          "label": "Plus: 3 of 6",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 32",
+          "multiplierPrizes": null,
+          "unmultipliedPrize": 4
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $1 million and grows until it's won.",
       "overallOddsText": "Overall Odds: 1 in 30",
-      "payoutNote": "An optional $1 Plus add-on buys a second, separate drawing with its own prize table (up to $250,000) — not modeled here.",
+      "payoutNote": "An optional $1 Plus add-on enters the same numbers in a second, separate drawing with its own prize table (top prize $250,000). Plus prizes are shown for reference only (display-only, not matched); non-top Plus prizes are shown at 2X like the main tiers and scale with the ticket's multiplier (3X/4X/5X).",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/colorado/lotto-plus/latest.json",
         "cachePath": "live/co-lotto-plus/latest.json",
@@ -1159,7 +1194,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Top prize starts at $20,000 and grows until it's won.",
+      "jackpotDescription": "Cash 5's top prize is a fixed $20,000; it does not grow.",
       "overallOddsText": "Overall Odds: 1 in 6.2",
       "payoutNote": "An optional EZ Match add-on offers instant-win prizes from $2 to $500 — not modeled here.",
       "liveMapping": {

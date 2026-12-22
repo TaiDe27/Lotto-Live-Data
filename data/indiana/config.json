@@ -1181,11 +1181,19 @@
           "isJackpotTier": false,
           "odds": "1 in 47",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "2 of 6 (free ticket)",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 6.83",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $1 million and grows until it's won.",
-      "payoutNote": "Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table.",
+      "payoutNote": "Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. 2 of 6 wins a free ticket, shown at its $2 value. Prize levels may be paid on a pari-mutuel basis under certain circumstances.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/hoosier-lotto/latest.json",
         "cachePath": "live/in-hoosier-lotto/latest.json",
@@ -1296,10 +1304,18 @@
           "isJackpotTier": false,
           "odds": "1 in 47",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "2 of 6 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 6.83",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "An optional $1 add-on to a Hoosier Lotto ticket: a second, independent drawing of 6 numbers from the same 1-46 pool with its own fixed (non-growing) prize table, confirmed directly from the official site. If the total payout for the 6-of-6 tier across all winners in one drawing exceeds $2,000,000, winners share that capped pool instead.",
+      "payoutNote": "An optional $1 add-on to a Hoosier Lotto ticket: a second, independent drawing of 6 numbers from the same 1-46 pool with its own fixed (non-growing) prize table, confirmed directly from the official site. If the total payout for the 6-of-6 tier across all winners in one drawing exceeds $2,000,000, winners share that capped pool instead. 2 of 6 wins a free ticket, shown at its $1 value.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/hoosier-lotto-plus/latest.json",
         "cachePath": "live/in-hoosier-lotto-plus/latest.json",
@@ -1402,11 +1418,19 @@
           "isJackpotTier": false,
           "odds": "1 in 157",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "2 of 5 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 12.37",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot grows until it's won.",
-      "payoutNote": "Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. The 2-of-5 tier wins a free ticket rather than a dollar prize, omitted here.",
+      "payoutNote": "Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table. 2 of 5 wins a free Quick Pick ticket, shown at its $1 value. Prize levels may be paid on a pari-mutuel basis under certain circumstances.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/cash5/latest.json",
         "cachePath": "live/in-cash5/latest.json",
@@ -1491,7 +1515,7 @@
           "label": "Straight (exact match)",
           "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
@@ -1499,7 +1523,7 @@
           "label": "Box (3-way)",
           "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
@@ -1507,7 +1531,7 @@
           "label": "Box (6-way)",
           "basePrize": 80,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 167",
           "multiplierPrizes": null
         },
         {
@@ -1568,7 +1592,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown. Under a liability limit, prizes may be paid pari-mutuel and be lower than shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily3/latest.json",
         "cachePath": "live/in-daily3/latest.json",
@@ -1663,7 +1687,7 @@
           "label": "Straight (exact match)",
           "basePrize": 500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null
         },
         {
@@ -1671,7 +1695,7 @@
           "label": "Box (3-way)",
           "basePrize": 160,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 333",
           "multiplierPrizes": null
         },
         {
@@ -1679,7 +1703,7 @@
           "label": "Box (6-way)",
           "basePrize": 80,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 167",
           "multiplierPrizes": null
         },
         {
@@ -1740,7 +1764,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown.",
+      "payoutNote": "Fixed prizes for a $1 play, from the Hoosier Lottery's official prize table, including the optional Superball add-on. 1-Off and Combo bet types are not shown. Under a liability limit, prizes may be paid pari-mutuel and be lower than shown.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/daily3/latest.json",
         "cachePath": "live/in-daily3/latest.json",
@@ -2311,10 +2335,18 @@
           "isJackpotTier": false,
           "odds": "1 in 17,823,422",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "0",
+          "label": "0 of 10 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 21.84",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "BULLSEYE is now modeled: pay $1 extra, and if one of your matched numbers is the BULLSEYE-flagged drawn number, you win an ADDITIONAL separate bonus prize on top of the base match-count prize (confirmed real, cross-checked against hoosierlottery.com's own wording - 'win both the Quick Draw and BULLSEYE prizes'; a 10/10 match with BULLSEYE pays $300,000 base + up to $200,000 bonus = $500,000 total, not a flat $200,000). Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table (based on a $1 wager). Match 0-4 base tiers are omitted since they pay no base cash prize on their own.",
+      "payoutNote": "BULLSEYE is modeled: pay $1 extra, and if one of your matched numbers is the BULLSEYE-flagged drawn number, you win an additional bonus prize on top of the base match-count prize (a 10/10 match with BULLSEYE pays $300,000 base + $200,000 bonus). Prize amounts and odds are from the official Hoosier Lottery Prizes & Odds table ($1 wager). Matching 0 of 10 wins a free ticket, shown at its $1 value; matching 1-4 pays no base prize. If more than $3,000,000 in total is won at Match 10 in one drawing, $3,000,000 is shared among those winning tickets.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/quickdraw/latest.json",
         "cachePath": "live/in-quickdraw-midday/latest.json",
@@ -2526,10 +2558,18 @@
           "isJackpotTier": false,
           "odds": "1 in 17,823,422",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "0",
+          "label": "0 of 10 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 21.84",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "BULLSEYE is now modeled: pay $1 extra, and if one of your matched numbers is the BULLSEYE-flagged drawn number, you win an ADDITIONAL separate bonus prize on top of the base match-count prize (confirmed real, cross-checked against hoosierlottery.com's own wording - 'win both the Quick Draw and BULLSEYE prizes'; a 10/10 match with BULLSEYE pays $300,000 base + up to $200,000 bonus = $500,000 total, not a flat $200,000). Prize amounts and odds confirmed directly from the official Hoosier Lottery site's own Prizes & Odds table (based on a $1 wager). Match 0-4 base tiers are omitted since they pay no base cash prize on their own.",
+      "payoutNote": "BULLSEYE is modeled: pay $1 extra, and if one of your matched numbers is the BULLSEYE-flagged drawn number, you win an additional bonus prize on top of the base match-count prize (a 10/10 match with BULLSEYE pays $300,000 base + $200,000 bonus). Prize amounts and odds are from the official Hoosier Lottery Prizes & Odds table ($1 wager). Matching 0 of 10 wins a free ticket, shown at its $1 value; matching 1-4 pays no base prize. If more than $3,000,000 in total is won at Match 10 in one drawing, $3,000,000 is shared among those winning tickets.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/indiana/quickdraw/latest.json",
         "cachePath": "live/in-quickdraw-evening/latest.json",

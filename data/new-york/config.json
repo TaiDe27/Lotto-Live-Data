@@ -1473,12 +1473,20 @@
           "odds": "1 in 103",
           "multiplierPrizes": null,
           "pariMutuel": true
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 (free ticket)",
+          "basePrize": 1.0,
+          "isJackpotTier": false,
+          "odds": "1 in 9.62",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Take 5 jackpot is pari-mutuel, starting around $100,000.",
       "overallOddsText": null,
-      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play.",
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play, shown at its $1 ticket value.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1594,12 +1602,20 @@
           "odds": "1 in 103",
           "multiplierPrizes": null,
           "pariMutuel": true
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 (free ticket)",
+          "basePrize": 1.0,
+          "isJackpotTier": false,
+          "odds": "1 in 9.62",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Take 5 jackpot is pari-mutuel, starting around $100,000.",
       "overallOddsText": null,
-      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play.",
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play, shown at its $1 ticket value.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1883,7 +1899,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "New York's own in-state jackpot game, 6 of 1-59 plus a Bonus Number drawn from the same pool. Confirmed real example: Est. jackpot $10.2 million shown for the 2026-10-14 draw on lotteryusa.com.",
       "overallOddsText": "Overall Odds: 1 in 92.05",
-      "payoutNote": "Match 5 + Bonus, Match 5 and Match 4 prizes are pari-mutuel and vary each draw. Price is $0.50 per play (two plays for $1).",
+      "payoutNote": "All prizes are pari-mutuel and vary each draw. Match 3 has paid $1 per play in every recent draw. Price is $0.50 per play (two plays for $1); odds shown are per play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

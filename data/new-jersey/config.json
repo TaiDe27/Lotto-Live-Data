@@ -2205,7 +2205,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Pick-6 jackpot starts at $2 million and grows until won.",
       "overallOddsText": null,
-      "payoutNote": "Optional $1 XTRA multiplier (1x-10x non-jackpot prizes) not modeled.",
+      "payoutNote": "XTRA is included with every $2 Pick-6 play: a random x1, x2, x3, x4, x5 or x10 printed on your ticket multiplies non-jackpot prizes. Prizes shown are the x1 amounts. Match 5 and Match 4 are pari-mutuel (about $1,500 and $30 at x1); Match 3 is a fixed $2. Optional $1 Double Play isn't modeled.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2333,7 +2333,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Fixed $250,000 top prize (pari-mutuel), separate second drawing from the same 6/46 pool.",
+      "jackpotDescription": "Separate second drawing from the same 6/46 pool. The top prize is pari-mutuel (about $250,000) and does not roll over.",
       "overallOddsText": null,
       "payoutNote": "Match 6, 5 and 4 prizes are pari-mutuel and vary each draw (top prize about $250,000, does not roll); Match 3 pays a fixed $3. Optional XTRA not modeled.",
       "powerPlay": null,

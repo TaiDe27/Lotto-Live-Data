@@ -839,6 +839,14 @@
           "odds": "1 in 75",
           "tierKey": "3",
           "pariMutuel": true
+        },
+        {
+          "tierKey": "2",
+          "label": "2 numbers (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 9.62",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {
@@ -853,7 +861,7 @@
         "CA"
       ],
       "type": "inStateJackpot",
-      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play."
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play, shown at its $1 ticket value."
     },
     {
       "buyTicketBaseURLs": {},

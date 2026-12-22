@@ -2099,7 +2099,7 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 6,096,454",
           "multiplierPrizes": null
         },
         {
@@ -2107,7 +2107,7 @@
           "label": "Match 5 (one line)",
           "basePrize": 1000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 27,461.5",
           "multiplierPrizes": null
         },
         {
@@ -2115,7 +2115,7 @@
           "label": "Match 4 (one line)",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 610.3",
           "multiplierPrizes": null
         },
         {
@@ -2123,14 +2123,14 @@
           "label": "Match 3 (one line)",
           "basePrize": 2,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 39.2",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "A $2 ticket has 3 lines of 6 numbers (you pick one, two are random); prizes and odds shown are per line. Per $2 ticket the odds are 1 in 2,032,151.7 / 9,154.2 / 203.8 / 13.4. Combined prizes for 5 to 10+ matches across all 18 numbers ($2 to $2,000) aren't shown. Fixed prizes can be paid pari-mutuel if prize liability limits are reached.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

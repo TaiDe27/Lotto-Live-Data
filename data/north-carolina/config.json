@@ -2095,7 +2095,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Fixed $50,000 top prize, separate second drawing (second machine, same 5/43 pool) immediately after the base Cash 5 drawing.",
+      "jackpotDescription": "Set $50,000 top prize that does not roll; separate second drawing (same 5/43 pool) right after the base Cash 5 drawing.",
       "overallOddsText": null,
       "payoutNote": "Top prize ($50,000) and Match 4 ($500) may become pari-mutuel if there are many winners.",
       "powerPlay": null,
@@ -2180,7 +2180,7 @@
       "type": "inStateJackpot",
       "pickRule": {
         "mainCount": 1,
-        "mainRangeLower": 0,
+        "mainRangeLower": 1,
         "mainRangeUpper": 15,
         "mainMustBeUnique": false,
         "specialCount": 0,
@@ -2193,7 +2193,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 31.05",
           "multiplierPrizes": null
         },
         {
@@ -2201,7 +2201,7 @@
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 75",
           "multiplierPrizes": null
         },
         {
@@ -2209,7 +2209,7 @@
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105",
           "multiplierPrizes": null
         },
         {
@@ -2217,7 +2217,7 @@
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 180",
           "multiplierPrizes": null
         },
         {
@@ -2225,7 +2225,7 @@
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 270",
           "multiplierPrizes": null
         },
         {
@@ -2233,7 +2233,7 @@
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 630",
           "multiplierPrizes": null
         },
         {
@@ -2241,7 +2241,7 @@
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,249.99",
           "multiplierPrizes": null
         },
         {
@@ -2249,7 +2249,7 @@
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 4,124.96",
           "multiplierPrizes": null
         },
         {
@@ -2257,14 +2257,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 15,000",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
+      "jackpotDescription": "No jackpot. Each POP's prize (5x-250x the wager) is printed on the ticket at purchase.",
       "overallOddsText": null,
-      "payoutNote": "Same membershipPick mechanic as Indiana/Maine/Maryland/Mississippi/Missouri's Cash POP.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2356,7 +2356,7 @@
       "type": "inStateJackpot",
       "pickRule": {
         "mainCount": 1,
-        "mainRangeLower": 0,
+        "mainRangeLower": 1,
         "mainRangeUpper": 15,
         "mainMustBeUnique": false,
         "specialCount": 0,
@@ -2369,7 +2369,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 31.05",
           "multiplierPrizes": null
         },
         {
@@ -2377,7 +2377,7 @@
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 75",
           "multiplierPrizes": null
         },
         {
@@ -2385,7 +2385,7 @@
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105",
           "multiplierPrizes": null
         },
         {
@@ -2393,7 +2393,7 @@
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 180",
           "multiplierPrizes": null
         },
         {
@@ -2401,7 +2401,7 @@
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 270",
           "multiplierPrizes": null
         },
         {
@@ -2409,7 +2409,7 @@
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 630",
           "multiplierPrizes": null
         },
         {
@@ -2417,7 +2417,7 @@
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,249.99",
           "multiplierPrizes": null
         },
         {
@@ -2425,7 +2425,7 @@
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 4,124.96",
           "multiplierPrizes": null
         },
         {
@@ -2433,14 +2433,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 15,000",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
+      "jackpotDescription": "No jackpot. Each POP's prize (5x-250x the wager) is printed on the ticket at purchase.",
       "overallOddsText": null,
-      "payoutNote": "Same membershipPick mechanic as Indiana/Maine/Maryland/Mississippi/Missouri's Cash POP.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2532,7 +2532,7 @@
       "type": "inStateJackpot",
       "pickRule": {
         "mainCount": 1,
-        "mainRangeLower": 0,
+        "mainRangeLower": 1,
         "mainRangeUpper": 15,
         "mainMustBeUnique": false,
         "specialCount": 0,
@@ -2545,7 +2545,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 31.05",
           "multiplierPrizes": null
         },
         {
@@ -2553,7 +2553,7 @@
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 75",
           "multiplierPrizes": null
         },
         {
@@ -2561,7 +2561,7 @@
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105",
           "multiplierPrizes": null
         },
         {
@@ -2569,7 +2569,7 @@
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 180",
           "multiplierPrizes": null
         },
         {
@@ -2577,7 +2577,7 @@
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 270",
           "multiplierPrizes": null
         },
         {
@@ -2585,7 +2585,7 @@
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 630",
           "multiplierPrizes": null
         },
         {
@@ -2593,7 +2593,7 @@
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,249.99",
           "multiplierPrizes": null
         },
         {
@@ -2601,7 +2601,7 @@
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 4,124.96",
           "multiplierPrizes": null
         },
         {
@@ -2609,14 +2609,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 15,000",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
+      "jackpotDescription": "No jackpot. Each POP's prize (5x-250x the wager) is printed on the ticket at purchase.",
       "overallOddsText": null,
-      "payoutNote": "Same membershipPick mechanic as Indiana/Maine/Maryland/Mississippi/Missouri's Cash POP.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2708,7 +2708,7 @@
       "type": "inStateJackpot",
       "pickRule": {
         "mainCount": 1,
-        "mainRangeLower": 0,
+        "mainRangeLower": 1,
         "mainRangeUpper": 15,
         "mainMustBeUnique": false,
         "specialCount": 0,
@@ -2721,7 +2721,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 31.05",
           "multiplierPrizes": null
         },
         {
@@ -2729,7 +2729,7 @@
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 75",
           "multiplierPrizes": null
         },
         {
@@ -2737,7 +2737,7 @@
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105",
           "multiplierPrizes": null
         },
         {
@@ -2745,7 +2745,7 @@
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 180",
           "multiplierPrizes": null
         },
         {
@@ -2753,7 +2753,7 @@
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 270",
           "multiplierPrizes": null
         },
         {
@@ -2761,7 +2761,7 @@
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 630",
           "multiplierPrizes": null
         },
         {
@@ -2769,7 +2769,7 @@
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,249.99",
           "multiplierPrizes": null
         },
         {
@@ -2777,7 +2777,7 @@
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 4,124.96",
           "multiplierPrizes": null
         },
         {
@@ -2785,14 +2785,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 15,000",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
+      "jackpotDescription": "No jackpot. Each POP's prize (5x-250x the wager) is printed on the ticket at purchase.",
       "overallOddsText": null,
-      "payoutNote": "Same membershipPick mechanic as Indiana/Maine/Maryland/Mississippi/Missouri's Cash POP.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2884,7 +2884,7 @@
       "type": "inStateJackpot",
       "pickRule": {
         "mainCount": 1,
-        "mainRangeLower": 0,
+        "mainRangeLower": 1,
         "mainRangeUpper": 15,
         "mainMustBeUnique": false,
         "specialCount": 0,
@@ -2897,7 +2897,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": "1 in 2.07",
+          "odds": "1 in 31.05",
           "multiplierPrizes": null
         },
         {
@@ -2905,7 +2905,7 @@
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 75",
           "multiplierPrizes": null
         },
         {
@@ -2913,7 +2913,7 @@
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 105",
           "multiplierPrizes": null
         },
         {
@@ -2921,7 +2921,7 @@
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 180",
           "multiplierPrizes": null
         },
         {
@@ -2929,7 +2929,7 @@
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 270",
           "multiplierPrizes": null
         },
         {
@@ -2937,7 +2937,7 @@
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 630",
           "multiplierPrizes": null
         },
         {
@@ -2945,7 +2945,7 @@
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,249.99",
           "multiplierPrizes": null
         },
         {
@@ -2953,7 +2953,7 @@
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 4,124.96",
           "multiplierPrizes": null
         },
         {
@@ -2961,14 +2961,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": "1 in 1,000",
+          "odds": "1 in 15,000",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
+      "jackpotDescription": "No jackpot. Each POP's prize (5x-250x the wager) is printed on the ticket at purchase.",
       "overallOddsText": null,
-      "payoutNote": "Cash POP is not a \"match count\" game: you pick numbers from 1-15, one is drawn, and you win if it is among your picks. The prize is a random multiplier (5x-250x your wager) printed on the ticket at purchase, so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels for reference.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

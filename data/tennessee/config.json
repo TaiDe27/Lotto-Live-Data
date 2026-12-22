@@ -2211,12 +2211,52 @@
           "isJackpotTier": false,
           "odds": "1 in 417",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact Order + Wild Ball",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 699",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 472",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 240",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 123",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3.",
+      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3. Prizes shown are for a 50¢ play; the optional Wild Ball doubles the wager, and Wild Ball prizes shown are for a 50¢ wager with Wild Ball.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2234,7 +2274,10 @@
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "4": "box4way-addon"
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
         }
       },
       "ocrRule": {
@@ -2365,12 +2408,52 @@
           "isJackpotTier": false,
           "odds": "1 in 417",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact Order + Wild Ball",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 699",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 472",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 240",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 123",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3.",
+      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3. Prizes shown are for a 50¢ play; the optional Wild Ball doubles the wager, and Wild Ball prizes shown are for a 50¢ wager with Wild Ball.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2388,7 +2471,10 @@
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "4": "box4way-addon"
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
         }
       },
       "ocrRule": {
@@ -2519,12 +2605,52 @@
           "isJackpotTier": false,
           "odds": "1 in 417",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-addon",
+          "label": "Exact Order + Wild Ball",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-addon",
+          "label": "4-way box + Wild Ball",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 699",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-addon",
+          "label": "6-way box + Wild Ball",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 472",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-addon",
+          "label": "12-way box + Wild Ball",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 240",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-addon",
+          "label": "24-way box + Wild Ball",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 123",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3.",
+      "payoutNote": "Real schedule confirmed from lottery.net's cash-4 page: \"Morning: Monday to Saturday: 9:26 AM CDT\", \"Midday: Monday to Saturday: 12:59 PM CT\", \"Evening: Every day: 6:59 PM CT\" - no Sunday Morning/Midday session. Has a real Wild Ball add-on digit, same mechanic as Cash 3. Prizes shown are for a 50¢ play; the optional Wild Ball doubles the wager, and Wild Ball prizes shown are for a 50¢ wager with Wild Ball.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2542,7 +2668,10 @@
         "teamJackpotTierKey": null,
         "addOnStraightTierKey": "straight-addon",
         "addOnBoxTierKeysByWayCount": {
-          "4": "box4way-addon"
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
         }
       },
       "ocrRule": {

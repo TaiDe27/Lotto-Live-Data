@@ -1225,7 +1225,7 @@
       "doublePlay": null,
       "drawSchedule": "Daily 9:00 PM CT",
       "id": "wi-supercash",
-      "jackpotDescription": "Wisconsin's own 6-of-39 in-state pari-mutuel jackpot game.",
+      "jackpotDescription": "Wisconsin's own 6-of-39 game with a fixed $350,000 top prize; it does not grow.",
       "liveMapping": {
         "addOnDigitField": null,
         "cachePath": "live/wisconsin/super-cash/latest.json",
@@ -1296,8 +1296,65 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Exact per-tier prize amounts are not confirmed (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment); jackpot/top-prize figure is pulled live, lower tiers pending the state's own published figures.",
-      "payoutTable": [],
+      "payoutNote": "Prizes shown are per 50¢ play (minimum purchase two plays for $1). Top prize $350,000 per winner (prize liability limited to $7 million). On draws where the free Doubler is drawn (about 1 in 7), all non-top prizes are doubled; Doubler amounts are shown for reference.",
+      "payoutTable": [
+        {
+          "tierKey": "6",
+          "label": "6 of 6",
+          "basePrize": 350000,
+          "isJackpotTier": true,
+          "odds": "1 in 3,262,623",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5",
+          "label": "5 of 6",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 16,478",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "4 of 6",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 412",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "3 of 6",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 30",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5-doubler",
+          "label": "5 of 6 (Doubler draw)",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4-doubler",
+          "label": "4 of 6 (Doubler draw)",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3-doubler",
+          "label": "3 of 6 (Doubler draw)",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "pickRule": {
         "mainCount": 6,
         "mainMustBeUnique": true,

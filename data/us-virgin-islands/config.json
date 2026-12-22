@@ -1092,24 +1092,26 @@
         {
           "tierKey": "4",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 120,
           "isJackpotTier": false,
           "odds": "1 in 855",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "unmultipliedPrize": 60
         },
         {
           "tierKey": "3",
           "label": "Match 3",
-          "basePrize": null,
+          "basePrize": 8,
           "isJackpotTier": false,
           "odds": "1 in 38.85",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "unmultipliedPrize": 4
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Lucky Pick's companion Double Play drawing.",
       "overallOddsText": null,
-      "payoutNote": "Fixed top prize of US$10,000. Match 4 pays $120-$600 and Match 3 $8-$40, depending on the 2X-10X multiplier printed on each ticket.",
+      "payoutNote": "Fixed top prize of US$10,000. Every ticket prints its own 2X-10X multiplier: Match 4 pays $120-$600 and Match 3 $8-$40. Amounts shown are the 2X minimum.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1205,16 +1207,16 @@
       "payoutTable": [
         {
           "tierKey": "4+1",
-          "label": "Match 4 + Cash Ball",
-          "basePrize": null,
+          "label": "Match 4 + Cash Ball, $2,000 a month for 5 years",
+          "basePrize": 2000,
           "isJackpotTier": false,
           "odds": "1 in 314,160",
           "multiplierPrizes": null
         },
         {
           "tierKey": "4+0",
-          "label": "Match 4",
-          "basePrize": null,
+          "label": "Match 4, $1,000 a month for 1 year",
+          "basePrize": 1000,
           "isJackpotTier": false,
           "odds": "1 in 62,832",
           "multiplierPrizes": null
@@ -1253,7 +1255,7 @@
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "The Caribbean Lottery's Pay Day jackpot game, offered in USVI.",
+      "jackpotDescription": "The Caribbean Lottery's Pay Day game, offered in USVI. Top prize: $2,000 a month for 5 years.",
       "overallOddsText": null,
       "payoutNote": "Top prize $2,000 a month for 5 years; Match 4 pays $1,000 a month for 1 year. Lower prizes are fixed base amounts ($50/$15/$5/$2) multiplied by the 2X-10X multiplier printed on each ticket.",
       "powerPlay": null,

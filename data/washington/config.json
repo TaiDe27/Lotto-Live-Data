@@ -981,14 +981,14 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Real sub-jackpot figures confirmed from walottery.com's own Past Drawings results (4of5=$150, 3of5=$15). 2of5 wins a free Hit 5 ticket (non-cash) and is not modeled.",
+      "payoutNote": "Sub-jackpot prizes confirmed from walottery.com's own Past Drawings results (4of5=$150, 3of5=$15). 2of5 wins a free Hit 5 ticket, shown at its $1 value. If several tickets match all 5, the Cashpot is shared equally.",
       "payoutTable": [
         {
           "basePrize": null,
           "isJackpotTier": true,
           "label": "Match 5 of 5",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 850,668",
           "tierKey": "5"
         },
         {
@@ -996,7 +996,7 @@
           "isJackpotTier": false,
           "label": "Match 4 of 5",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 4,598",
           "tierKey": "4"
         },
         {
@@ -1004,8 +1004,16 @@
           "isJackpotTier": false,
           "label": "Match 3 of 5",
           "multiplierPrizes": null,
-          "odds": null,
+          "odds": "1 in 128",
           "tierKey": "3"
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 of 5 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 10.95",
+          "multiplierPrizes": null
         }
       ],
       "pickRule": {

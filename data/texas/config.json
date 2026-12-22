@@ -1027,12 +1027,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 90,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1106,7 +1130,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1115,8 +1139,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       }
     },
     {
@@ -1159,12 +1186,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 90,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1238,7 +1289,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1247,8 +1298,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       }
     },
     {
@@ -1291,12 +1345,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 90,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1370,7 +1448,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1379,8 +1457,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       }
     },
     {
@@ -1423,12 +1504,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 90,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1502,7 +1607,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1511,8 +1616,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       }
     },
     {
@@ -1595,12 +1703,60 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Pair + Fireball (1 win)",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1674,7 +1830,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -1685,8 +1841,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       }
     },
     {
@@ -1769,12 +1930,60 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Pair + Fireball (1 win)",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1848,7 +2057,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -1859,8 +2068,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       }
     },
     {
@@ -1943,12 +2157,60 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Pair + Fireball (1 win)",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2022,7 +2284,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -2033,8 +2295,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       }
     },
     {
@@ -2117,12 +2384,60 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 675,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 170,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 28,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pair-fireball",
+          "label": "Pair + Fireball (1 win)",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Fixed-prize digit game, no jackpot.",
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL add-on digit is captured, but its prizes are not modeled.",
+      "payoutNote": "Prizes shown are for a $0.50 play (set prizes; a $1 play pays double). Optional FIREBALL doubles the play cost (50¢ play + 50¢ FIREBALL); FIREBALL prizes shown are for one winning FIREBALL combination on a 50¢ base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2196,7 +2511,7 @@
         "addOnMarkerPattern": "FIREBALL\\s*[·\\-=:]?\\s*(YES|NO)"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -2207,8 +2522,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       }
     },
     {

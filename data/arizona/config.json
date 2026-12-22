@@ -1456,7 +1456,7 @@
         },
         {
           "tierKey": "1+0",
-          "label": "Match 1 (1 white + 0 red) - free ticket",
+          "label": "Match 1 (1 white + 0 red) (free ticket)",
           "basePrize": 1,
           "isJackpotTier": false,
           "odds": "1 in 7.97",
@@ -1464,7 +1464,7 @@
         },
         {
           "tierKey": "0+1",
-          "label": "Match 1 (0 white + 1 red) - free ticket",
+          "label": "Match 1 (0 white + 1 red) (free ticket)",
           "basePrize": 1,
           "isJackpotTier": false,
           "odds": "1 in 7.97",
@@ -1720,6 +1720,30 @@
           "isJackpotTier": false,
           "odds": "1 in 11",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4-extra",
+          "label": "4 of 5 with EXTRA!",
+          "basePrize": 1000,
+          "isJackpotTier": false,
+          "odds": "1 in 4,163",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3-extra",
+          "label": "3 of 5 with EXTRA!",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 119",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2-extra",
+          "label": "2 of 5 with EXTRA!",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 11",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1793,7 +1817,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": true,
         "addOnMarkerPattern": null
-      }
+      },
+      "payoutNote": "EXTRA! is an optional add-on; the EXTRA! prizes are shown for reference only (display-only, the app does not track whether a ticket has EXTRA!)."
     },
     {
       "id": "az-triple-twist",

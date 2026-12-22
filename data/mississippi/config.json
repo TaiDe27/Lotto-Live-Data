@@ -1272,12 +1272,20 @@
           "isJackpotTier": false,
           "odds": "1 in 74.6",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 (free ticket)",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 8.00",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Match 5's jackpot starts at $75,000 and grows until it's won.",
       "overallOddsText": null,
-      "payoutNote": "All prizes except the jackpot are set cash amounts. 2 of 5 wins a free ticket (not shown). A $1 Multiplier add-on also exists and isn't modeled here.",
+      "payoutNote": "All prizes except the jackpot are set cash amounts. 2 of 5 wins a free ticket, shown at its $2 ticket value. A $1 Multiplier add-on also exists and isn't modeled here.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1391,12 +1399,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on is not modeled.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on doubles the cost ($1 play + $1 Fireball); Fireball prizes shown are for one winning Fireball combination on a $1 base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1460,7 +1492,7 @@
         "winnersByTier": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1469,8 +1501,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1519,12 +1554,36 @@
           "isJackpotTier": false,
           "odds": "1 in 166.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 180,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball (1 win)",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 133",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 69",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on is not modeled.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on doubles the cost ($1 play + $1 Fireball); Fireball prizes shown are for one winning Fireball combination on a $1 base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1588,7 +1647,7 @@
         "winnersByTier": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "3": "box3way",
@@ -1597,8 +1656,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1663,12 +1725,52 @@
           "isJackpotTier": false,
           "odds": "1 in 416.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on is not modeled.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on doubles the cost ($1 play + $1 Fireball); Fireball prizes shown are for one winning Fireball combination on a $1 base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1732,7 +1834,7 @@
         "winnersByTier": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -1743,8 +1845,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1809,12 +1916,52 @@
           "isJackpotTier": false,
           "odds": "1 in 416.67",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball (1 win)",
+          "basePrize": 1350,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball (1 win)",
+          "basePrize": 340,
+          "isJackpotTier": false,
+          "odds": "1 in 758",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball (1 win)",
+          "basePrize": 224,
+          "isJackpotTier": false,
+          "odds": "1 in 521",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball (1 win)",
+          "basePrize": 112,
+          "isJackpotTier": false,
+          "odds": "1 in 278",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball (1 win)",
+          "basePrize": 56,
+          "isJackpotTier": false,
+          "odds": "1 in 149",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on is not modeled.",
+      "payoutNote": "Prizes shown are for a $1 play (set prizes per the official Mississippi Lottery prize chart). Optional Fireball add-on doubles the cost ($1 play + $1 Fireball); Fireball prizes shown are for one winning Fireball combination on a $1 base play.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1878,7 +2025,7 @@
         "winnersByTier": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "4": "box4way",
@@ -1889,8 +2036,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",

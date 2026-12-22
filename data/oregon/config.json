@@ -629,12 +629,20 @@
           "isJackpotTier": false,
           "odds": "1 in 53.45",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3-kicker",
+          "label": "Match 3 with Kicker",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 53.45",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Every Monday, Wednesday & Saturday, 7:29 PM PT'.",
+      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Every Monday, Wednesday & Saturday, 7:29 PM PT'. Optional Kicker (+$1 per $1 played) multiplies Match 4 and Match 5 prizes by 4 and pays $4 for Match 3 (Kicker prizes display-only).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -727,9 +735,9 @@
       "payoutTable": [
         {
           "tierKey": "4",
-          "label": "Match 4",
-          "basePrize": null,
-          "isJackpotTier": true,
+          "label": "Match 4, $1,000 a week for life",
+          "basePrize": 1000,
+          "isJackpotTier": false,
           "odds": null,
           "multiplierPrizes": null
         },
@@ -960,7 +968,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.'",
+      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.' Prizes shown are for a $1 wager; a $0.50 wager pays half.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1180,7 +1188,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.'",
+      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.' Prizes shown are for a $1 wager; a $0.50 wager pays half.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1400,7 +1408,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.'",
+      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.' Prizes shown are for a $1 wager; a $0.50 wager pays half.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1620,7 +1628,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.'",
+      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Drawings: Daily at 1 PM, 4PM, 7PM and 10 PM PT.' Prizes shown are for a $1 wager; a $0.50 wager pays half.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1723,11 +1731,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 7AM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1829,11 +1910,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 8AM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1935,11 +2089,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9AM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2041,11 +2268,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 10AM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2147,11 +2447,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 11AM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2253,11 +2626,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 12PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2359,11 +2805,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2465,11 +2984,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 2PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2571,11 +3163,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 3PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2677,11 +3342,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 4PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2783,11 +3521,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 5PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2889,11 +3700,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 6PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -2995,11 +3879,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 7PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -3101,11 +4058,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 8PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -3207,11 +4237,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -3313,11 +4416,84 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 10PM PT",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "5x",
+          "label": "5x your wager",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 31.05",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "7x",
+          "label": "7x your wager",
+          "basePrize": 7,
+          "isJackpotTier": false,
+          "odds": "1 in 75",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "10x",
+          "label": "10x your wager",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 105",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "15x",
+          "label": "15x your wager",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 180",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "20x",
+          "label": "20x your wager",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 270",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "25x",
+          "label": "25x your wager",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 630",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "50x",
+          "label": "50x your wager",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 2,249.99",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "100x",
+          "label": "100x your wager",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 4,124.96",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "250x",
+          "label": "250x your wager",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Instant-multiplier variable-pick game — no jackpot/payout table (real prize is a random per-ticket multiplier the public draw data can't reveal).",
       "overallOddsText": null,
-      "payoutNote": "16 sessions/day (hourly 7AM-10PM PT, confirmed from oregonlottery.org's own text: \"Pick a number from 1 – 15 and if it matches the number drawn, you win! ... DRAWINGS Hourly from 7 AM to 10 PM PT\") — exceeds this project's standing ≤ 10-draws/day rule, built as an explicit user-reviewed exception for this one game. Real draw instant is :59 past the hour before the labeled session. Same membershipPick mechanic as every other state's Cash POP in this project.",
+      "payoutNote": "Your prize is printed on your ticket when you buy it: a random 5x to 250x your wager. The draw only decides whether your number wins. Amounts and odds shown are for a $1 wager ($2, $5 and $10 wagers pay the same multiples, with slightly different odds). Overall odds: 1 in 15 per number played.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

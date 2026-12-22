@@ -852,7 +852,7 @@
           "label": "Exact + Wicked Bonus",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 357",
           "multiplierPrizes": null
         },
         {
@@ -860,7 +860,7 @@
           "label": "3-way + Wicked Bonus",
           "basePrize": 66,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 122",
           "multiplierPrizes": null
         },
         {
@@ -868,7 +868,7 @@
           "label": "6-way + Wicked Bonus",
           "basePrize": 34,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 62",
           "multiplierPrizes": null
         },
         {
@@ -876,14 +876,14 @@
           "label": "First 2/Last 2/First & Last + Wicked Bonus",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 36",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart.",
+      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart. Optional Wicked Bonus add-on doubles the cost of each play; Wicked Bonus prizes are separate and in addition to base-game wins.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -948,8 +948,11 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-addon",
+          "6": "box6way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1020,7 +1023,7 @@
           "label": "Exact + Wicked Bonus",
           "basePrize": 1500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,703",
           "multiplierPrizes": null
         },
         {
@@ -1028,7 +1031,7 @@
           "label": "4-way + Wicked Bonus",
           "basePrize": 380,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 699",
           "multiplierPrizes": null
         },
         {
@@ -1036,7 +1039,7 @@
           "label": "6-way + Wicked Bonus",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 472",
           "multiplierPrizes": null
         },
         {
@@ -1044,7 +1047,7 @@
           "label": "12-way + Wicked Bonus",
           "basePrize": 128,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 240",
           "multiplierPrizes": null
         },
         {
@@ -1052,14 +1055,14 @@
           "label": "24-way + Wicked Bonus",
           "basePrize": 64,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart.",
+      "payoutNote": "Fixed prizes per $1 play, from the Mass Lottery's official prize chart. Optional Wicked Bonus add-on doubles the cost of each play; Wicked Bonus prizes are separate and in addition to base-game wins.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1126,8 +1129,13 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-addon",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-addon",
+          "6": "box6way-addon",
+          "12": "box12way-addon",
+          "24": "box24way-addon"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",

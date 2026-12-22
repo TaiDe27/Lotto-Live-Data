@@ -1078,15 +1078,15 @@
         },
         {
           "tierKey": "2",
-          "label": "2 of 5",
-          "basePrize": 0,
+          "label": "2 of 5 (free ticket)",
+          "basePrize": 1,
           "isJackpotTier": false,
-          "odds": "1 in 10",
+          "odds": "1 in 8.39",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "5/4/3-of-5 prizes are pari-mutuel (shared among winners, varies by draw); 2-of-5 wins a free Quick Pick ticket.",
+      "payoutNote": "5/4/3-of-5 prizes are pari-mutuel (shared among winners, varies by draw); 2-of-5 wins a free Quick Pick ticket, shown at its $1 value.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/fantasy5/latest.json",
         "cachePath": "live/fl-fantasy5/latest.json",
@@ -1197,15 +1197,15 @@
         },
         {
           "tierKey": "2",
-          "label": "2 of 5",
-          "basePrize": 0,
+          "label": "2 of 5 (free ticket)",
+          "basePrize": 1,
           "isJackpotTier": false,
-          "odds": "1 in 10",
+          "odds": "1 in 8.39",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "5/4/3-of-5 prizes are pari-mutuel (shared among winners, varies by draw); 2-of-5 wins a free Quick Pick ticket.",
+      "payoutNote": "5/4/3-of-5 prizes are pari-mutuel (shared among winners, varies by draw); 2-of-5 wins a free Quick Pick ticket, shown at its $1 value.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/fantasy5/latest.json",
         "cachePath": "live/fl-fantasy5/latest.json",
@@ -1319,10 +1319,42 @@
           "isJackpotTier": false,
           "odds": "1 in 10",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box2way-fireball",
+          "label": "Any Order + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontnumber-fireball",
+          "label": "Front Number + Fireball",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 5",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backnumber-fireball",
+          "label": "Back Number + Fireball",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 5",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick2/latest.json",
         "cachePath": "live/fl-pick2/latest.json",
@@ -1382,7 +1414,8 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1391,7 +1424,7 @@
         "addOnMarkerPattern": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "2": "box2way"
@@ -1399,8 +1432,10 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "2": "box2way-fireball"
+        }
       }
     },
     {
@@ -1451,10 +1486,42 @@
           "isJackpotTier": false,
           "odds": "1 in 10",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 50",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box2way-fireball",
+          "label": "Any Order + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontnumber-fireball",
+          "label": "Front Number + Fireball",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 5",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backnumber-fireball",
+          "label": "Back Number + Fireball",
+          "basePrize": 3,
+          "isJackpotTier": false,
+          "odds": "1 in 5",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick2/latest.json",
         "cachePath": "live/fl-pick2/latest.json",
@@ -1514,7 +1581,8 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1523,7 +1591,7 @@
         "addOnMarkerPattern": null
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "2": "box2way"
@@ -1531,8 +1599,10 @@
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
         "teamJackpotTierKey": null,
-        "addOnStraightTierKey": null,
-        "addOnBoxTierKeysByWayCount": null
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "2": "box2way-fireball"
+        }
       }
     },
     {
@@ -1591,10 +1661,50 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball",
+          "basePrize": 68,
+          "isJackpotTier": false,
+          "odds": "1 in 111",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball",
+          "basePrize": 34,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-fireball",
+          "label": "Front Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-fireball",
+          "label": "Back Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 33",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick3/latest.json",
         "cachePath": "live/fl-pick3/latest.json",
@@ -1654,10 +1764,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "6": "box6way",
@@ -1665,7 +1776,12 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1730,10 +1846,50 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box3way-fireball",
+          "label": "3-way box + Fireball",
+          "basePrize": 68,
+          "isJackpotTier": false,
+          "odds": "1 in 111",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball",
+          "basePrize": 34,
+          "isJackpotTier": false,
+          "odds": "1 in 56",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-fireball",
+          "label": "Front Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 33",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-fireball",
+          "label": "Back Pair + Fireball",
+          "basePrize": 20,
+          "isJackpotTier": false,
+          "odds": "1 in 33",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick3/latest.json",
         "cachePath": "live/fl-pick3/latest.json",
@@ -1793,10 +1949,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "6": "box6way",
@@ -1804,7 +1961,12 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "3": "box3way-fireball",
+          "6": "box6way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -1893,10 +2055,74 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball",
+          "basePrize": 380,
+          "isJackpotTier": false,
+          "odds": "1 in 625",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball",
+          "basePrize": 252,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball",
+          "basePrize": 126,
+          "isJackpotTier": false,
+          "odds": "1 in 208",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 104",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-fireball",
+          "label": "Front Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair-fireball",
+          "label": "Mid Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-fireball",
+          "label": "Back Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick4/latest.json",
         "cachePath": "live/fl-pick4/latest.json",
@@ -1956,10 +2182,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "24": "box24way",
@@ -1969,7 +2196,14 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2058,10 +2292,74 @@
           "isJackpotTier": false,
           "odds": "1 in 100",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 1500,
+          "isJackpotTier": false,
+          "odds": "1 in 2,500",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box4way-fireball",
+          "label": "4-way box + Fireball",
+          "basePrize": 380,
+          "isJackpotTier": false,
+          "odds": "1 in 625",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box6way-fireball",
+          "label": "6-way box + Fireball",
+          "basePrize": 252,
+          "isJackpotTier": false,
+          "odds": "1 in 416.67",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box12way-fireball",
+          "label": "12-way box + Fireball",
+          "basePrize": 126,
+          "isJackpotTier": false,
+          "odds": "1 in 208",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box24way-fireball",
+          "label": "24-way box + Fireball",
+          "basePrize": 62,
+          "isJackpotTier": false,
+          "odds": "1 in 104",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "frontpair-fireball",
+          "label": "Front Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "midpair-fireball",
+          "label": "Mid Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "backpair-fireball",
+          "label": "Back Pair + Fireball",
+          "basePrize": 15,
+          "isJackpotTier": false,
+          "odds": "1 in 25",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. Fireball pair/number prizes are shown for reference only.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick4/latest.json",
         "cachePath": "live/fl-pick4/latest.json",
@@ -2121,10 +2419,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "24": "box24way",
@@ -2134,7 +2433,14 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "4": "box4way-fireball",
+          "6": "box6way-fireball",
+          "12": "box12way-fireball",
+          "24": "box24way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2215,10 +2521,66 @@
           "isJackpotTier": false,
           "odds": "1 in 833.33",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 12000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box5way-fireball",
+          "label": "5-way box + Fireball",
+          "basePrize": 2400,
+          "isJackpotTier": false,
+          "odds": "1 in 4,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way-fireball",
+          "label": "10-way box + Fireball",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way-fireball",
+          "label": "20-way box + Fireball",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way-fireball",
+          "label": "30-way box + Fireball",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way-fireball",
+          "label": "60-way box + Fireball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way-fireball",
+          "label": "120-way box + Fireball",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. ",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick5/latest.json",
         "cachePath": "live/fl-pick5/latest.json",
@@ -2278,10 +2640,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "120": "box120way",
@@ -2293,7 +2656,16 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "5": "box5way-fireball",
+          "10": "box10way-fireball",
+          "20": "box20way-fireball",
+          "30": "box30way-fireball",
+          "60": "box60way-fireball",
+          "120": "box120way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",
@@ -2374,10 +2746,66 @@
           "isJackpotTier": false,
           "odds": "1 in 833.33",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "straight-fireball",
+          "label": "Straight + Fireball",
+          "basePrize": 12000,
+          "isJackpotTier": false,
+          "odds": "1 in 20,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box5way-fireball",
+          "label": "5-way box + Fireball",
+          "basePrize": 2400,
+          "isJackpotTier": false,
+          "odds": "1 in 4,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box10way-fireball",
+          "label": "10-way box + Fireball",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": "1 in 2,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box20way-fireball",
+          "label": "20-way box + Fireball",
+          "basePrize": 600,
+          "isJackpotTier": false,
+          "odds": "1 in 1,000",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box30way-fireball",
+          "label": "30-way box + Fireball",
+          "basePrize": 400,
+          "isJackpotTier": false,
+          "odds": "1 in 667",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box60way-fireball",
+          "label": "60-way box + Fireball",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 333",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "box120way-fireball",
+          "label": "120-way box + Fireball",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": "1 in 167",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes shown are for a $1 play; optional Fireball add-on (extra drawn digit that can substitute into your combo) doubles the wager.",
+      "payoutNote": "Prizes shown are for a $1 play. Optional Fireball add-on doubles the wager ($1 play + $1 Fireball); Fireball prizes shown are for a $1 base play, per Fireball winning combination. ",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/florida/pick5/latest.json",
         "cachePath": "live/fl-pick5/latest.json",
@@ -2437,10 +2865,11 @@
           "guardField": null
         },
         "multiplierField": null,
-        "winnersByTier": null
+        "winnersByTier": null,
+        "addOnDigitField": "fireball"
       },
       "matchRule": {
-        "kind": "positionalDigits",
+        "kind": "positionalDigitsWithAddOn",
         "straightTierKey": "straight",
         "boxTierKeysByWayCount": {
           "120": "box120way",
@@ -2452,7 +2881,16 @@
         },
         "teamCount": null,
         "teamMatchTierKeyTemplate": null,
-        "teamJackpotTierKey": null
+        "teamJackpotTierKey": null,
+        "addOnStraightTierKey": "straight-fireball",
+        "addOnBoxTierKeysByWayCount": {
+          "5": "box5way-fireball",
+          "10": "box10way-fireball",
+          "20": "box20way-fireball",
+          "30": "box30way-fireball",
+          "60": "box60way-fireball",
+          "120": "box120way-fireball"
+        }
       },
       "ocrRule": {
         "boardSplitKind": "letterLabelElseTwoDigitStart",

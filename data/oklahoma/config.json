@@ -1422,6 +1422,14 @@
           "isJackpotTier": false,
           "odds": "1 in 81.07",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 8.39",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},

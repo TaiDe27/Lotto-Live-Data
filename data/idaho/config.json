@@ -1255,7 +1255,7 @@
           "label": "5 of 5",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 1,221,759",
           "multiplierPrizes": null
         },
         {
@@ -1263,7 +1263,7 @@
           "label": "4 of 5",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 6,109",
           "multiplierPrizes": null
         },
         {
@@ -1271,21 +1271,21 @@
           "label": "3 of 5",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 157",
           "multiplierPrizes": null
         },
         {
           "tierKey": "2",
-          "label": "2 of 5",
-          "basePrize": 0,
+          "label": "2 of 5 (free ticket)",
+          "basePrize": 0.5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 12.37",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $20,000 and grows until it's won.",
-      "payoutNote": "2-of-5 wins a free ticket, not cash.",
+      "payoutNote": "2-of-5 wins a free quick-pick ticket, not cash. Odds shown are per $0.50 play; the Idaho Lottery lists them per $1 (two plays): 1:610,880, 1:3,054, 1:78, 1:6.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/idaho/idaho-cash/latest.json",
         "cachePath": "live/idaho-cash/latest.json",

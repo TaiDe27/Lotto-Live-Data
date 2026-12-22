@@ -1456,7 +1456,7 @@
         },
         {
           "tierKey": "1+0",
-          "label": "Match 1 (1 white + 0 red) - free ticket",
+          "label": "Match 1 (1 white + 0 red) (free ticket)",
           "basePrize": 1,
           "isJackpotTier": false,
           "odds": "1 in 7.97",
@@ -1464,7 +1464,7 @@
         },
         {
           "tierKey": "0+1",
-          "label": "Match 1 (0 white + 1 red) - free ticket",
+          "label": "Match 1 (0 white + 1 red) (free ticket)",
           "basePrize": 1,
           "isJackpotTier": false,
           "odds": "1 in 7.97",
@@ -1589,12 +1589,20 @@
           "isJackpotTier": false,
           "odds": "1 in 111",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2",
+          "label": "Match 2 (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 10.05",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": "Pick 5's jackpot starts at $50,000 and grows by $10,000 each drawing until won.",
+      "jackpotDescription": "Pick 5's jackpot starts at $50,000 and grows each time it is not won. Multiple winners share it equally.",
       "overallOddsText": null,
-      "payoutNote": "Match 4 and Match 3 are set prizes (paid pari-mutuel only in unusual circumstances). 2 of 5 wins a free $1 Quick Pick (not shown).",
+      "payoutNote": "Match 4 and Match 3 are set prizes (paid pari-mutuel only in unusual circumstances, which would be lower than shown). 2 of 5 wins a free $1 Quick Pick, shown at its $1 value.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
