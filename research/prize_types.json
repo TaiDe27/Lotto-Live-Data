@@ -1,0 +1,1634 @@
+{
+ "_about": "Which prize tiers are fixed and which vary every draw (pari-mutuel: the tier's pool shared by its winners). Odds never change; only prizes do. 'evidence' says how each verdict was reached. Verified 2026-12-22 (CA/FL/NY/TX/national by hand from per-draw data; the other 39 states by six research passes restricted to each state's already-verified scraper sites). Status per game: verified | pending (official rules not yet checked).",
+ "_method": "Per-draw official prize data: a tier whose amount differs between draws is pari-mutuel; one that is identical across 6+ draws is fixed.",
+ "games": {
+  "ca-superlotto-plus": {
+   "status": "verified",
+   "pariMutuel": [
+    "5+1",
+    "5+0",
+    "4+1",
+    "4+0",
+    "3+1",
+    "3+0",
+    "2+1",
+    "1+1"
+   ],
+   "fixed": [
+    "0+1"
+   ],
+   "evidence": "calottery.com /api/DrawGameApi/DrawGamePastDrawResults/8, 20 draws: every tier but Mega-only ($1) varies"
+  },
+  "ca-fantasy5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5",
+    "4",
+    "3"
+   ],
+   "fixed": [
+    "2 (free play)"
+   ],
+   "evidence": "calottery API game 10, 20 draws"
+  },
+  "ca-daily3": {
+   "status": "verified",
+   "pariMutuel": [
+    "straight",
+    "box",
+    "straight/box",
+    "box only"
+   ],
+   "fixed": [],
+   "evidence": "calottery API game 9, 20 draws: straight $289-$440+; config's 'typical' amounts are not real prizes"
+  },
+  "ca-daily4": {
+   "status": "verified",
+   "pariMutuel": [
+    "straight",
+    "box",
+    "straight/box",
+    "box only"
+   ],
+   "fixed": [],
+   "evidence": "calottery API game 14, 20 draws: straight $3,521-$4,493 (config says $5,000)"
+  },
+  "ca-dailyderby": {
+   "status": "verified",
+   "pariMutuel": [
+    "all tiers"
+   ],
+   "fixed": [],
+   "evidence": "calottery API game 11, 20 draws"
+  },
+  "ny-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "Jackpot",
+    "Second (5+bonus)",
+    "Third (5)",
+    "Fourth (4)"
+   ],
+   "fixed": [
+    "Fifth (3) $1"
+   ],
+   "evidence": "nylottery.ny.gov drupal-api winning_numbers nid=26, 25 draws"
+  },
+  "ny-take5": {
+   "status": "verified",
+   "pariMutuel": [
+    "First (5)",
+    "Second (4)",
+    "Third (3)"
+   ],
+   "fixed": [
+    "Fourth (2) free play"
+   ],
+   "evidence": "drupal-api nid=36, 25 draws"
+  },
+  "ny-pick10": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "all"
+   ],
+   "evidence": "drupal-api nid=56 publishes no per-draw prize amounts (fixed prize chart)"
+  },
+  "ny-numbers": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "all"
+   ],
+   "evidence": "drupal-api nid=41: no per-draw amounts"
+  },
+  "ny-win4": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "all"
+   ],
+   "evidence": "drupal-api nid=46: no per-draw amounts"
+  },
+  "tx-lotto-texas": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot)",
+    "5",
+    "4"
+   ],
+   "fixed": [
+    "3 ($3)"
+   ],
+   "evidence": "texaslottery.com draw detail pages, 6 draws: 5-of-6 $1,204-$1,654 (config says $2,000), 4-of-6 $36-$52 (config $50)"
+  },
+  "tx-texas-two-step": {
+   "status": "verified",
+   "pariMutuel": [
+    "4+bonus",
+    "4",
+    "3+bonus",
+    "3",
+    "2+bonus"
+   ],
+   "fixed": [
+    "1+bonus $7",
+    "0+bonus $5"
+   ],
+   "evidence": "texaslottery.com detail pages, 6 draws"
+  },
+  "tx-cash-five": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $25,000",
+    "4 $350",
+    "3 $15"
+   ],
+   "evidence": "texaslottery.com detail pages, 6 draws identical"
+  },
+  "tx-all-or-nothing": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "all"
+   ],
+   "evidence": "texaslottery.com detail pages, 6 draws identical ($250,000 top)"
+  },
+  "fl-fantasy5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5",
+    "4",
+    "3"
+   ],
+   "fixed": [
+    "2 free ticket"
+   ],
+   "evidence": "floridalottery.com API tiers in 73 archived draws"
+  },
+  "fl-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (rolling jackpot)"
+   ],
+   "fixed": [
+    "5",
+    "4",
+    "3 (x XTRA multiplier)",
+    "2 free ticket"
+   ],
+   "evidence": "floridalottery.com API tiers, 13 archived draws"
+  },
+  "fl-jackpot-triple-play": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot)",
+    "5",
+    "4"
+   ],
+   "fixed": [
+    "3",
+    "Combo prizes"
+   ],
+   "evidence": "floridalottery.com API tiers, 12 archived draws"
+  },
+  "powerball": {
+   "status": "verified",
+   "pariMutuel": [
+    "jackpot",
+    "all tiers in California only"
+   ],
+   "fixed": [
+    "non-jackpot tiers outside California"
+   ],
+   "evidence": "national prize chart (fixed); California law pays every tier pari-mutuel"
+  },
+  "mega-millions": {
+   "status": "verified",
+   "pariMutuel": [
+    "jackpot",
+    "all tiers in California only"
+   ],
+   "fixed": [
+    "non-jackpot tiers outside California"
+   ],
+   "evidence": "megamillions.com GetLatestDrawData publishes winners per tier, fixed prize chart; California pari-mutuel"
+  },
+  "ar-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6+1 (jackpot, starts $250,000, rolls)"
+   ],
+   "fixed": [
+    "5+1 $25000",
+    "5+0 $1500",
+    "4+1 $500",
+    "4+0 $25",
+    "3+1 $10",
+    "3+0 $2",
+    "2+1 $3"
+   ],
+   "evidence": "https://www.lotteryusa.com/arkansas/lotto/ 'Prizes and odds': '6 Jackpot ... 5 + Bonus $25,000 ... 5 $1,500 ... 4 + Bonus $500 ... 4 $25 ... 3 + Bonus $10 ... 3 $2 ... 2 + Bonus $3'; no pari-mutuel/estimated marker on any non-jackpot tier. 'The jackpot starts at $250,000. If it's not won, it rolls over and grows in the next draw.' Per-draw est. jackpot seen $250,000 vs $3.38 Million.",
+   "configMismatches": [],
+   "perDrawSource": "Only est. jackpot per draw on https://www.lotteryusa.com/arkansas/lotto/ ('Latest numbers' table: date, numbers, BN, Est. jackpot); no per-tier prize amounts",
+   "pendingReason": null
+  },
+  "ar-natural-state-jackpot": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, starts $50,000, +$5k/+$10k per draw, split evenly among winners)"
+   ],
+   "fixed": [
+    "4 $300",
+    "3 $7",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/arkansas/natural-state-jackpot/ 'Prizes and odds': '5 Jackpot ... 4 $300 ... 3 $7 ... 2 $1'. 'The jackpot starts at $50,000 and increases until it's won. Every draw, it grows by $5,000 until it hits $100,000. After that, it rises by $10,000 each draw.' 'In the event of multiple winners, the jackpot is split evenly between the winning tickets.'",
+   "configMismatches": [],
+   "perDrawSource": "Only est. jackpot per draw on the lotteryusa game page; no per-tier prize amounts",
+   "pendingReason": null
+  },
+  "az-the-pick": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot; per-draw jackpotAmount varies, e.g. $6.0M-$6.5M then reset to $1,000,000 after a 6-of-6 win on 2026-12-14)"
+   ],
+   "fixed": [
+    "5 $1000",
+    "4 $25",
+    "3 $2"
+   ],
+   "evidence": "Official API https://api.arizonalottery.com/v2/drawgames/26/prizetiers: '3 of 6' prizeAmount 2.00, '4 of 6' 25.00, '5 of 6' 1000.00, '6 of 6' displayTitle 'Jackpot' (no amount). /v2/drawgames/26/drawings (77 draws) carries only jackpotAmount + divisionCounts (winner counts), no per-tier amounts. www.arizonalottery.com itself is behind a Cloudflare challenge (not used).",
+   "configMismatches": [],
+   "perDrawSource": "GET https://api.arizonalottery.com/v2/drawgames/26/drawings (Referer www.arizonalottery.com): jackpotAmount, nextJackpotAmount, divisionCounts.divisionN (winner counts; division1=3of6 ... division4=6of6). Static tier amounts: /v2/drawgames/26/prizetiers (tierLevel, description, prizeAmount)",
+   "pendingReason": null
+  },
+  "az-fantasy-5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot; per-draw jackpotAmount grows $62,000 -> $129,000 over 8 draws)"
+   ],
+   "fixed": [
+    "4 $500",
+    "3 $5",
+    "2 $1",
+    "EXTRA! add-on: 4 $1000, 3 $10, 2 $2 (not in config)"
+   ],
+   "evidence": "Official API https://api.arizonalottery.com/v2/drawgames/4/prizetiers: '2 of 5' 1.00, '3 of 5' 5.00, '4 of 5' 500.00, '2/3/4 of 5 EXTRA!' 2.00/10.00/1000.00, '5 of 5' 'Jackpot' (no amount). /v2/drawgames/4/drawings: jackpotAmount differs every draw.",
+   "configMismatches": [
+    "EXTRA! add-on tiers (2 $2, 3 $10, 4 $1000) exist officially but are not in config"
+   ],
+   "perDrawSource": "GET https://api.arizonalottery.com/v2/drawgames/4/drawings: jackpotAmount, nextJackpotAmount, divisionCounts (division1-3 base 2/3/4-of-5, 4-6 EXTRA!, 7 jackpot per prizetiers tierLevel). Static amounts: /v2/drawgames/4/prizetiers",
+   "pendingReason": null
+  },
+  "az-triple-twist": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot; per-draw jackpotAmount grows $205,000 -> $240,000 over 8 draws)"
+   ],
+   "fixed": [
+    "5 $500",
+    "4 $10",
+    "3 $2",
+    "Twist (all-18-numbers) tiers: 10+ of 18 $2000, 9 of 18 $500, 8 of 18 $50, 7 of 18 $10, 6 of 18 $5, 5 of 18 $2 (not in config)"
+   ],
+   "evidence": "Official API https://api.arizonalottery.com/v2/drawgames/15/prizetiers: '3 of 6' 2.00, '4 of 6' 10.00, '5 of 6' 500.00, '5..10+ of 18' 2/5/10/50/500/2000, '6 of 6' 'Jackpot' (no amount). /v2/drawgames/15/drawings: jackpotAmount differs every draw.",
+   "configMismatches": [
+    "'of 18' tiers (5 of 18 $2 ... 10+ of 18 $2000) exist officially but are not in config"
+   ],
+   "perDrawSource": "GET https://api.arizonalottery.com/v2/drawgames/15/drawings: jackpotAmount, nextJackpotAmount, divisionCounts (division1..10 = prizetiers tierLevel 1..10). Static amounts: /v2/drawgames/15/prizetiers",
+   "pendingReason": null
+  },
+  "co-lotto-plus": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot; $5,968,645 -> $7,067,021 across 8 draws)"
+   ],
+   "fixed": [
+    "5 $500 at 2X ($250 x ticket multiplier: 2X $500 / 3X $750 / 4X $1000 / 5X $1250)",
+    "4 $50 at 2X ($25 x mult: $50/$75/$100/$125)",
+    "3 $6 at 2X ($3 x mult: $6/$9/$12/$15)",
+    "Plus add-on: 6 $250000; 5 $600-$1500; 4 $60-$150; 3 $8-$20 (by 2X-5X)"
+   ],
+   "evidence": "8 draws via https://www.coloradolottery.com/en/games/lotto/drawings/2026-12-{05,07,09,12,14,16,19,21}/: every non-jackpot row identical every draw (5 of 6 (2X) $500 ... 3 of 6 (5X) $15; Plus - 6 of 6 $250,000). How-to-play: 'When the ticket is produced, you will get your numbers and a multiplier (2X, 3X, 4X, 5X). The jackpot starts at $1 million and grows. Any other winnings (not including the jackpot) will be multiplied by the multiplier amount shown on your ticket.'",
+   "configMismatches": [
+    "5/4/3: config $500/$50/$6 equal the 2X (minimum) amounts; real prize = $250/$25/$3 x the ticket's random 2X-5X multiplier, so config understates any 3X-5X ticket",
+    "Plus add-on tiers not in config"
+   ],
+   "perDrawSource": "HTML https://www.coloradolottery.com/en/games/lotto/drawings/YYYY-MM-DD/ table 'Match | Winners | Prize' (rows like '5 of 6 (3X)', 'Plus - 4 of 6 (2X)'); also 'Jackpot:' and 'Cash Value:' lines. Date list at /en/games/lotto/drawings/",
+   "pendingReason": null
+  },
+  "co-cash5": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $20000",
+    "4 $200",
+    "3 $10",
+    "2 $1"
+   ],
+   "evidence": "8 draws via https://www.coloradolottery.com/en/games/cash5/drawings/2026-12-14..21/: '5 of 5 $20,000 | 4 of 5 $200 | 3 of 5 $10 | 2 of 5 $1' identical every draw. How-to-play page: 'The Cash 5 jackpot is $20,000. MATCH PRIZE ODDS 5 $20,000 1 in 201,376 4 $200.00 ... 3 $10.00 ... 2 $1.00'.",
+   "configMismatches": [
+    "5: config jackpot:true basePrize null, real fixed top prize $20,000 (does not roll/vary)"
+   ],
+   "perDrawSource": "HTML https://www.coloradolottery.com/en/games/cash5/drawings/YYYY-MM-DD/ table 'Match | Winners | Prize'",
+   "pendingReason": null
+  },
+  "ct-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (est. $100,000)",
+    "4 (est. $300)",
+    "3 (est. $10)",
+    "Kicker tiers (est. $4,650/$75/$5/$2)"
+   ],
+   "fixed": [],
+   "evidence": "https://www.lotteryusa.com/connecticut/cash-5/: '5 $100,000* ... 4 $300* ... 3 $10* ... *All prizes are pari-mutuel, so the amount can vary.' and 'All Cash5 prizes are pari-mutuel. This means a percentage of ticket sales is allocated to each prize category, so the prizes can vary every draw.'",
+   "configMismatches": [
+    "5: config fixed $100,000 (jackpot:false) but it is pari-mutuel (est. $100,000)",
+    "4: config $400, site est. $300 (pari-mutuel)",
+    "3: config $18, site est. $10 (pari-mutuel)",
+    "2: config $1 tier; site's base chart has no 2-of-5 prize (2-number prize only via Kicker + 2 est. $5)"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "ct-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, starts $1M)",
+    "5 (est. $2,000)",
+    "4 (est. $50)"
+   ],
+   "fixed": [
+    "3 $2"
+   ],
+   "evidence": "https://www.lotteryusa.com/connecticut/classic-lotto/: '6 Jackpot* ... 5 $2,000* ... 4 $50* ... 3 $2 ... *Prizes are pari-mutuel, so the amount can vary.' and 'The top three Lotto! prizes are pari-mutuel.' (3-of-6 $2 has no asterisk)",
+   "configMismatches": [
+    "5 ($2000) and 4 ($50) are estimates of pari-mutuel prizes, not fixed amounts"
+   ],
+   "perDrawSource": "Only est. jackpot per draw on the lotteryusa game page; no per-tier prize amounts",
+   "pendingReason": null
+  },
+  "de-multi-win-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (top prize, starts $50,000, rolls; current $64,000)"
+   ],
+   "fixed": [
+    "5 $500",
+    "4 $20",
+    "3 $2",
+    "Combination tiers (not in config): 10 $1000, 9 $100, 8 $20, 7 $5, 6 $3, 0 numbers $2"
+   ],
+   "evidence": "https://www.delottery.com/Drawing-Games/Multi-Win-Lotto/Prizes-And-Odds: 'Win in a line Match Win 6 numbers $50,000 + 5 numbers $500 4 numbers $20 3 numbers $2 Combination win ... 10 numbers $1,000 9 numbers $100 8 numbers $20 7 numbers $5 6 numbers $3 0 numbers $2'. Game page: 'Current top prize: $64,000 (Starting Top Prize is $50,000)'.",
+   "configMismatches": [
+    "Combination-win tiers (10/9/8/7/6/0 numbers across three lines) not in config"
+   ],
+   "perDrawSource": "https://www.delottery.com/Drawing-Games/Multi-Win-Lotto/Number-Of-Winners: per-draw winner counts only (columns 6N 5N 4N 3N | 10+N 9N 8N 7N 6N 0N); current top prize on game page 'Current top prize: $X'",
+   "pendingReason": null
+  },
+  "ga-fantasy5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot; won $274,631 and $388,428; est. $125k-$395k)",
+    "4 ($127-$232 over 8 draws)",
+    "3 ($9-$13 over 8 draws)"
+   ],
+   "fixed": [
+    "2 free ticket (prizeType FREE_TICKET)"
+   ],
+   "evidence": "8 draws via https://gas-v2.p1.awc.lotteryservices.net/api/v2/draw-games/draws/FANTASY%205/{11182..11189}: prizeTiers 5/5,4/5,3/5 prizeType 'PARAMUTUEL'; 4/5 shareAmount 18000,12700,23200,18400,18200,17300,15800,20300 cents; 3/5 1000,1000,1300,1200,1300,900,1100,1100 cents; 2/5 'FREE_TICKET' shareAmount 0.",
+   "configMismatches": [
+    "2: config $1, real prize is a free Fantasy 5 ticket ($1 value)",
+    "4: config $100, real pari-mutuel $127-$232",
+    "3: config $6, real pari-mutuel $9-$13"
+   ],
+   "perDrawSource": "GET https://gas-v2.p1.awc.lotteryservices.net/api/v2/draw-games/draws/FANTASY%205/<id> (header x-esa-api-key, id from /0 minus 1): prizeTiers[].name, prizeType (PARAMUTUEL/FREE_TICKET), shareAmount (cents), shareCount; estimatedJackpot; jackpots[0].amount",
+   "pendingReason": null
+  },
+  "idaho-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (rolling jackpot, starts $20,000, divided equally among winners; $191,500-$203,800 over 5 draws)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $5",
+    "2 free ticket (quick pick)"
+   ],
+   "evidence": "https://www.idaholottery.com/games/draw/idaho-cash: 'Match Prize Amount Odds Jackpot* 1:610,880 $200 1:3,054 $5 1:78 Free Ticket* 1:6 ... Rolling jackpot starts at $20,000! ... If the Jackpot is not won, prize funds will be added to the next drawing's Jackpot prize. *The Jackpot prize will be divided equally among multiple winners.' Recent draws jackpot $191,500, $195,705, $197,300, $200,600, $203,800.",
+   "configMismatches": [
+    "2: config $0, real prize is a free Idaho Cash quick-pick ticket ($1 buys two plays)"
+   ],
+   "perDrawSource": "HTML https://www.idaholottery.com/games/draw/idaho-cash: 'Winning Numbers' table (date, numbers, Jackpot) for last 5 draws + 'Idaho Winners' counts for latest draw; history at /drawgame/history/idaho-cash (not fetched). No per-tier amounts needed beyond jackpot",
+   "pendingReason": null
+  },
+  "il-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, est. $5.0M-$5.6M rising across Dec 2026 draws)",
+    "5 (Match 5)",
+    "4 (Match 4)",
+    "5+1 (Match 5 x 25)",
+    "4+1 (Match 4 x 25)",
+    "5+0",
+    "4+0"
+   ],
+   "fixed": [
+    "3+1 $125",
+    "3 $5",
+    "3+0 $5",
+    "2+1 $25",
+    "1+1 $10",
+    "0+1 $5",
+    "2 (2 of 6, no Extra Shot) $1 - tier missing from config"
+   ],
+   "evidence": "https://www.lotteryusa.com/illinois/lotto/ 'Prizes and odds' table: 6 Jackpot*, 5+Extra Shot 'Match 5 x 25*', 5 'Match 5*', 4+Extra Shot 'Match 4 x 25*', 4 'Match 4*', 3+ES $125, 3 $5, 2+ES $25, 2 $1, 1+ES $10, 0+ES $5; footnote quote: '*Prizes are pari-mutuel, so the amount can vary.' Lotto Million 1/2 are separate fixed $1 Million draws. No per-tier per-draw data on lotteryusa (only numbers + est. jackpot).",
+   "configMismatches": [
+    "5: config $2500 fixed, real pari-mutuel (varies)",
+    "4: config $100 fixed, real pari-mutuel",
+    "5+0: config $2500 fixed, real pari-mutuel",
+    "4+0: config $100 fixed, real pari-mutuel",
+    "5+1: config $203975 fixed, real pari-mutuel (Match 5 prize x25)",
+    "4+1: config $1487.5 fixed, real pari-mutuel (Match 4 prize x25)",
+    "missing tier '2 of 6 (no Extra Shot)': real fixed $1, not in config"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "il-lucky-day-lotto-midday": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, rolling; midday est. $650K->$1.25M then reset $100K)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $15",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/illinois/lucky-day-lotto-evening/ 'Prizes and odds': 5 Jackpot, 4 $200, 3 $15, 2 $1 (no pari-mutuel asterisk, unlike the IL Lotto page on the same site which marks pari-mutuel tiers); jackpot rolls (evening est. jackpot $700K->$1.3M Dec 13-19, reset to $150K/$250K Dec 20-21). Caveat: only lotteryusa (third-party) is in verifiedSites; no official IL source consulted. Midday page has no prize chart; same game/rules as evening.",
+   "configMismatches": [],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "il-lucky-day-lotto-evening": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, rolling; midday est. $650K->$1.25M then reset $100K)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $15",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/illinois/lucky-day-lotto-evening/ 'Prizes and odds': 5 Jackpot, 4 $200, 3 $15, 2 $1 (no pari-mutuel asterisk, unlike the IL Lotto page on the same site which marks pari-mutuel tiers); jackpot rolls (evening est. jackpot $700K->$1.3M Dec 13-19, reset to $150K/$250K Dec 20-21). Caveat: only lotteryusa (third-party) is in verifiedSites; no official IL source consulted. Midday page has no prize chart; same game/rules as evening.",
+   "configMismatches": [],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "in-hoosier-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot; page 'Estimated Jackpot $1,600,000'; 12/2026 draw paid $1,950,232)"
+   ],
+   "fixed": [
+    "5 $500",
+    "4 $20",
+    "3 $2",
+    "2 FREE TICKET (tier missing from config)"
+   ],
+   "evidence": "23 draws (Oct-Dec 2026) via POST https://hoosierlottery.com/Games/draw/past-game-results (SelectedGame=1): 5/6 always $500, 4/6 always $20, 3/6 always $2, 2/6 'FREE TICKET'. Prize page: 'Prize levels may be paid on a pari-mutuel basis under certain circumstances.' and '*Prize will be multiplied by the multiplier on the winning board.'",
+   "configMismatches": [
+    "missing tier 2 of 6 = FREE TICKET"
+   ],
+   "perDrawSource": "POST https://hoosierlottery.com/Games/draw/past-game-results form fields SelectedGame=<id>, StartDrawingDate, EndDrawingDate (<=180 days), __RequestVerificationToken (from GET of same page, with cookies); HTML rows tr.expanding-row contain table 'Prize Structure and Payout' with columns Match/Payouts/Tickets. Game ids: Hoosier Lotto 1, CA$H 5 11, Quick Draw Midday 18, Quick Draw Evening 8.",
+   "pendingReason": null
+  },
+  "in-hoosier-lotto-plus": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 only if total match-6 payout in a drawing exceeds $2,000,000 (then $2M shared)"
+   ],
+   "fixed": [
+    "6 $1,000,000",
+    "5 $600",
+    "4 $25",
+    "3 $4",
+    "2 FREE TICKET (tier missing from config)"
+   ],
+   "evidence": "7 draws (2026-11-28..2026-12-19) via POST https://hoosierlottery.com/games/draw/past-game-secondary-payouts (gameId=1, drawingDate): SecondaryPayouts 6/6 $1,000,000, 5/6 $600, 4/6 $25, 3/6 $4, 2/6 FREE TICKET every draw. Page quote: '**If the total payout for the match 6 of the 46 numbers drawn for any single +PLUS drawing exceeds $2,000,000, then $2,000,000 will be shared among those winning tickets'.",
+   "configMismatches": [
+    "missing tier 2 of 6 = FREE TICKET"
+   ],
+   "perDrawSource": "POST https://hoosierlottery.com/games/draw/past-game-secondary-payouts body gameId=1&drawingDate=YYYY-MM-DD&__RequestVerificationToken=..., header X-Requested-With: XMLHttpRequest, with session cookies; response is a JSON string (double-encoded) with SecondaryPayouts[] {Name:'5/6', Count, Amount, DisplayAmount}.",
+   "pendingReason": null
+  },
+  "in-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, rolling; page 'CA$H 5 Estimated Jackpot $846,500')"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $15",
+    "2 FREE CA$H 5 ticket (Quick Pick only; tier missing from config)"
+   ],
+   "evidence": "21 draws (2026-12-01..12-21) via past-game-results SelectedGame=11: 4/5 always $200, 3/5 always $15, 2/5 'FREE TICKET'. https://www.hoosierlottery.com/games/draw/cash-5/ chart: 4 of 5 $200, 3 of 5 $15, 2 of 5 FREE CA$H 5 TICKET* (*Quick Pick only); 'Prize levels may be paid on a pari-mutuel basis under certain circumstances.'",
+   "configMismatches": [
+    "missing tier 2 of 5 = free ticket (Quick Pick only)"
+   ],
+   "perDrawSource": "same as in-hoosier-lotto, SelectedGame=11",
+   "pendingReason": null
+  },
+  "in-quickdraw-midday": {
+   "status": "verified",
+   "pariMutuel": [
+    "10 only if total match-10 payout in a drawing exceeds $3,000,000 (liability cap, shared)"
+   ],
+   "fixed": [
+    "10 $300,000",
+    "9 $4,000",
+    "8 $250",
+    "7 $35",
+    "6 $15",
+    "5 $5",
+    "0 of 10 FREE TICKET (tier missing from config)",
+    "1b $5",
+    "2b $3",
+    "3b $2",
+    "4b $3",
+    "5b $5",
+    "6b $20",
+    "7b $90",
+    "8b $750",
+    "9b $6,000",
+    "10b $200,000"
+   ],
+   "evidence": "10 draws via POST https://hoosierlottery.com/Games/draw/past-game-results SelectedGame=18: '$1 Wager - 10/20' $300,000, 9 $4,000, 8 $250, 7 $35, 6 $15, 5 $5, 0/20 FREE TICKET; BULLSEYE '10/10+BE' $200,000, 9 $6,000, 8 $750, 7 $90, 6 $20, 5 $5, 4 $3, 3 $2, 2 $3, 1 $5 - identical every draw. Page https://www.hoosierlottery.com/games/draw/quick-draw/: 'If the total payout for the match 10 of the 20 numbers drawn for any single drawing exceeds $3,000,000, then $3,000,000 will be shared among those winning tickets'. Table also has $2/$3/$5 wager rows (prizes scale) and other spot sizes; config covers only the 10-spot $1 wager.",
+   "configMismatches": [
+    "missing tier 0 of 10 = FREE TICKET ($1 10-spot)"
+   ],
+   "perDrawSource": "same as in-hoosier-lotto, SelectedGame=18; rows labelled '$<wager> Wager - N/20' and 'N/10+BE'",
+   "pendingReason": null
+  },
+  "in-quickdraw-evening": {
+   "status": "verified",
+   "pariMutuel": [
+    "10 only if total match-10 payout in a drawing exceeds $3,000,000 (liability cap, shared)"
+   ],
+   "fixed": [
+    "10 $300,000",
+    "9 $4,000",
+    "8 $250",
+    "7 $35",
+    "6 $15",
+    "5 $5",
+    "0 of 10 FREE TICKET (tier missing from config)",
+    "1b $5",
+    "2b $3",
+    "3b $2",
+    "4b $3",
+    "5b $5",
+    "6b $20",
+    "7b $90",
+    "8b $750",
+    "9b $6,000",
+    "10b $200,000"
+   ],
+   "evidence": "10 draws via POST https://hoosierlottery.com/Games/draw/past-game-results SelectedGame=8: '$1 Wager - 10/20' $300,000, 9 $4,000, 8 $250, 7 $35, 6 $15, 5 $5, 0/20 FREE TICKET; BULLSEYE '10/10+BE' $200,000, 9 $6,000, 8 $750, 7 $90, 6 $20, 5 $5, 4 $3, 3 $2, 2 $3, 1 $5 - identical every draw. Page https://www.hoosierlottery.com/games/draw/quick-draw/: 'If the total payout for the match 10 of the 20 numbers drawn for any single drawing exceeds $3,000,000, then $3,000,000 will be shared among those winning tickets'. Table also has $2/$3/$5 wager rows (prizes scale) and other spot sizes; config covers only the 10-spot $1 wager.",
+   "configMismatches": [
+    "missing tier 0 of 10 = FREE TICKET ($1 10-spot)"
+   ],
+   "perDrawSource": "same as in-hoosier-lotto, SelectedGame=8; rows labelled '$<wager> Wager - N/20' and 'N/10+BE'",
+   "pendingReason": null
+  },
+  "ks-super-kansas-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5+1 (jackpot, prizeType PARAMUTUEL; ranged $100,000-$1,355,000 over 118 draws)"
+   ],
+   "fixed": [
+    "5+0 $2000",
+    "4+1 $250",
+    "4+0 $25",
+    "3+1 $25",
+    "3+0 $2",
+    "2+1 $2",
+    "1+1 $1",
+    "0+1 (m0-cb) $0 / prizeType FIXED - tier exists in API, likely free ticket, not in config"
+   ],
+   "evidence": "118 draws 2025-06-12..2026-06-18 via https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=8&jackpotStatus=COMPLETE&page=N&size=40&sort=externalId,drawDate,desc&doublePlay=FALSE : prizeTiers[].prizeType = PARAMUTUEL for m5-cb, FIXED for all others; shareAmount m5 always 2000, m4-cb 250, m4 25, m3-cb 25, m3 2, m2-cb 2, m1-cb 1. NOTE: draws after ~2026-06 return shareAmount 0.0 for every tier (amounts no longer populated).",
+   "configMismatches": [
+    "API has extra tier m0-cb (0 + Cash Ball, FIXED, shareAmount 0 - likely free ticket) not in config"
+   ],
+   "perDrawSource": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=8&... -> content[].prizeTiers[] {name (m5-cb,m5,m4-cb,...), prizeType (FIXED/PARAMUTUEL), shareAmount, shareCount}; cashAmount = jackpot. Caveat: shareAmount/shareCount are 0 for draws since mid-2026, so currently only prizeType + cashAmount are usable.",
+   "pendingReason": null
+  },
+  "ky-cash-ball-225": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "4 (top prize, 4 + Cash Ball) $225,000"
+   ],
+   "evidence": "https://www.kylottery.com/ home page game tiles: 'Cash Ball 225 Top Prize $225,000' (contrast: Fast Play tile says 'Estimated Rolling Jackpot'). API https://www.kylottery.com/webhandlers/WinningNumbers.xhtml (gameNumber 13, infoRequest 2/4/6/7) returns only draw totals (TOTAL_WINNERS, TOTAL_PRIZE, PAYOUT) - no per-tier prizes. Game prize-chart page (play.kylottery.com/en-us/playnow/cashball.html, redirected to from kylottery.com/apps/draw_games/cashball/) returned 'currently down for maintenance', so the lower tiers and any liability/sharing clause could not be confirmed.",
+   "configMismatches": [
+    "4: config basePrize null + jackpot:true, real fixed $225,000 top prize (non-rolling)",
+    "lower prize tiers absent from config; could not be verified (prize chart page down)"
+   ],
+   "perDrawSource": "POST https://www.kylottery.com/webhandlers/WinningNumbers.xhtml JSON {gameNumber:'13', infoRequest:'2'} -> SPECIAL_ARGS.TOTAL_WINNERS, TOTAL_PRIZE, PAYOUT (totals only, no per-tier); infoRequest '7' -> WINNERS_BY_TOTAL[] {DRAW_DATE, NUMBER_WINNERS, TOTAL_PAYOUT}",
+   "pendingReason": null
+  },
+  "la-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot; CSV lotto_jacpot $775,000->$1,400,000 rising)",
+    "5 (official pari-mutuel; displayed $1,000 every draw)",
+    "4 (official pari-mutuel; displayed $50 every draw)"
+   ],
+   "fixed": [
+    "3 $3"
+   ],
+   "evidence": "https://louisianalottery.com/draw-games/lotto/ quote: 'Jackpot prizes, match-5 prizes, and match-4 prizes are pari-mutuel and are divided equally among all winning tickets, while the match-3 prize is a fixed amount.' Chart: 5 Balls $1,000, 4 Balls $50, 3 Balls $3. https://louisianalottery.com/winning-numbers/ per-draw 'Winners in Louisiana' tables (20 draws Oct 14-Dec 19 2026): 5 Balls always $1,000, 4 Balls always $50, 3 Balls always $3 (so pari-mutuel 5/4 tiers have paid their nominal amount in every observed draw).",
+   "configMismatches": [
+    "config has only tier 6; missing tiers 5 (~$1,000 pari-mutuel), 4 (~$50 pari-mutuel), 3 ($3 fixed)"
+   ],
+   "perDrawSource": "https://louisianalottery.com/winning-numbers/ HTML: per draw 'Winners in Louisiana / Winning Combinations / Winners / Prize' rows 'Lotto numbers: 1 through N <winners> <prize>'; jackpot history CSV https://louisianalottery.com/csv/lotto.csv (lotto_drawing_date, lotto_number_1..6, lotto_jacpot, lotto_win_loc)",
+   "pendingReason": null
+  },
+  "la-easy5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot; CSV e5_jackpot $50,000->$190,000 rising)"
+   ],
+   "fixed": [
+    "4 $100",
+    "3 $7",
+    "2 $1"
+   ],
+   "evidence": "https://louisianalottery.com/draw-games/easy-5/ chart: 5 Cash Jackpot, 4 $100, 3 $7, 2 $1; quote: 'The Easy 5 jackpot prize is a pari-mutuel prize, which is divided equally among all winning tickets and may vary for each drawing.' (only the jackpot is called pari-mutuel). https://louisianalottery.com/winning-numbers/ per-draw 'Winners in Louisiana' tables (20 draws Oct 14-Dec 19 2026): 4 always $100, 3 always $7.",
+   "configMismatches": [
+    "config has only tier 5; missing tiers 4 ($100), 3 ($7), 2 ($1) (plus optional ezmatch add-on)"
+   ],
+   "perDrawSource": "https://louisianalottery.com/winning-numbers/ HTML rows 'Easy 5 numbers: 1 through N <winners> <prize>'; CSV https://louisianalottery.com/csv/easy-5.csv (e5_drawing_date, e5_number_1..5, e5_jackpot, e5_win_loc)",
+   "pendingReason": null
+  },
+  "ma-masscash-midday": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $100,000"
+   ],
+   "evidence": "https://www.masslottery.com/api/v1/games entry mass_cash: hasProgressiveJackpot false, topPrize 100000; https://www.masslottery.com/api/v1/draw-results/mass_cash?draw_date_min=..&draw_date_max=.. : jackpot=100000 on all 8 midday+evening draws 2026-12-10..13. No per-tier prize data in API (winners:null).",
+   "configMismatches": [
+    "5: config basePrize null + jackpot:true, real fixed $100,000 (non-progressive)",
+    "lower tiers absent from config (not verifiable from API)"
+   ],
+   "perDrawSource": "https://www.masslottery.com/api/v1/draw-results/mass_cash?draw_date_min=YYYY-MM-DD&draw_date_max=YYYY-MM-DD -> winningNumbers[] {drawDate, drawSequence, winningNumbers, jackpot, winners(null)}; no per-tier prizes",
+   "pendingReason": null
+  },
+  "ma-masscash-evening": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $100,000"
+   ],
+   "evidence": "https://www.masslottery.com/api/v1/games entry mass_cash: hasProgressiveJackpot false, topPrize 100000; https://www.masslottery.com/api/v1/draw-results/mass_cash?draw_date_min=..&draw_date_max=.. : jackpot=100000 on all 8 midday+evening draws 2026-12-10..13. No per-tier prize data in API (winners:null).",
+   "configMismatches": [
+    "5: config basePrize null + jackpot:true, real fixed $100,000 (non-progressive)",
+    "lower tiers absent from config (not verifiable from API)"
+   ],
+   "perDrawSource": "https://www.masslottery.com/api/v1/draw-results/mass_cash?draw_date_min=YYYY-MM-DD&draw_date_max=YYYY-MM-DD -> winningNumbers[] {drawDate, drawSequence, winningNumbers, jackpot, winners(null)}; no per-tier prizes",
+   "pendingReason": null
+  },
+  "ma-megabucks": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, progressive: $2,650,000->$4,900,000 across 22 draws Nov 2-Dec 21 2026)"
+   ],
+   "fixed": [],
+   "evidence": "https://www.masslottery.com/api/v1/draw-results/megabucks?draw_date_min=2026-11-01&draw_date_max=2026-12-21 jackpot field changes every draw; /api/v1/games megabucks hasProgressiveJackpot:true. Lower tiers not in config and no prize chart reachable via API (game page is JS-rendered).",
+   "configMismatches": [
+    "lower tiers absent from config (not verifiable: no prize-chart data on masslottery API)"
+   ],
+   "perDrawSource": "https://www.masslottery.com/api/v1/draw-results/megabucks?draw_date_min=..&draw_date_max=.. -> winningNumbers[].jackpot (no per-tier data; winners null)",
+   "pendingReason": null
+  },
+  "md-bonus-match5": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $50,000",
+    "4+bonus $600",
+    "4 $400",
+    "3+bonus $30",
+    "3 $15",
+    "2+bonus $2"
+   ],
+   "evidence": "https://www.mdlottery.com/games/bonus-match-5/prize-structure/ : fixed chart 5=$50,000, 4+B $600, 4 $400, 3+B $30, 3 $15, 2+B $2. Quote: 'The Maryland Lottery will award $50,000 for each game board matching five of five ... up to a maximum of 12 game boards ... In the unlikely event more than 12 game boards correctly match five of five ... each ... will receive an equal share of the $600,000 pool.' Top prize is fixed, not a rolling jackpot.",
+   "configMismatches": [
+    "5: config jackpot=true basePrize null, real fixed $50,000 (non-progressive; shared only if >12 winners)",
+    "config missing tiers 4+bonus $600, 4 $400, 3+bonus $30, 3 $15, 2+bonus $2"
+   ],
+   "perDrawSource": "None found for Bonus Match 5 (no Detailed Results tab on its page); prizes are fixed anyway",
+   "pendingReason": null
+  },
+  "md-multimatch": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot: starts $500,000, grows when not won; 'the jackpot prize will be divided among multiple plays')"
+   ],
+   "fixed": [
+    "5of6 line $1,000",
+    "4of6 line $20",
+    "3of6 line $2",
+    "10+of18 $2,000",
+    "9of18 $500",
+    "8of18 $100",
+    "7of18 $20",
+    "6of18 $7",
+    "5of18 $2"
+   ],
+   "evidence": "7 draws via https://www.mdlottery.com/detailed-result/multi-match-detailed-results-<weekday>-<month>-<dd>-<yyyy>/ (Nov 16 - Dec 21 2026): every non-jackpot tier showed identical amounts ($1,000/$20/$2 per line; $2,000/$500/$100/$20/$7/$2 multi-line) with only winner counts changing. Prize-structure page: 'The fixed prizes may be paid on a pari-mutuel basis and will be lower than the published prize amounts if certain levels of prize liability are reached.' Current est. jackpot $1.7M.",
+   "configMismatches": [
+    "config has only tier 6; missing fixed tiers 5of6 $1,000, 4of6 $20, 3of6 $2 and the 18-number combined tiers ($2,000/$500/$100/$20/$7/$2)"
+   ],
+   "perDrawSource": "Index https://www.mdlottery.com/games/multi-match/detailed-results/ links per-draw pages https://www.mdlottery.com/detailed-result/multi-match-detailed-results-<weekday>-<month>-<dd>-<yyyy>/ ; text fields: '<k> of 6 ($amount) <winners>', '<k> of 18 ($amount) <winners>', 'Jackpot Winner', 'Amount Won', 'Cash Option', next 'Jackpot Amount'/'Cash Option'",
+   "pendingReason": null
+  },
+  "me-gimme5": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5 $100,000 (divided equally if multiple top-prize winners)",
+    "4 $250",
+    "3 $7",
+    "2 $2"
+   ],
+   "evidence": "https://www.mainelottery.com/games/gimme5.html prize table (match shown as ball images balls-5/4/3/2.png): $100,000 1:575,757; $250 1:3,387; $7 1:103; $2 1:10. Quote: 'If there are multiple top prize winners for a drawing, the top prize will be divided equally among top prize winners.' Banner: '$100,000 Cash Jackpot' (not rolling).",
+   "configMismatches": [
+    "5: config jackpot=true basePrize null, real fixed $100,000 (shared only on multiple winners)",
+    "config missing tiers 4 $250, 3 $7, 2 $2"
+   ],
+   "perDrawSource": "None: https://www.mainelottery.com/games/gimme5-previous.html lists only dates+numbers",
+   "pendingReason": null
+  },
+  "mi-fantasy5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: rolling; lotteryusa jackpot history avg $155,682, biggest $888,000, current est $100,000)"
+   ],
+   "fixed": [
+    "4 $100",
+    "3 $10",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/michigan/fantasy-5/ 'Prizes and odds' Main Draw: 5 Jackpot, 4 $100, 3 $10, 2 $1 (Double Play: 5 $110,000, 4 $200, 3 $20, 2 $2). Jackpot history block shows jackpot varies per draw. michiganlottery.com GraphQL winningNumbers type exposes no prize fields (introspection disabled; prizes/winners/payouts/prize/jackpot fields rejected).",
+   "configMismatches": [
+    "config missing fixed tiers 4 $100, 3 $10, 2 $1"
+   ],
+   "perDrawSource": "lotteryusa.com tr.c-draw-card rows: .c-draw-card__prize-value = that draw's jackpot only (no lower-tier per-draw data)",
+   "pendingReason": null
+  },
+  "mi-classic-lotto-47": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot: rolling; lotteryusa history avg $2.42M, biggest $6.7M, current est $6M)"
+   ],
+   "fixed": [
+    "5 $2,500",
+    "4 $100",
+    "3 $5"
+   ],
+   "evidence": "https://www.lotteryusa.com/michigan/classic-lotto-47/ 'Prizes and odds' Main Draw: 6 Jackpot, 5 $2,500, 4 $100, 3 $5 (Double Play: 6 $1.5 million, 5 $5,000, 4 $200, 3 $10). Jackpot history shows variation.",
+   "configMismatches": [
+    "config missing fixed tiers 5 $2,500, 4 $100, 3 $5"
+   ],
+   "perDrawSource": "lotteryusa.com tr.c-draw-card rows: .c-draw-card__prize-value = that draw's jackpot only (no lower-tier per-draw data)",
+   "pendingReason": null
+  },
+  "mi-keno": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "10 $250,000",
+    "9 $2,500",
+    "8 $250",
+    "7 $25",
+    "6 $7",
+    "0 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/michigan/keno/ 'Prizes and odds': 10 of 22 $250,000; 9 of 22 $2,500; 8 of 22 $250; 7 of 22 $25; 6 of 22 $7; 0 of 22 $1. FAQ: 'The top prize you can win is $250,000'. No jackpot history block (not a rolling jackpot).",
+   "configMismatches": [
+    "10: config jackpot=true but it is a fixed $250,000 prize (amount matches)",
+    "config missing tiers 8 $250, 7 $25, 6 $7, 0 $1"
+   ],
+   "perDrawSource": "None needed (all fixed); lotteryusa/michiganlottery API give numbers only",
+   "pendingReason": null
+  },
+  "mn-gopher5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: starts $100,000; current est $160,000; minimum $100,000; split among winners)"
+   ],
+   "fixed": [
+    "4 $500",
+    "3 $15",
+    "2 $1"
+   ],
+   "evidence": "https://www.mnlottery.com/games/lotto/gopher-5 PRIZES & ODDS: 5 of 5 JACKPOT*, 4 of 5 $500, 3 of 5 $15, 2 of 5 $1. Quote: '*The jackpot is paid in cash and will be divided equally among all winning tickets if there is more than one winner. The minimum jackpot amount for a drawing is $100,000.'",
+   "configMismatches": [
+    "4: config null, real $500",
+    "3: config null, real $15",
+    "2: config null, real $1"
+   ],
+   "perDrawSource": "Only current 'Estimated Jackpot' on the game page; no per-draw tier prize data found",
+   "pendingReason": null
+  },
+  "mn-north5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: current est $29,000; minimum $25,000; split among winners)"
+   ],
+   "fixed": [
+    "4 $50",
+    "3 $5",
+    "2 $1"
+   ],
+   "evidence": "https://www.mnlottery.com/games/lotto/north-5 PRIZES & ODDS: 5 of 5 JACKPOT*, 4 of 5 $50, 3 of 5 $5, 2 of 5 $1. Quote: '*The jackpot is paid in cash and will be divided equally among all winning tickets if there is more than one winner. The minimum jackpot amount for a drawing is $25,000.'",
+   "configMismatches": [
+    "4: config null, real $50",
+    "3: config null, real $5",
+    "2: config null, real $1"
+   ],
+   "perDrawSource": "Only current 'Estimated Jackpot' on the game page; no per-draw tier prize data found",
+   "pendingReason": null
+  },
+  "mo-millions": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot: starts $1M, rolls at least $100,000 per draw; current est $4.2M; split equally)"
+   ],
+   "fixed": [
+    "5b $1,500",
+    "5 $750",
+    "4b $50",
+    "4 $25",
+    "3b $6",
+    "3 $3",
+    "2b $2"
+   ],
+   "evidence": "https://www.molottery.com/mo-millions/mo-millions.jsp 'Base Prize' chart: Jackpot, 5+BE $1,500, 5 $750, 4+BE $50, 4 $25, 3+BE $6, 3 $3, 2+BE $2. Rules (mo-millions-rules.jsp): 'If more than one player matches all six numbers, the estimated advertised jackpot amount for that day will be split equally among all winning tickets'. No pari-mutuel clause for lower tiers.",
+   "configMismatches": [],
+   "perDrawSource": "https://www.molottery.com/mo-millions/prizes-paid.do?date=YYYY-MM-DD exists (linked per draw) but the server returns a truncated page with an empty prizes block (tried 7 dates/formats) - not currently usable",
+   "pendingReason": null
+  },
+  "mo-millions-double-play": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "6 $50,000",
+    "5b $2,000",
+    "5 $1,000",
+    "4b $70",
+    "4 $35",
+    "3b $10",
+    "3 $5",
+    "2b $3"
+   ],
+   "evidence": "https://www.molottery.com/mo-millions/mo-millions.jsp chart 'Double Play' column: $50,000, $2,000, $1,000, $70, $35, $10, $5, $3; 'a chance to win up to $50,000'.",
+   "configMismatches": [],
+   "perDrawSource": "Same broken prizes-paid.do as MO Millions; all fixed anyway",
+   "pendingReason": null
+  },
+  "mo-show-me-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: min $50,000, +min $5,000 per draw until won; current est $101,000)"
+   ],
+   "fixed": [
+    "4 $250",
+    "3 $10",
+    "2 $1"
+   ],
+   "evidence": "https://www.molottery.com/show-me-cash/show-me-cash.jsp chart: '5 of 5 numbers Jackpot - minimum of $50,000', 4 of 5 $250, 3 of 5 $10, 2 of 5 $1.",
+   "configMismatches": [
+    "4: config null, real $250",
+    "3: config null, real $10",
+    "2: config null, real $1"
+   ],
+   "perDrawSource": "https://www.molottery.com/show-me-cash/prizes-paid.do?date=YYYY-MM-DD%2000:00:00.0 linked per draw, but page renders truncated/empty - not usable",
+   "pendingReason": null
+  },
+  "ms-match5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: 'The jackpot prize is parimutuel if there are multiple winners. Starting jackpot is based on sales.'; current est $135 thousand)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $10"
+   ],
+   "evidence": "https://www.mslottery.com/games/mm5/ Odds: 5/5 Jackpot, 4/5 $200, 3/5 $10, 2/5 Free Ticket. Quote: 'All prizes are set cash amounts, except the Jackpot.'",
+   "configMismatches": [
+    "4: config null, real $200",
+    "3: config null, real $10",
+    "config missing tier 2 (Free Ticket)"
+   ],
+   "perDrawSource": "Only 'Next Est. Jackpot' on game page; no per-draw tier data found",
+   "pendingReason": null
+  },
+  "mt-big-sky-bonus": {
+   "status": "verified",
+   "pariMutuel": [
+    "4+1 (Jackpot + $10)",
+    "4+0 (Jackpot) - lotteryusa jackpot history avg $11,309, biggest $47,779, current est $35,193"
+   ],
+   "fixed": [
+    "3+1 $30 ($20+$10)",
+    "3+0 $20",
+    "2+1 $12 ($2+$10)",
+    "1+1 $10",
+    "0+1 $10",
+    "2+0 $2"
+   ],
+   "evidence": "https://www.lotteryusa.com/montana/big-sky-bonus/ 'Prizes and odds': 4+Bonus 'Jackpot + $10'; 4 'Jackpot'; 3+Bonus '$20 + $10'; 3 $20; 2+Bonus '$2 + $10'; 2 $2; 1+Bonus $10; Bonus $10. Jackpot history shows variation.",
+   "configMismatches": [
+    "4+0: config jackpot=false, real = Jackpot (variable)",
+    "3+1: config null, real $30",
+    "3+0: config null, real $20",
+    "2+1: config null, real $12",
+    "1+1: config null, real $10",
+    "0+1: config null, real $10",
+    "config missing tier 2+0 $2"
+   ],
+   "perDrawSource": "lotteryusa.com tr.c-draw-card rows: .c-draw-card__prize-value = that draw's jackpot only (no lower-tier per-draw data)",
+   "pendingReason": null
+  },
+  "mt-montana-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot: lotteryusa history avg $151,250, biggest $310,000, current est $300,000)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $5",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/montana/montana-cash/ 'Prizes and odds': 5 Jackpot, 4 $200, 3 $5, 2 $1 (5 with Max Cash: 'Max Cash Jackpot').",
+   "configMismatches": [
+    "4: config null, real $200",
+    "3: config null, real $5",
+    "config missing tier 2 $1"
+   ],
+   "perDrawSource": "lotteryusa.com tr.c-draw-card rows: .c-draw-card__prize-value = that draw's jackpot only (no lower-tier per-draw data)",
+   "pendingReason": null
+  },
+  "nc-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, starts $100,000, rolls)",
+    "4 ($250 set prize, \"may become pari-mutuel\")"
+   ],
+   "fixed": [
+    "3 $5",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ prize chart (Main Draw): \"5 Jackpot* / 4 $250* / 3 $5 / 2 $1 ... *Prizes may become pari-mutuel, so the amount can vary.\" Things to know: \"The jackpot starts at $100,000 and rolls over until someone wins. If there are too many second prize winners the prize may become pari-mutuel.\"",
+   "configMismatches": [
+    "4: missing from config (real $250 set, may go pari-mutuel)",
+    "3: missing from config (real $5)",
+    "2: missing from config (real $1)"
+   ],
+   "perDrawSource": null
+  },
+  "nc-cash5-double-play": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 ($50,000 set top prize, marked * may become pari-mutuel)",
+    "4 ($500*, may become pari-mutuel)"
+   ],
+   "fixed": [
+    "3 $12",
+    "2 $3"
+   ],
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ Double Play chart: \"5 50,000* / 4 $500* / 3 $12 / 2 $3 ... *Prizes may become pari-mutuel, so the amount can vary.\" Top prize does NOT roll (\"chance to win up to $50,000\").",
+   "configMismatches": [
+    "5: config $50,000 matches, but it is a capped/pari-mutuel-if-needed prize, not a rolling jackpot (jackpot flag true is questionable)",
+    "4: missing (real $500*)",
+    "3: missing (real $12)",
+    "2: missing (real $3)"
+   ],
+   "perDrawSource": null
+  },
+  "ne-pick5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, starts $50,000, grows, divided equally among winners)",
+    "4/3 only in unusual circumstances (paid parimutuel, lower than published)"
+   ],
+   "fixed": [
+    "4 $500",
+    "3 $9",
+    "2 Free $1 Quick Pick play"
+   ],
+   "evidence": "https://nelottery.com/lotto-detail?gamename=Pick+5: \"The jackpot begins at $50,000 and grows each time it is not won. The jackpot prize will be divided equally among multiple winners... The set prize amounts are based on expected number of winners. In unusual circumstances, these prizes may be paid on a parimutuel basis, which will be lower than the published prize levels.\" Latest-draw table 12/21/2026: 5 of 5 Jackpot (1 winner), 4 of 5 $500 (24 winners), 3 of 5 $9 (1038), 2 of 5 Free $1 Quick Pick Play (10636). Only one draw shown, so set prizes confirmed by rule text + 1 draw, not 6.",
+   "configMismatches": [
+    "4: config null, real $500",
+    "3: config null, real $9",
+    "2: missing from config (real free $1 quick pick)"
+   ],
+   "perDrawSource": "https://nelottery.com/lotto-detail?gamename=Pick+5 — server-rendered table after \"<h2>Pick 5 drawing results for MM/DD/YYYY\" with columns Get/Prize/Odds/Winners, latest draw only (no history param found); must be captured every draw"
+  },
+  "nj-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, starts $150,000, rolls)"
+   ],
+   "fixed": [
+    "4b $500",
+    "4 $250",
+    "3b $30",
+    "3 $15",
+    "2b $5"
+   ],
+   "evidence": "https://www.lotteryusa.com/new-jersey/cash-5/ chart: \"5 Jackpot / 4 with BULLSEYE $500 / 4 $250 / 3 with BULLSEYE $30 / 3 $15 / 2 with BULLSEYE $5\" (no pari-mutuel marker); \"The jackpot starts at $150,000 and rolls over until someone wins it.\" XTRA multiplies non-jackpot prizes x2-x5.",
+   "configMismatches": [],
+   "perDrawSource": null
+  },
+  "nj-pick6": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, min $2M, 66.98% of pool)",
+    "5 (est. $1,500, 9.77% of pool)",
+    "4 (est. $30, 9.52% of pool)"
+   ],
+   "fixed": [
+    "3 $2"
+   ],
+   "evidence": "https://www.lotteryusa.com/new-jersey/pick-6/ chart: \"6 Jackpot* / 5 $1,500* / 4 $30* / 3 $2 ... *Prizes are pari-mutuel, so the amount can vary.\" Things to know: \"The majority of Pick-6 and XTRA prizes are pari-mutuel... The Pick-6 Match 3, Double Play Match 3, and XTRA Match 3 prizes are fixed.\"",
+   "configMismatches": [
+    "5: config $1,500 is only an estimate (pari-mutuel)",
+    "4: config $30 is only an estimate (pari-mutuel)"
+   ],
+   "perDrawSource": null
+  },
+  "nj-pick6-double-play": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (est. $250,000, 5.24% of pool, does not roll)",
+    "5 (est. $2,500)",
+    "4 (est. $50)"
+   ],
+   "fixed": [
+    "3 $3"
+   ],
+   "evidence": "https://www.lotteryusa.com/new-jersey/pick-6/ Double Play chart: \"6 $250,000* / 5 $2,500* / 4 $50* / 3 $3 ... *Prizes are pari-mutuel, so the amount can vary.\" + \"Double Play Match 3 ... prizes are fixed.\"",
+   "configMismatches": [
+    "6: config $250,000 is a pari-mutuel estimate, not fixed",
+    "5: missing (est. $2,500 pari-mutuel)",
+    "4: missing (est. $50 pari-mutuel)",
+    "3: missing (fixed $3)"
+   ],
+   "perDrawSource": null
+  },
+  "nm-roadrunner-cash": {
+   "status": "pending",
+   "pariMutuel": [
+    "5 (jackpot — variable: GetJackpotList estimatedCashOption \"45,000\" for 12/22/2026)"
+   ],
+   "fixed": [],
+   "evidence": "https://nmlotterydynamic.sks.com/rts/games/pastdrawings/search/?game=roadrunnercash and its csv export (/rts/games/pastdrawings/csv/?game=roadrunnercash&...) carry numbers only (Game,Draw,Ball 1-5,Bonus Ball). POST .../WebServicesHomePage.aspx/GetJackpotList gives only the jackpot estimate; GetDrawNumbersList gives numbers only.",
+   "configMismatches": [
+    "lower tiers (4/3/2) absent from config; amounts unknown from verified site"
+   ],
+   "perDrawSource": "Jackpot only: POST https://nmlotterydynamic.sks.com/rts/Services/WebServicesHomePage.aspx/GetJackpotList body {} -> d.roadrunnercash.estimatedCashOption/jackpotDate. No per-tier prize data.",
+   "pendingReason": "Verified site (sks.com widget/webservices) has no prize chart or per-tier payouts; jackpot confirmed variable but non-jackpot tiers cannot be determined without another source (nmlottery.com not in verifiedSites)."
+  },
+  "oh-classic-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, starts $1M, guaranteed $100,000 increase)"
+   ],
+   "fixed": [
+    "5 $1,500",
+    "4 $70",
+    "3 $2"
+   ],
+   "evidence": "https://www.lotteryusa.com/ohio/classic-lotto/ chart \"6 Jackpot / 5 $1,500 / 4 $70 / 3 $2\" (no pari-mutuel marker); \"The jackpot starts at $1 million and rolls over until someone wins. It has a guaranteed $100,000 increase.\" Cross-checked 1 draw (2026-12-21) in ohiolottery.com/games/draw-games cmsNumbers Prizes: Match 5 $1500 (1 winner), Match 4 $70 (124), Match 3 $2 (2071), Match 6 $2,000,000. Only latest draw is exposed so not a 6-draw check.",
+   "configMismatches": [
+    "5: config null, real $1,500",
+    "4: config null, real $70",
+    "3: config null, real $2"
+   ],
+   "perDrawSource": "https://www.ohiolottery.com/games/draw-games — hidden <input id=\"cmsNumbers\" value='[JSON]'>; game Name \"Classic Lotto\" -> Draws[0].Prizes[] {PrizeTier, Description \"Match N of 6\", Payout, WinnersNumber, Pool}; latest draw only"
+  },
+  "oh-rolling-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, starts $100,000, rolls, divided equally among multiple winners)"
+   ],
+   "fixed": [
+    "4 $300",
+    "3 $10",
+    "2 $1"
+   ],
+   "evidence": "https://www.lotteryusa.com/ohio/rolling-cash-5/ chart \"5 Jackpot / 4 $300 / 3 $10 / 2 $1\"; \"The jackpot starts at $100,000 and rolls over until someone wins... In the event of multiple jackpot winners, the sum is divided equally between all winners.\" 1 draw (2026-12-21) in ohiolottery.com cmsNumbers: Match 5 $110,000 (0 winners), Match 4 $300 (20), Match 3 $10 (806), Match 2 $1 (9585).",
+   "configMismatches": [
+    "4: missing from config (real $300)",
+    "3: missing (real $10)",
+    "2: missing (real $1)"
+   ],
+   "perDrawSource": "https://www.ohiolottery.com/games/draw-games cmsNumbers JSON, Name \"Rolling Cash 5\" -> Draws[0].Prizes[] {Description, Payout, WinnersNumber}; latest draw only"
+  },
+  "ok-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 only when >5 winners: \"the winners will equally split $200,000\" (liability cap)"
+   ],
+   "fixed": [
+    "5 $25,000",
+    "4 $500",
+    "3 $10",
+    "2 Free Quick Pick ticket"
+   ],
+   "evidence": "https://www.lotteryusa.com/oklahoma/cash-5/ chart \"5 $25,000 / 4 $500 / 3 $10 / 2 Free Quick Pick Ticket\"; \"The top prize is $25,000... If there are more than five winning tickets, the winners will equally split $200,000.\" Latest-numbers list shows \"Top prize $25,000\" on every draw 12/13-12/21 (9 draws).",
+   "configMismatches": [
+    "5: config null + jackpot=true, real fixed $25,000 (not a rolling jackpot)",
+    "4: config null, real $500",
+    "3: config null, real $10",
+    "2: missing (free quick pick)"
+   ],
+   "perDrawSource": null
+  },
+  "or-megabucks": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, grows: JackpotShareAmount $2.9M->$4.0M over 12 draws)",
+    "5",
+    "4"
+   ],
+   "fixed": [
+    "3-of-6 $1 (free ticket; $4 with Plus Kicker) - tier missing from config"
+   ],
+   "evidence": "22 draws via api2.oregonlottery.org/drawresults/ByDrawDate?gameSelector=mb (header Ocp-Apim-Subscription-Key = scraper's public key): ShareAmounts slots [5+Kicker, 5, 4+Kicker, 4, 3+Kicker, 3]; Match 5 ranged $375.10-$1,960.00 (e.g. 12-21 $375.1, 12-02 $1,116.1), Match 4 ranged $28.80-$46.20, Match 3 always $1.0 (Kicker $4.0). oregonlottery.org/jackpot/megabucks/ page labels these 'Average Prize Amount: $800' (5), '$40' (4), 'Free Ticket' (3), 'Plus Kicker Prizes: Prize Times 4!'.",
+   "configMismatches": [
+    "config lacks the 3-of-6 tier (real: free ticket/$1, $4 with Kicker)",
+    "Plus Kicker option (x4 on 5/4, $4 on 3) not modeled"
+   ],
+   "perDrawSource": "GET https://api2.oregonlottery.org/drawresults/ByDrawDate?gameSelector=mb&startingDate=YYYY-MM-DD&endingDate=YYYY-MM-DD (also MostRecentDraws?gameSelector=mb -> ClosedDraw). Fields: DrawNumber, DrawDateTime, JackpotShareAmount, ShareAmounts[0..5] (=[5+Kicker,5,4+Kicker,4,3+Kicker,3] USD per winner), OregonShareCounts/OutsideShareCounts, EstimatedJackpot, OregonJackpotWinners",
+   "pendingReason": null
+  },
+  "or-win-for-life": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "4 $1,000/week for life (Win for Life set)",
+    "3 $25",
+    "2 $2",
+    "extra: 4-of-4 in $50,000 sets $50,000; in $20,000 sets $20,000; in $10,000 sets $10,000; 0 numbers on ticket $3"
+   ],
+   "evidence": "22 draws via api2.oregonlottery.org/drawresults/ByDrawDate?gameSelector=wf: ShareAmounts identical every draw [50000, 20000, 10000, 25, 3, 2]. oregonlottery.org/jackpot/win-for-life/: 'All 4 numbers in Win for Life set Prize: $1000 a week for life', 'All 4 numbers in either of the two $50,000 sets Prize: $50,000', '...four $20,000 sets Prize: $20,000', '...eight $10,000 sets Prize: $10,000', '3 numbers in any set Prize: $25', '2 numbers in any set Prize: $2', '0 numbers on the ticket Prize: $3'. Ticket $2, 15 sets per ticket.",
+   "configMismatches": [
+    "3: config null, real fixed $25",
+    "2: config null, real fixed $2",
+    "4 is a $1,000/week annuity, not a growing jackpot",
+    "config lacks $50k/$20k/$10k set tiers and 0-match $3 tier"
+   ],
+   "perDrawSource": "same ByDrawDate endpoint with gameSelector=wf; ShareAmounts=[50k set, 20k set, 10k set, 3-match, 0-match, 2-match] (order inferred: $3 slot = 0 numbers), OregonShareCounts",
+   "pendingReason": null
+  },
+  "pa-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, rolls: $200,000 -> $400,000 over 5 rolls)"
+   ],
+   "fixed": [
+    "4 $200",
+    "3 $10",
+    "2 $2 (tier missing from config)"
+   ],
+   "evidence": "7 draws 12-15..12-21-2026 via lottery.net/pennsylvania/cash-5/numbers/MM-DD-YYYY payout table: Match 4 $200.00, Match 3 $10.00, Match 2 $2.00 every draw; Match 5 $200,000-$400,000 with Roll counter.",
+   "configMismatches": [
+    "4: config null, real $200",
+    "3: config null, real $10",
+    "config lacks Match 2 tier ($2)"
+   ],
+   "perDrawSource": "https://www.lottery.net/pennsylvania/cash-5/numbers/MM-DD-YYYY - table 'Numbers Matched | Payout Amount | Winners' (HTML scrape)",
+   "pendingReason": null
+  },
+  "pa-match6": {
+   "status": "verified",
+   "pariMutuel": [
+    "6 (jackpot, grows $630,000 -> $830,000)"
+   ],
+   "fixed": [
+    "5 $1,000",
+    "4 $20",
+    "3-of-6 $2 (missing from config)",
+    "18-number tiers: 10+ of 18 $2,500, 9 $1,000, 8 $50, 7 $25, 6 $10, 5 $5, 4 $2 (missing from config)"
+   ],
+   "evidence": "7 draws 12-15..12-21-2026 via lottery.net/pennsylvania/match-6-lotto/numbers/MM-DD-YYYY: Match 5 of 6 $1,000.00, 4 of 6 $20.00, 3 of 6 $2.00 and all 'of 18' tiers identical every draw; jackpot $630,000-$830,000 with Roll counter.",
+   "configMismatches": [
+    "5: config null, real $1,000",
+    "4: config null, real $20",
+    "config lacks 3-of-6 $2 and the seven 'X of 18' tiers"
+   ],
+   "perDrawSource": "https://www.lottery.net/pennsylvania/match-6-lotto/numbers/MM-DD-YYYY payout table",
+   "pendingReason": null
+  },
+  "pa-treasure-hunt": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot, varies $26,994.50-$58,876; split when multiple winners, e.g. 12-21 $26,994.50 x2)"
+   ],
+   "fixed": [
+    "4 $100",
+    "3 $6",
+    "2 $1 (missing from config)"
+   ],
+   "evidence": "7 draws 12-15..12-21-2026 via lottery.net/pennsylvania/treasure-hunt/numbers/MM-DD-YYYY: Match 4 $100.00, Match 3 $6.00, Match 2 $1.00 every draw; Match 5 varied.",
+   "configMismatches": [
+    "4: config null, real $100",
+    "3: config null, real $6",
+    "config lacks Match 2 tier ($1)"
+   ],
+   "perDrawSource": "https://www.lottery.net/pennsylvania/treasure-hunt/numbers/MM-DD-YYYY payout table",
+   "pendingReason": null
+  },
+  "pr-loto-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (5+Plus jackpot, starts $500,000 and grows)"
+   ],
+   "fixed": [
+    "5 (5 without Plus) $5,000",
+    "4+Plus $500",
+    "4 $50",
+    "3+Plus $10",
+    "3 $2",
+    "2+Plus $2",
+    "1+Plus $1",
+    "0+Plus Reintegro (free play)"
+   ],
+   "evidence": "Official prize-table image https://loteriasdepuertorico.pr.gov/wp-content/themes/loteria/public_assets/images/loto-cash-how-to-table.png on /loteria-electronica/loto-cash/: 5+P Jackpot, 5 $5,000, 4+P $500, 4 $50, 3+P $10, 3 $2, 2+P $2, 1+P $1, P Reintegro. Page text: 'El Jackpot (premio mayor) comienza en medio millón de dólares ($500,000) e incrementa tras cada sorteo donde no haya ganador'. Multiplier 2X-5X ($1 extra) multiplies 'todos los premios secundarios'. No per-draw prize data (ElectronicDrawing API returns winners/jackpot = null).",
+   "configMismatches": [
+    "config tiers 5/4/3 ignore the Plus ball: real chart has 9 tiers (5+P jackpot, 5 $5,000, 4+P $500, 4 $50, 3+P $10, 3 $2, 2+P $2, 1+P $1, P free play)",
+    "all non-jackpot basePrize null although fixed"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "pr-revancha": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (5+Plus jackpot, starts $100,000; API nextJackpot e.g. $105,000)"
+   ],
+   "fixed": [
+    "5 (no Plus) $2,000",
+    "4+Plus $200",
+    "4 $20",
+    "3+Plus $10",
+    "3 $4",
+    "2+Plus $4",
+    "1+Plus $2"
+   ],
+   "evidence": "Official image https://loteriasdepuertorico.pr.gov/wp-content/themes/loteria/public_assets/images/loto-cash-revancha-table.png (Loto Cash page): 5+P Jackpot, 5 $2,000, 4+P $200, 4 $20, 3+P $10, 3 $4, 2+P $4, 1+P $2. Text: 'El jackpot (premio mayor) de la Revanchax2 comienza en cien mil dólares ($100,000).' No per-draw prize data in API.",
+   "configMismatches": [
+    "config tiers 5/4/3 ignore the Plus ball: real has 8 tiers (5+P jackpot, 5 $2,000, 4+P $200, 4 $20, 3+P $10, 3 $4, 2+P $4, 1+P $2)",
+    "non-jackpot basePrize null although fixed"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "ri-wild-money": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (5/5 jackpot, prizeType PARAMUTUEL; estimatedJackpot grew 4,600,000 -> 9,400,000 cents over 10 draws)"
+   ],
+   "fixed": [
+    "4+Extra $1,500",
+    "4 $200",
+    "3+Extra $50",
+    "3 $5",
+    "2+Extra $5",
+    "1+Extra $1"
+   ],
+   "evidence": "10 draws 12-12..12-21-2026 via ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?game-names=Wild%20Money&previous-draws=10: prizeTiers prizeType 'FIXED' for all but 5/5; per-winner = shareAmount/shareCount/10000 constant every draw (4/5 $200, 3/5+Extra $50, 3/5 $5, 2/5+Extra $5, 1/5+Extra $1, 4/5+Extra $1,500 on 3 draws).",
+   "configMismatches": [
+    "config tiers 5/4/3 ignore the Extra ball: real 7 tiers",
+    "4: config null, real $200 ($1,500 with Extra)",
+    "3: config null, real $5 ($50 with Extra)",
+    "config lacks 2+Extra $5 and 1+Extra $1"
+   ],
+   "perDrawSource": "GET https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?game-names=Wild%20Money&previous-draws=N&next-draws=0 -> draws[].prizeTiers[]{name,prizeType,shareCount,shareAmount}; shareAmount appears to be the tier TOTAL in 1/10000 USD (per-winner = shareAmount/shareCount/10000) - unit inferred, verify; estimatedJackpot in cents",
+   "pendingReason": null
+  },
+  "sc-palmettocash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5 (jackpot)"
+   ],
+   "fixed": [
+    "4 $300 base (x2/x3/x5/x10 always applied -> min $600)",
+    "3 $5 base (min $10)",
+    "2 $1 base (min $2)"
+   ],
+   "evidence": "sceducationlottery.com/Games/PalmettoCash5 recent-draw tables (12-17..12-21): Match 4 $300, Match 3 $5, Match 2 $1 each draw. Odds section: 'Base prize is for reference only. Actual prizes will be paid x2, x3, x5 or x10.' and 'NOTE: The Palmetto Cash 5 jackpot is a pari-mutual prize. The set prize amounts published here are based on the expected number of winners... In some cases, the prizes can be paid on a prize sharing basis' (liability-limit caveat only).",
+   "configMismatches": [
+    "config 4/3/2 = $600/$10/$2 equals base x2 (the minimum multiplier); official base is $300/$5/$1 with a random x2/x3/x5/x10 always applied - OK only if app treats config as the x2 floor"
+   ],
+   "perDrawSource": "https://www.sceducationlottery.com/Games/PalmettoCash5 HTML (last ~5 draws, table 'Match | Prizes | Winners | Total'); prizes shown are base amounts, no per-ticket multiplier",
+   "pendingReason": null
+  },
+  "sd-dakota-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "Match 5 (jackpot, prizeType PARAMUTUEL)"
+   ],
+   "fixed": [
+    "Match 4 $100",
+    "Match 3 $3",
+    "Match 2 $1"
+   ],
+   "evidence": "10 draws 11-19..12-20-2026 via lottery.sd.gov/api/igt/games/v2/draw-games/draws/?game-names=Dakota%20Cash&previous-draws=10: prizeTiers Match 4 shareAmount 100, Match 3 3, Match 2 1 (prizeType FIXED) every draw regardless of shareCount; Match 5 PARAMUTUEL.",
+   "configMismatches": [
+    "config has no tiers at all for this game - needs 5 (jackpot), 4 $100, 3 $3, 2 $1"
+   ],
+   "perDrawSource": "GET https://lottery.sd.gov/api/igt/games/v2/draw-games/draws/?game-names=Dakota%20Cash&previous-draws=N&next-draws=0 -> [].prizeTiers[]{name,prizeType,shareCount,shareAmount (per-winner USD here)}",
+   "pendingReason": null
+  },
+  "tn-cash": {
+   "status": "verified",
+   "pariMutuel": [
+    "5+CashBall (jackpot)",
+    "5 ($1,007-$8,524)",
+    "4+CashBall ($62-$210)",
+    "4 ($15-$42)",
+    "3+CashBall ($8-$11)",
+    "3 ($4-$5)",
+    "2+CashBall ($1-$2)"
+   ],
+   "fixed": [],
+   "evidence": "7 draws 12-07..12-21-2026 via lottery.net/tennessee/cash/numbers/MM-DD-YYYY: every non-jackpot tier changed between draws (e.g. Match 4+Cash Ball $74, $76, $116, $210, $62, $208, $110); Match 2 (no Cash Ball) shown $0.00 every draw (no prize).",
+   "configMismatches": [
+    "config has no tiers - all 7 prize tiers are pari-mutuel, so no fixed basePrize should be set"
+   ],
+   "perDrawSource": "https://www.lottery.net/tennessee/cash/numbers/MM-DD-YYYY payout table (Numbers Matched | Payout Amount | Winners)",
+   "pendingReason": null
+  },
+  "tn-daily-jackpot": {
+   "status": "verified",
+   "pariMutuel": [
+    "Match 5 (jackpot, $70,000-$100,000, rolls)"
+   ],
+   "fixed": [
+    "Match 4 $100",
+    "Match 3 $5",
+    "Match 2 $1"
+   ],
+   "evidence": "7 draws 12-15..12-21-2026 via lottery.net/tennessee/daily-jackpot/numbers/MM-DD-YYYY: Match 4 $100.00, Match 3 $5.00, Match 2 $1.00 every draw; jackpot varied with Roll counter.",
+   "configMismatches": [
+    "config has no tiers - needs 5 (jackpot), 4 $100, 3 $5, 2 $1"
+   ],
+   "perDrawSource": "https://www.lottery.net/tennessee/daily-jackpot/numbers/MM-DD-YYYY payout table",
+   "pendingReason": null
+  },
+  "va-cash5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5 (jackpot: starts $200,000, grows until won, divided equally among winners)"
+   ],
+   "fixed": [
+    "4of5 $200",
+    "3of5 $5",
+    "2of5 $1"
+   ],
+   "evidence": "https://www.valottery.com/data/draw-games/cash5?gameId=1030 prize chart: 'Match 5 numbers Jackpot* / 4 numbers $200 / 3 numbers $5 / 2 numbers $1'; '*The Cash 5 jackpot starts at $200,000 and continues to grow until it is won. If there are multiple jackpot-winning plays, the jackpot prize is divided equally among them.' (EZ Match add-on is per-ticket random, $2-$500.)",
+   "configMismatches": [],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "va-bank-a-million": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "6of6 $1,408,451 ($2 wager; $704,226 at $1, $352,113 at $0.50; '$1 million take home after required federal and state tax withholdings')",
+    "5of6plusbonus $20,000",
+    "5of6 $2,000",
+    "4of6plusbonus $400",
+    "4of6 $40",
+    "3of6plusbonus $40",
+    "3of6 $4 (not in config)",
+    "2of6plusbonus $8 (not in config)"
+   ],
+   "evidence": "https://www.valottery.com/data/draw-games/bankamillion?gameId=1070 prize chart ($2 wager column): '6 balls* $1,408,451 / 5 balls + Bonus Ball $20,000 / 5 balls $2,000 / 4 balls + Bonus Ball $400 / 4 balls $40 / 3 balls + Bonus Ball $40 / 3 balls $4 / 2 balls + Bonus Ball $8'. No pari-mutuel/sharing language; top prize is a fixed $1M after-tax, not a rolling jackpot. Prizes scale with wager ($2/$1/$0.50).",
+   "configMismatches": [
+    "6of6: config jackpot/null, real fixed $1,408,451 for a $2 wager ($1M after tax) - not a rolling jackpot",
+    "3of6: missing from config, real $4",
+    "2of6plusbonus: missing from config, real $8",
+    "all tiers scale by wager split ($2/$1/$0.50); config values match the $2-wager column"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "vi-super-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5plusSuperBall (jackpot, grows: $1,916,000 on 2026-12-18 draw -> $1,924,000 current; sharing rule not stated on site)"
+   ],
+   "fixed": [
+    "5of5 $5,000",
+    "4of5plusSuperBall $500",
+    "4of5 $100",
+    "3of5plusSuperBall $20",
+    "3of5 $3",
+    "2of5plusSuperBall $3",
+    "1of5plusSuperBall $2"
+   ],
+   "evidence": "https://www.thecaribbeanlottery.com/games/super-lotto 'USVI & St. Maarten' prize table (match count rendered as ball icons): 5+SB Jackpot, 5 $5,000, 4+SB $500, 4 $100, 3+SB $20, 3 $3, 2+SB $3, 1+SB $2. No pari-mutuel language for lower tiers. Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data.",
+   "configMismatches": [
+    "no tiers in config (all 8 tiers missing)"
+   ],
+   "perDrawSource": "POST /check-history/super-lotto date=YYYY-MM-DD -> 'Jackpot for this draw' text only",
+   "pendingReason": null
+  },
+  "vi-lucky-pick": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5 (jackpot, starts US$40,000, grows; 'divided equally amongst the winners')"
+   ],
+   "fixed": [
+    "4of5 $120 at 2X ... $600 at 10X (per-ticket printed multiplier 2X/3X/4X/5X/10X; no 1X column)",
+    "3of5 $6 at 2X ... $30 at 10X"
+   ],
+   "evidence": "https://www.thecaribbeanlottery.com/games/lucky-pick: 'The prizes for match 3 of 5, 4 of 5 are set prizes. The jackpot prize (Matching 5 of 5) will start at a set level and grow after each drawing ... The jackpot prize will be pari-mutual which means that the prize will be divided equally amongst the winners of the jackpot.' USD table: 4/5 $120/$180/$240/$300/$600, 3/5 $6/$9/$12/$15/$30 for 2X/3X/4X/5X/10X. 'Each ticket will print a Multiplier for each panel' (random per ticket, not in draw data). Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data.",
+   "configMismatches": [
+    "no tiers in config"
+   ],
+   "perDrawSource": "POST /check-history/lucky-pick date=YYYY-MM-DD -> numbers only (jackpot shown on live page)",
+   "pendingReason": null
+  },
+  "vi-lucky-pick-double-play": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "5of5 $10,000 (all multipliers)",
+    "4of5 $120 at 2X ... $600 at 10X",
+    "3of5 $8 at 2X ... $40 at 10X"
+   ],
+   "evidence": "https://www.thecaribbeanlottery.com/games/lucky-pick: 'Double Play add-on ... allows a player to win up to a fixed top prize of US$10,000'. Double Play Prize Table (USD): 5/5 $10,000 every column; 4/5 $120/$180/$240/$300/$600; 3/5 $8/$12/$16/$20/$40 (2X/3X/4X/5X/10X per-ticket multiplier). Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data.",
+   "configMismatches": [
+    "no tiers in config"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "vi-pay-day": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "4of4plusCashBall $2,000/month for 5 years",
+    "4of4 $1,000/month for 1 year",
+    "3of4plusCashBall $50 base",
+    "3of4 $15 base",
+    "2of4plusCashBall $5 base",
+    "2of4 $2 base (lower 4 tiers x per-ticket multiplier 2X-10X)"
+   ],
+   "evidence": "https://www.thecaribbeanlottery.com/games/pay-day: 'Pay Day is won by matching 4 numbers and 1 cash ball number. Player wins $2,000 per month for 5 years. The second level prize of $1,000 per month for 1 year is won by matching 4 numbers without the cash ball.' Prize Table Base: 3+CB $50, 3 $15, 2+CB $5, 2 $2 with 2X-10X columns; 'Each ticket prints with a Multiplier ranging between 2X-10X'. No pari-mutuel language. Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data.",
+   "configMismatches": [
+    "no tiers in config"
+   ],
+   "perDrawSource": null,
+   "pendingReason": null
+  },
+  "wa-lotto": {
+   "status": "verified",
+   "pariMutuel": [
+    "6of6 (jackpot; 13 draws ranged $1,000,000-$5,300,000; 'If multiple people match all six numbers, the Jackpot is shared equally')"
+   ],
+   "fixed": [
+    "5of6 $1,000",
+    "4of6 $30",
+    "3of6 $3"
+   ],
+   "evidence": "13 draws (last 30 days) via https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=lotto&unittype=day&unitcount=30: 5of6 $1,000, 4of6 $30, 3of6 $3 in every draw; 6of6 $1.0M-$5.3M. JackpotGames/Lotto.aspx: '* If multiple people match all six numbers, the Jackpot is shared equally.'",
+   "configMismatches": [],
+   "perDrawSource": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=lotto&unittype=day&unitcount=N (also unittype=draw / year) - server-rendered table per draw: 'Prize Level | Prize Amount | WA Winners | Total'",
+   "pendingReason": null
+  },
+  "wa-hit5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5 (Cashpot; 30 draws ranged $100,000-$420,000; 'the Cashpot is shared equally')"
+   ],
+   "fixed": [
+    "4of5 $150",
+    "3of5 $15",
+    "2of5 free Hit 5 ticket (non-cash)"
+   ],
+   "evidence": "30 draws via PastDrawings.aspx?gamename=hit5&unittype=day&unitcount=30: 4of5 $150, 3of5 $15, 2of5 'Free Hit5 Ticket' every draw; 5of5 $100,000-$420,000. JackpotGames/Hit5.aspx: '* If multiple people match all six numbers, the Cashpot is shared equally.'",
+   "configMismatches": [
+    "2of5 (free ticket, odds 1 in 11.0) not in config - non-cash, optional"
+   ],
+   "perDrawSource": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=hit5&unittype=day&unitcount=N - same table fields",
+   "pendingReason": null
+  },
+  "wa-match4": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "4of4 $10,000",
+    "3of4 $20",
+    "2of4 $2"
+   ],
+   "evidence": "30 draws via PastDrawings.aspx?gamename=match4&unittype=day&unitcount=30: $10,000/$20/$2 every draw. JackpotGames/Match4.aspx: '* The Top Prize is not divided among the winners. The Top Prize does not roll after each drawing.'",
+   "configMismatches": [],
+   "perDrawSource": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=match4&unittype=day&unitcount=N",
+   "pendingReason": null
+  },
+  "wi-badger5": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5 (jackpot; starts $10,000, rolls; seen $22,000 roll, $48,000, $153,000 across sampled draws)"
+   ],
+   "fixed": [
+    "4of5 $50",
+    "3of5 $2",
+    "2of5 $1"
+   ],
+   "evidence": "6 draws 2026-12-16..21 via https://www.lottery.net/wisconsin/badger-5/numbers/MM-DD-YYYY: Match 4 $50, Match 3 $2, Match 2 $1 every draw; Match 5 varied. /wisconsin/badger-5: 'Payouts are fixed for matching two, three or four numbers, then there's jackpot for anyone who gets five out of five. The top prize begins at $10,000 and increases each time it is not won.'",
+   "configMismatches": [
+    "no tiers in config"
+   ],
+   "perDrawSource": "https://www.lottery.net/wisconsin/badger-5/numbers/MM-DD-YYYY - 'Payouts for <date>' table: Numbers Matched | Payout Amount | Winners (jackpot row shows 'Roll (Nx)' when unwon)",
+   "pendingReason": null
+  },
+  "wi-supercash": {
+   "status": "verified",
+   "pariMutuel": [],
+   "fixed": [
+    "6of6 $350,000 (identical all 7 draws)",
+    "5of6 $500",
+    "4of6 $30",
+    "3of6 $1 (all non-top tiers doubled when the draw's Doubler = Yes: $1,000/$60/$2 on 2026-12-20)"
+   ],
+   "evidence": "7 draws 2026-12-15..21 via https://www.lottery.net/wisconsin/supercash/numbers/MM-DD-YYYY: Match 6 $350,000, Match 5 $500, Match 4 $30, Match 3 $1 on 6 'No'-Doubler draws; on 12-20 ('Yes') Match 5 $1,000, Match 4 $60, Match 3 $2. Landing page /wisconsin/super-cash returned no static text (JS-rendered).",
+   "configMismatches": [
+    "no tiers in config",
+    "Doubler is a per-DRAW Yes/No flag that doubles all non-jackpot prizes for every ticket (per-draw data shows all winners paid 2x) - contradicts wi_scraper.py comment treating it as a purchase-time random value; it is computable from draw data"
+   ],
+   "perDrawSource": "https://www.lottery.net/wisconsin/supercash/numbers/MM-DD-YYYY - payout table + 7th 'Yes'/'No' Doubler token",
+   "pendingReason": null
+  },
+  "wi-megabucks": {
+   "status": "verified",
+   "pariMutuel": [
+    "6of6 (jackpot; starts $1 million, increases until won; $5,500,000 'Roll (235x)' on 2026-12-19)"
+   ],
+   "fixed": [
+    "5of6 $500",
+    "4of6 $30",
+    "3of6 $2"
+   ],
+   "evidence": "6 draws (12-02..12-19) via https://www.lottery.net/wisconsin/megabucks/numbers/MM-DD-YYYY: $500/$30/$2 every draw. /wisconsin/megabucks: 'The top prize starts at $1 million and increases with each draw until it is won. You can also win smaller, fixed amounts, by matching three, four or five numbers out of six.'",
+   "configMismatches": [
+    "no tiers in config"
+   ],
+   "perDrawSource": "https://www.lottery.net/wisconsin/megabucks/numbers/MM-DD-YYYY - payout table",
+   "pendingReason": null
+  },
+  "wv-cash25": {
+   "status": "verified",
+   "pariMutuel": [
+    "6of6 only if 11+ winners in one draw ($250,000 shared equally); otherwise fixed $25,000"
+   ],
+   "fixed": [
+    "6of6 $25,000 (<=10 winners)",
+    "5of6 $250",
+    "4of6 $10",
+    "3of6 $1"
+   ],
+   "evidence": "https://wvlottery.com/games/draw-games/cash-25 embedded catalog: prizeLegend 6 $25,000 / 5 $250 / 4 $10 / 3 $1; 'For a single drawing, if there are ten (10) or less jackpot winners, each will receive $25,000. If there are 11 or more jackpot winners, two hundred fifty thousand (250,000) will be shared by them in equal amounts.' Per-draw jackpotResults[].prizeTiers for the 12-21 draw: all prizeType 'FIXED', shareAmount 25000/250/10/1 (only 1 completed draw exposed in page payload, so <6-draw sample).",
+   "configMismatches": [],
+   "perDrawSource": "RSC payload in any https://wvlottery.com/games/draw-games/<slug> page: jackpotResults[] (latest PAYABLE draw only) -> prizeTiers[{name:'6/6', prizeType:'FIXED', shareCount, shareAmount}]",
+   "pendingReason": null
+  },
+  "wy-cowboy-draw": {
+   "status": "verified",
+   "pariMutuel": [
+    "5of5 (progressive jackpot; jackpotAmountInCents 63000000 = $630,000, 'Jackpots start at $250,000')"
+   ],
+   "fixed": [
+    "4of5 $1,000",
+    "3of5 $20",
+    "2of5 $5"
+   ],
+   "evidence": "6 draws (2026-12-03..21) via https://prod.game-data.gambytservices.com/v1/draw-games/bafaf5b5-8a50-4401-9684-0dbe85b2afb5/prize-tables/drawing?asOf=<ISO after draw>: Tier 2 $1,000, Tier 3 $20, Tier 4 $5 every draw while winner counts varied (e.g. Tier 4 1,487-4,088 winners); Tier 1 'Jackpot'. current-and-previous-drawings: progressiveJackpot $630,000.",
+   "configMismatches": [],
+   "perDrawSource": "GET https://prod.game-data.gambytservices.com/v1/draw-games/<id>/prize-tables/drawing?asOf=<ISO> (same x-api-key headers as wy_scraper.py) -> drawingDate, winnersStatus, prizeGroupings[].prizes[{match:'Tier N', prize:'$1,000', winners}]; jackpot from current-and-previous-drawings progressiveJackpot.jackpot.jackpotAmountInCents",
+   "pendingReason": null
+  }
+ }
+}
