@@ -20,6 +20,10 @@ jobs:
         id: scrape
         continue-on-error: true
         run: python3 scripts/ca_daily_derby_scraper.py
+      # Keep every draw: merge latest.json into data/<game>/archive/<year>.json (scripts/archive_draws.py).
+      - name: Archive draws by year
+        if: always()
+        run: python3 scripts/archive_draws.py
       - name: Commit and push if changed
         if: always()
         run: |
