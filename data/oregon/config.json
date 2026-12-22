@@ -614,8 +614,26 @@
           "pariMutuel": true
         },
         {
+          "tierKey": "5-kicker",
+          "label": "Match 5 with Kicker (4x the Match 5 prize)",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 48,696",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
           "tierKey": "4",
           "label": "Match 4",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 950",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "4-kicker",
+          "label": "Match 4 with Kicker (4x the Match 4 prize)",
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 950",
@@ -642,7 +660,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Every Monday, Wednesday & Saturday, 7:29 PM PT'. Optional Kicker (+$1 per $1 played) multiplies Match 4 and Match 5 prizes by 4 and pays $4 for Match 3 (Kicker prizes display-only).",
+      "payoutNote": "Match 5 and Match 4 are pari-mutuel (vary each draw; oregonlottery.org lists average prizes of about $800 and $40). Optional Kicker (+$1 per $1 played) pays 4x the Match 5 / Match 4 prize and $4 instead of a free ticket for Match 3 (Kicker prizes display-only).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

@@ -1780,7 +1780,12 @@
           "basePrize": 5000,
           "isJackpotTier": false,
           "odds": "1 in 360,702",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 10000,
+            "3": 15000,
+            "4": 20000,
+            "5": 25000
+          }
         },
         {
           "tierKey": "4+1",
@@ -1788,7 +1793,12 @@
           "basePrize": 500,
           "isJackpotTier": false,
           "odds": "1 in 21,642",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 1000,
+            "3": 1500,
+            "4": 2000,
+            "5": 2500
+          }
         },
         {
           "tierKey": "4+0",
@@ -1796,7 +1806,12 @@
           "basePrize": 50,
           "isJackpotTier": false,
           "odds": "1 in 2,405",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 100,
+            "3": 150,
+            "4": 200,
+            "5": 250
+          }
         },
         {
           "tierKey": "3+1",
@@ -1804,7 +1819,12 @@
           "basePrize": 10,
           "isJackpotTier": false,
           "odds": "1 in 746",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 20,
+            "3": 30,
+            "4": 40,
+            "5": 50
+          }
         },
         {
           "tierKey": "3+0",
@@ -1812,7 +1832,12 @@
           "basePrize": 2,
           "isJackpotTier": false,
           "odds": "1 in 82.92",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 4,
+            "3": 6,
+            "4": 8,
+            "5": 10
+          }
         },
         {
           "tierKey": "2+1",
@@ -1820,7 +1845,12 @@
           "basePrize": 2,
           "isJackpotTier": false,
           "odds": "1 in 79.96",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 4,
+            "3": 6,
+            "4": 8,
+            "5": 10
+          }
         },
         {
           "tierKey": "1+1",
@@ -1828,13 +1858,31 @@
           "basePrize": 1,
           "isJackpotTier": false,
           "odds": "1 in 23.69",
-          "multiplierPrizes": null
+          "multiplierPrizes": {
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5
+          }
+        },
+        {
+          "tierKey": "0+1",
+          "label": "Plus only (Reintegro - free $1 play)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 22.78",
+          "multiplierPrizes": {
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5
+          }
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed (Mon/Wed/Fri 9:00 PM AST — quoted from lotteryusa.com/puerto-rico/lotto/: \"Next Loto Cash draw: Today at 9:00 pm AST\"; PR doesn't observe DST) from loteriasdepuertorico.pr.gov's own FAQ (5 of 1-35 + Plus 1-10). A per-draw Multiplier (2X-5X, applies to non-jackpot prizes, confirmed real/always-drawn not purchase-gated for its existence) is drawn alongside every session — not yet modeled (same class as Power Play, needs the existing multiplier infrastructure wired in a follow-up pass).",
+      "payoutNote": "Non-jackpot prizes are fixed. Plus-only wins a Reintegro (a free $1 play), shown at its $1 value. Optional Multiplicador (+$1 per play): a 2X, 3X, 4X or 5X factor drawn after each Loto Cash draw multiplies all non-jackpot prizes (Reintegro becomes 2-5 free plays); the jackpot is never multiplied.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1907,7 +1955,7 @@
           "moneyFormat": null,
           "guardField": null
         },
-        "multiplierField": null,
+        "multiplierField": "multiplier",
         "winnersByTier": null
       }
     },
@@ -1923,40 +1971,83 @@
         "mainRangeLower": 1,
         "mainRangeUpper": 35,
         "mainMustBeUnique": true,
-        "specialCount": 0,
-        "price": 1
+        "specialCount": 1,
+        "price": 1,
+        "specialRangeLower": 1,
+        "specialRangeUpper": 10,
+        "specialName": "Plus"
       },
       "drawSchedule": "Mon/Wed/Fri 9:00 PM AST",
       "payoutTable": [
         {
-          "tierKey": "5",
-          "label": "Match 5",
+          "tierKey": "5+1",
+          "label": "Match 5 + Plus",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 3,246,320",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "4",
+          "tierKey": "5+0",
+          "label": "Match 5",
+          "basePrize": 2000,
+          "isJackpotTier": false,
+          "odds": "1 in 360,702.2",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+1",
+          "label": "Match 4 + Plus",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 21,642.1",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
           "label": "Match 4",
-          "basePrize": null,
+          "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,404.7",
           "multiplierPrizes": null
         },
         {
-          "tierKey": "3",
-          "label": "Match 3",
-          "basePrize": null,
+          "tierKey": "3+1",
+          "label": "Match 3 + Plus",
+          "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 746.3",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "Match 3",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 82.9",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "Match 2 + Plus",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 80.0",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "Match 1 + Plus",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 23.7",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": null,
+      "jackpotDescription": "Revancha x2's jackpot starts at $100,000 and grows until won.",
       "overallOddsText": null,
-      "payoutNote": "A genuinely separate drawing held alongside every Loto Cash session (confirmed: 'sorteo adicional que se celebra con cada sorteo de Loto Cash'), same pattern as Powerball Double Play — built as its own game. Requires playing Loto Cash to participate (+$1), same purchase-gating pattern as other Double-Play-style games, which this project already treats as a separate game entity despite the purchase coupling. Draw time confirmed Mon/Wed/Fri 9:00 PM AST, same session as Loto Cash (quoted from lotteryusa.com/puerto-rico/lotto/).",
+      "payoutNote": "Revancha x2 is a separate draw held with every Loto Cash draw (+$1 per play; requires Loto Cash). It plays your Loto Cash numbers plus a second auto-generated line. Non-jackpot prizes are fixed. Overall odds 1 in 7.5.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1993,7 +2084,10 @@
           "sessionField": null
         },
         "mainNumbersField": "numbers",
-        "specialNumbers": null,
+        "specialNumbers": {
+          "field": "special_number",
+          "wrapScalar": true
+        },
         "winningTeamsField": null,
         "lottoMillion1Field": null,
         "lottoMillion2Field": null,

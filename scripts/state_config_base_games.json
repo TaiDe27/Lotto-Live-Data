@@ -3294,13 +3294,49 @@
         "label": "3 of 5",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": "1 in 74.6",
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
+        "tierKey": "4-kicker",
+        "label": "Kicker + 4 of 5",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 64,926",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
+        "tierKey": "3-kicker",
+        "label": "Kicker + 3 of 5",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 1,119",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
+        "tierKey": "2-kicker",
+        "label": "Kicker + 2 of 5",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 80",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
+        "tierKey": "1-kicker",
+        "label": "Kicker + 1 of 5",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 18",
         "multiplierPrizes": null,
         "pariMutuel": true
       }
     ],
     "buyTicketBaseURLs": {},
-    "payoutNote": "All Cash5 prizes are pari-mutuel and vary each draw. Optional Kicker ($0.50 per play) adds pari-mutuel Kicker prizes for matching 1-4 numbers (not shown).",
+    "payoutNote": "All Cash5 prizes are pari-mutuel and can be lower than the published levels: 5 of 5 $100,000, 4 of 5 $300, 3 of 5 $10. The optional Kicker (+$0.50) is a sixth number from 1-35; Kicker prizes (published levels $4,650 / $75 / $5 / $2 for Kicker + 4/3/2/1) are shown for reference and are not matched by the app.",
     "liveMapping": {
       "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/cash5/latest.json",
       "cachePath": "live/ct-cash5/latest.json",
@@ -3880,7 +3916,7 @@
         "label": "Straight (exact match)",
         "basePrize": 5000,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 10,000",
         "multiplierPrizes": null
       },
       {
@@ -3888,7 +3924,7 @@
         "label": "Box (4-way)",
         "basePrize": 1250,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500",
         "multiplierPrizes": null
       },
       {
@@ -3896,7 +3932,7 @@
         "label": "Box (6-way)",
         "basePrize": 834,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,667",
         "multiplierPrizes": null
       },
       {
@@ -3904,7 +3940,7 @@
         "label": "Box (12-way)",
         "basePrize": 416,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 833",
         "multiplierPrizes": null
       },
       {
@@ -3912,7 +3948,7 @@
         "label": "Box (24-way)",
         "basePrize": 208,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 417",
         "multiplierPrizes": null
       },
       {
@@ -3973,7 +4009,7 @@
       },
       {
         "tierKey": "splitpair",
-        "label": "Split Pair",
+        "label": "Split Pair (first and last digits)",
         "basePrize": 50,
         "isJackpotTier": false,
         "odds": "1 in 100",
@@ -3982,7 +4018,7 @@
       {
         "tierKey": "frontpair-addon",
         "label": "Front Pair + Wild Ball",
-        "basePrize": 14,
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
@@ -3990,22 +4026,22 @@
       {
         "tierKey": "backpair-addon",
         "label": "Back Pair + Wild Ball",
-        "basePrize": 14,
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
       },
       {
         "tierKey": "splitpair-addon",
-        "label": "Split Pair + Wild Ball",
-        "basePrize": 14,
+        "label": "Split Pair (first and last digits) + Wild Ball",
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
+    "payoutNote": "Prizes for a $1 play from the CT Lottery's official prize chart. Split Pair is the first and last of the four digits. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
     "liveMapping": {
       "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
       "cachePath": "live/ct-play4/latest.json",
@@ -4105,7 +4141,7 @@
         "label": "Straight (exact match)",
         "basePrize": 5000,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 10,000",
         "multiplierPrizes": null
       },
       {
@@ -4113,7 +4149,7 @@
         "label": "Box (4-way)",
         "basePrize": 1250,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500",
         "multiplierPrizes": null
       },
       {
@@ -4121,7 +4157,7 @@
         "label": "Box (6-way)",
         "basePrize": 834,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,667",
         "multiplierPrizes": null
       },
       {
@@ -4129,7 +4165,7 @@
         "label": "Box (12-way)",
         "basePrize": 416,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 833",
         "multiplierPrizes": null
       },
       {
@@ -4137,7 +4173,7 @@
         "label": "Box (24-way)",
         "basePrize": 208,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 417",
         "multiplierPrizes": null
       },
       {
@@ -4198,7 +4234,7 @@
       },
       {
         "tierKey": "splitpair",
-        "label": "Split Pair",
+        "label": "Split Pair (first and last digits)",
         "basePrize": 50,
         "isJackpotTier": false,
         "odds": "1 in 100",
@@ -4207,7 +4243,7 @@
       {
         "tierKey": "frontpair-addon",
         "label": "Front Pair + Wild Ball",
-        "basePrize": 14,
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
@@ -4215,22 +4251,22 @@
       {
         "tierKey": "backpair-addon",
         "label": "Back Pair + Wild Ball",
-        "basePrize": 14,
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
       },
       {
         "tierKey": "splitpair-addon",
-        "label": "Split Pair + Wild Ball",
-        "basePrize": 14,
+        "label": "Split Pair (first and last digits) + Wild Ball",
+        "basePrize": 28,
         "isJackpotTier": false,
         "odds": "1 in 25",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
+    "payoutNote": "Prizes for a $1 play from the CT Lottery's official prize chart. Split Pair is the first and last of the four digits. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
     "liveMapping": {
       "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
       "cachePath": "live/ct-play4/latest.json",
@@ -6876,7 +6912,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "5-of-6, 4-of-6 and 3-of-6 prizes are pari-mutuel. The 3-of-6 prize has a $1 minimum and is shown at $1, the amount it paid in every recent draw. Optional Combo (+$1) pools matches across all three lines (up to $10,000) and is not shown."
   },
   "fl-lotto": {
     "id": "fl-lotto",
@@ -9551,7 +9588,7 @@
         "label": "First 4 (exact)",
         "basePrize": 225,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9559,7 +9596,7 @@
         "label": "Last 4 (exact)",
         "basePrize": 225,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9567,7 +9604,7 @@
         "label": "First 3 + Last 1",
         "basePrize": 21,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9575,7 +9612,7 @@
         "label": "First 1 + Last 3",
         "basePrize": 21,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9583,7 +9620,7 @@
         "label": "First 2 + Last 2",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9591,7 +9628,7 @@
         "label": "First 3 (exact)",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9599,7 +9636,7 @@
         "label": "Last 3 (exact)",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9607,7 +9644,7 @@
         "label": "First 2 + Last 1",
         "basePrize": 11,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9615,7 +9652,7 @@
         "label": "First 1 + Last 2",
         "basePrize": 11,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9623,7 +9660,7 @@
         "label": "First 2 (exact)",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9631,7 +9668,7 @@
         "label": "Last 2 (exact)",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9639,7 +9676,7 @@
         "label": "First 1 + Last 1",
         "basePrize": 2,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9647,7 +9684,7 @@
         "label": "First 1",
         "basePrize": 1,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 12.3",
         "multiplierPrizes": null
       },
       {
@@ -9655,12 +9692,12 @@
         "label": "Last 1",
         "basePrize": 1,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 12.3",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
+    "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Each play wins only its single best tier: the longest run of matches from the front plus the longest run from the back. Partial-position prizes are shown for reference; the app checks the full straight match.",
     "liveMapping": {
       "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
       "cachePath": "live/ga-georgia-five/latest.json",
@@ -9755,7 +9792,7 @@
         "label": "First 4 (exact)",
         "basePrize": 225,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9763,7 +9800,7 @@
         "label": "Last 4 (exact)",
         "basePrize": 225,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9771,7 +9808,7 @@
         "label": "First 3 + Last 1",
         "basePrize": 21,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9779,7 +9816,7 @@
         "label": "First 1 + Last 3",
         "basePrize": 21,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9787,7 +9824,7 @@
         "label": "First 2 + Last 2",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 11,111",
         "multiplierPrizes": null
       },
       {
@@ -9795,7 +9832,7 @@
         "label": "First 3 (exact)",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9803,7 +9840,7 @@
         "label": "Last 3 (exact)",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9811,7 +9848,7 @@
         "label": "First 2 + Last 1",
         "basePrize": 11,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9819,7 +9856,7 @@
         "label": "First 1 + Last 2",
         "basePrize": 11,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,235",
         "multiplierPrizes": null
       },
       {
@@ -9827,7 +9864,7 @@
         "label": "First 2 (exact)",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9835,7 +9872,7 @@
         "label": "Last 2 (exact)",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9843,7 +9880,7 @@
         "label": "First 1 + Last 1",
         "basePrize": 2,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 123",
         "multiplierPrizes": null
       },
       {
@@ -9851,7 +9888,7 @@
         "label": "First 1",
         "basePrize": 1,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 12.3",
         "multiplierPrizes": null
       },
       {
@@ -9859,12 +9896,12 @@
         "label": "Last 1",
         "basePrize": 1,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 12.3",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
+    "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Each play wins only its single best tier: the longest run of matches from the front plus the longest run from the back. Partial-position prizes are shown for reference; the app checks the full straight match.",
     "liveMapping": {
       "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
       "cachePath": "live/ga-georgia-five/latest.json",
@@ -10712,7 +10749,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
   },
   "idaho-pick3-midday": {
     "id": "idaho-pick3-midday",
@@ -10838,7 +10876,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
   },
   "idaho-pick4-evening": {
     "id": "idaho-pick4-evening",
@@ -10990,7 +11029,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
   },
   "idaho-pick4-midday": {
     "id": "idaho-pick4-midday",
@@ -11142,7 +11182,8 @@
       "boardLabelPattern": null,
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
-    }
+    },
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
   },
   "il-lotto": {
     "id": "il-lotto",
@@ -14385,12 +14426,68 @@
         "isJackpotTier": false,
         "odds": "1 in 1,309,000",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4+0",
+        "label": "4 + 0",
+        "basePrize": 2250,
+        "isJackpotTier": false,
+        "odds": "1 in 54,542",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3+1",
+        "label": "3 + Cash Ball",
+        "basePrize": 225,
+        "isJackpotTier": false,
+        "odds": "1 in 10,556",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3+0",
+        "label": "3 + 0",
+        "basePrize": 50,
+        "isJackpotTier": false,
+        "odds": "1 in 440",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "2+1",
+        "label": "2 + Cash Ball",
+        "basePrize": 25,
+        "isJackpotTier": false,
+        "odds": "1 in 469",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "1+1",
+        "label": "1 + Cash Ball",
+        "basePrize": 5,
+        "isJackpotTier": false,
+        "odds": "1 in 73",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "2+0",
+        "label": "2 + 0",
+        "basePrize": 1,
+        "isJackpotTier": false,
+        "odds": "1 in 20",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "0+1",
+        "label": "0 + Cash Ball (free ticket)",
+        "basePrize": 1,
+        "isJackpotTier": false,
+        "odds": "1 in 42",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": null,
+    "payoutNote": "Prizes for a $1 play. Matching only the Cash Ball wins a free play, shown at its $1 value. The $225,000 top prize has a $1,000,000 maximum payout per drawing, so it is shared if more than four tickets win. The optional EZmatch instant add-on is not shown.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -16354,12 +16451,28 @@
         "isJackpotTier": false,
         "odds": "1 in 324,632",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4",
+        "label": "Match 4",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,164",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3",
+        "label": "Match 3",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 74.6",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": null,
+    "payoutNote": "Prizes for a $1 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -16458,12 +16571,28 @@
         "isJackpotTier": false,
         "odds": "1 in 324,632",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4",
+        "label": "Match 4",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,164",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3",
+        "label": "Match 3",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 74.6",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": null,
+    "payoutNote": "Prizes for a $1 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -16560,14 +16689,38 @@
         "label": "Match 6",
         "basePrize": null,
         "isJackpotTier": true,
-        "odds": null,
+        "odds": "1 in 7,059,052",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "5",
+        "label": "Match 5",
+        "basePrize": 5000,
+        "isJackpotTier": false,
+        "odds": "1 in 30,961",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4",
+        "label": "Match 4",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": "1 in 669",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3",
+        "label": "Match 3",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 42",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "jackpotDescription": null,
+    "jackpotDescription": "The jackpot is at least $500,000 ($25,000 a year for 20 years) and grows until won. Split equally among jackpot winners; winners choose annuity or cash within 60 days.",
     "overallOddsText": null,
-    "payoutNote": null,
+    "payoutNote": "Prizes for a $2 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -16670,7 +16823,7 @@
         "label": "Any 4 (any order)",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 416.7 (all different) to 1 in 2,500 (3 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16679,7 +16832,7 @@
         "label": "Exact 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,000",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16688,7 +16841,7 @@
         "label": "Exact 2",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 100",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16697,7 +16850,7 @@
         "label": "Exact 1",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 10",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16706,7 +16859,7 @@
         "label": "Any First 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16715,7 +16868,7 @@
         "label": "Any Last 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       }
@@ -16837,7 +16990,7 @@
         "label": "Any 4 (any order)",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 416.7 (all different) to 1 in 2,500 (3 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16846,7 +16999,7 @@
         "label": "Exact 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,000",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16855,7 +17008,7 @@
         "label": "Exact 2",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 100",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16864,7 +17017,7 @@
         "label": "Exact 1",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 10",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16873,7 +17026,7 @@
         "label": "Any First 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       },
@@ -16882,7 +17035,7 @@
         "label": "Any Last 3",
         "basePrize": null,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
         "multiplierPrizes": null,
         "pariMutuel": true
       }
@@ -17150,7 +17303,7 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": "1 in 2.04",
+        "odds": null,
         "multiplierPrizes": null
       },
       {
@@ -17214,14 +17367,14 @@
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": "1 in 1,000",
+        "odds": null,
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": "Cash POP is not a \"match count\" game: you choose any of the 15 numbers (1 up to all 15), one number is drawn, and you win if it is among your picks. Maryland wagers are $1, $2, $5 or $10 per POP. The prize is printed beneath each POP at purchase (5x-250x your wager), so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels from the official Maryland Lottery prize structure.",
+    "payoutNote": "Cash POP is not a \"match count\" game: you choose any of the 15 numbers (1 up to all 15), one number is drawn, and you win if it is among your picks. Maryland wagers are $1, $2, $5 or $10 per POP. The prize is printed beneath each POP at purchase (5x-250x your wager), so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels; the odds are the chance that each prize is printed under a POP (each POP has a 1 in 15 chance of being drawn). Maryland publishes the odds of each prize level being printed on a POP (e.g. 5x: 1 in 2.04), not the odds of winning it; a POP wins 1 in 15.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -18791,7 +18944,7 @@
       "addOnMarkerPattern": null
     },
     "overallOddsText": null,
-    "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
+    "payoutNote": "Prizes for a $1 play. Maine's official prize chart (Tri-State rules) lists prizes per 50-cent bet; the $1 figures are 2 times those, consistent with the rules' $1 Straight/Box paying the 50-cent straight plus the 50-cent box prize. Single-digit bets are not shown.",
     "payoutTable": [
       {
         "basePrize": 500,
@@ -18935,7 +19088,7 @@
       "addOnMarkerPattern": null
     },
     "overallOddsText": null,
-    "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
+    "payoutNote": "Prizes for a $1 play. Maine's official prize chart (Tri-State rules) lists prizes per 50-cent bet; the $1 figures are 2 times those, consistent with the rules' $1 Straight/Box paying the 50-cent straight plus the 50-cent box prize. Single-digit bets are not shown.",
     "payoutTable": [
       {
         "basePrize": 500,
@@ -19081,7 +19234,7 @@
       "addOnMarkerPattern": null
     },
     "overallOddsText": null,
-    "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
+    "payoutNote": "Prizes for a $1 play. Maine's official prize chart (Tri-State rules) lists prizes per 50-cent bet; the $1 figures are 2 times those, consistent with the rules' $1 Straight/Box paying the 50-cent straight plus the 50-cent box prize. Single-digit bets are not shown.",
     "payoutTable": [
       {
         "basePrize": 5000,
@@ -19251,7 +19404,7 @@
       "addOnMarkerPattern": null
     },
     "overallOddsText": null,
-    "payoutNote": "Prizes for a $1 play: Maine's official chart lists 50-cent prizes, doubled here for $1.",
+    "payoutNote": "Prizes for a $1 play. Maine's official prize chart (Tri-State rules) lists prizes per 50-cent bet; the $1 figures are 2 times those, consistent with the rules' $1 Straight/Box paying the 50-cent straight plus the 50-cent box prize. Single-digit bets are not shown.",
     "payoutTable": [
       {
         "basePrize": 5000,
@@ -22701,7 +22854,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 180,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -22856,7 +23009,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 180,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -23027,7 +23180,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 1350,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -23218,7 +23371,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 1350,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -27525,16 +27678,15 @@
     "payoutTable": [
       {
         "tierKey": "6",
-        "label": "Match 6 (top prize, est. $250,000)",
-        "basePrize": null,
+        "label": "Match 6 (top prize $250,000)",
+        "basePrize": 250000,
         "isJackpotTier": false,
         "odds": "1 in 9,366,819",
-        "multiplierPrizes": null,
-        "pariMutuel": true
+        "multiplierPrizes": null
       },
       {
         "tierKey": "5",
-        "label": "Match 5",
+        "label": "Match 5 (est. $2,500)",
         "basePrize": null,
         "isJackpotTier": false,
         "odds": "1 in 39,028",
@@ -27543,7 +27695,7 @@
       },
       {
         "tierKey": "4",
-        "label": "Match 4",
+        "label": "Match 4 (est. $50)",
         "basePrize": null,
         "isJackpotTier": false,
         "odds": "1 in 801",
@@ -27562,7 +27714,7 @@
     "buyTicketBaseURLs": {},
     "jackpotDescription": "Separate second drawing from the same 6/46 pool. The top prize is pari-mutuel (about $250,000) and does not roll over.",
     "overallOddsText": null,
-    "payoutNote": "Match 6, 5 and 4 prizes are pari-mutuel and vary each draw (top prize about $250,000, does not roll); Match 3 pays a fixed $3. Optional XTRA not modeled.",
+    "payoutNote": "Match 6 pays a guaranteed fixed $250,000 (it does not roll). Match 5 and Match 4 are pari-mutuel and vary each draw (estimated $2,500 and $50); Match 3 pays a fixed $3. Amounts are for the $1 Double Play add-on. The XTRA multiplier (included with a $2 Pick-6 play) can multiply non-top Double Play prizes up to 10x; not modeled.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -33864,8 +34016,26 @@
         "pariMutuel": true
       },
       {
+        "tierKey": "5-kicker",
+        "label": "Match 5 with Kicker (4x the Match 5 prize)",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 48,696",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
         "tierKey": "4",
         "label": "Match 4",
+        "basePrize": null,
+        "isJackpotTier": false,
+        "odds": "1 in 950",
+        "multiplierPrizes": null,
+        "pariMutuel": true
+      },
+      {
+        "tierKey": "4-kicker",
+        "label": "Match 4 with Kicker (4x the Match 4 prize)",
         "basePrize": null,
         "isJackpotTier": false,
         "odds": "1 in 950",
@@ -33892,7 +34062,7 @@
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": "Real schedule confirmed from oregonlottery.org: 'Every Monday, Wednesday & Saturday, 7:29 PM PT'. Optional Kicker (+$1 per $1 played) multiplies Match 4 and Match 5 prizes by 4 and pays $4 for Match 3 (Kicker prizes display-only).",
+    "payoutNote": "Match 5 and Match 4 are pari-mutuel (vary each draw; oregonlottery.org lists average prizes of about $800 and $40). Optional Kicker (+$1 per $1 played) pays 4x the Match 5 / Match 4 prize and $4 instead of a free ticket for Match 3 (Kicker prizes display-only).",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -38510,7 +38680,12 @@
         "basePrize": 5000,
         "isJackpotTier": false,
         "odds": "1 in 360,702",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 10000,
+          "3": 15000,
+          "4": 20000,
+          "5": 25000
+        }
       },
       {
         "tierKey": "4+1",
@@ -38518,7 +38693,12 @@
         "basePrize": 500,
         "isJackpotTier": false,
         "odds": "1 in 21,642",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 1000,
+          "3": 1500,
+          "4": 2000,
+          "5": 2500
+        }
       },
       {
         "tierKey": "4+0",
@@ -38526,7 +38706,12 @@
         "basePrize": 50,
         "isJackpotTier": false,
         "odds": "1 in 2,405",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 100,
+          "3": 150,
+          "4": 200,
+          "5": 250
+        }
       },
       {
         "tierKey": "3+1",
@@ -38534,7 +38719,12 @@
         "basePrize": 10,
         "isJackpotTier": false,
         "odds": "1 in 746",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 20,
+          "3": 30,
+          "4": 40,
+          "5": 50
+        }
       },
       {
         "tierKey": "3+0",
@@ -38542,7 +38732,12 @@
         "basePrize": 2,
         "isJackpotTier": false,
         "odds": "1 in 82.92",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 4,
+          "3": 6,
+          "4": 8,
+          "5": 10
+        }
       },
       {
         "tierKey": "2+1",
@@ -38550,7 +38745,12 @@
         "basePrize": 2,
         "isJackpotTier": false,
         "odds": "1 in 79.96",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 4,
+          "3": 6,
+          "4": 8,
+          "5": 10
+        }
       },
       {
         "tierKey": "1+1",
@@ -38558,13 +38758,31 @@
         "basePrize": 1,
         "isJackpotTier": false,
         "odds": "1 in 23.69",
-        "multiplierPrizes": null
+        "multiplierPrizes": {
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        }
+      },
+      {
+        "tierKey": "0+1",
+        "label": "Plus only (Reintegro - free $1 play)",
+        "basePrize": 1,
+        "isJackpotTier": false,
+        "odds": "1 in 22.78",
+        "multiplierPrizes": {
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5
+        }
       }
     ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": null,
     "overallOddsText": null,
-    "payoutNote": "Real schedule confirmed (Mon/Wed/Fri 9:00 PM AST — quoted from lotteryusa.com/puerto-rico/lotto/: \"Next Loto Cash draw: Today at 9:00 pm AST\"; PR doesn't observe DST) from loteriasdepuertorico.pr.gov's own FAQ (5 of 1-35 + Plus 1-10). A per-draw Multiplier (2X-5X, applies to non-jackpot prizes, confirmed real/always-drawn not purchase-gated for its existence) is drawn alongside every session — not yet modeled (same class as Power Play, needs the existing multiplier infrastructure wired in a follow-up pass).",
+    "payoutNote": "Non-jackpot prizes are fixed. Plus-only wins a Reintegro (a free $1 play), shown at its $1 value. Optional Multiplicador (+$1 per play): a 2X, 3X, 4X or 5X factor drawn after each Loto Cash draw multiplies all non-jackpot prizes (Reintegro becomes 2-5 free plays); the jackpot is never multiplied.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -38637,7 +38855,7 @@
         "moneyFormat": null,
         "guardField": null
       },
-      "multiplierField": null,
+      "multiplierField": "multiplier",
       "winnersByTier": null
     }
   },
@@ -39619,40 +39837,83 @@
       "mainRangeLower": 1,
       "mainRangeUpper": 35,
       "mainMustBeUnique": true,
-      "specialCount": 0,
-      "price": 1
+      "specialCount": 1,
+      "price": 1,
+      "specialRangeLower": 1,
+      "specialRangeUpper": 10,
+      "specialName": "Plus"
     },
     "drawSchedule": "Mon/Wed/Fri 9:00 PM AST",
     "payoutTable": [
       {
-        "tierKey": "5",
-        "label": "Match 5",
+        "tierKey": "5+1",
+        "label": "Match 5 + Plus",
         "basePrize": null,
         "isJackpotTier": true,
-        "odds": null,
+        "odds": "1 in 3,246,320",
         "multiplierPrizes": null
       },
       {
-        "tierKey": "4",
+        "tierKey": "5+0",
+        "label": "Match 5",
+        "basePrize": 2000,
+        "isJackpotTier": false,
+        "odds": "1 in 360,702.2",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4+1",
+        "label": "Match 4 + Plus",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": "1 in 21,642.1",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4+0",
         "label": "Match 4",
-        "basePrize": null,
+        "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,404.7",
         "multiplierPrizes": null
       },
       {
-        "tierKey": "3",
-        "label": "Match 3",
-        "basePrize": null,
+        "tierKey": "3+1",
+        "label": "Match 3 + Plus",
+        "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 746.3",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3+0",
+        "label": "Match 3",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 82.9",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "2+1",
+        "label": "Match 2 + Plus",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 80.0",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "1+1",
+        "label": "Match 1 + Plus",
+        "basePrize": 2,
+        "isJackpotTier": false,
+        "odds": "1 in 23.7",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "jackpotDescription": null,
+    "jackpotDescription": "Revancha x2's jackpot starts at $100,000 and grows until won.",
     "overallOddsText": null,
-    "payoutNote": "A genuinely separate drawing held alongside every Loto Cash session (confirmed: 'sorteo adicional que se celebra con cada sorteo de Loto Cash'), same pattern as Powerball Double Play — built as its own game. Requires playing Loto Cash to participate (+$1), same purchase-gating pattern as other Double-Play-style games, which this project already treats as a separate game entity despite the purchase coupling. Draw time confirmed Mon/Wed/Fri 9:00 PM AST, same session as Loto Cash (quoted from lotteryusa.com/puerto-rico/lotto/).",
+    "payoutNote": "Revancha x2 is a separate draw held with every Loto Cash draw (+$1 per play; requires Loto Cash). It plays your Loto Cash numbers plus a second auto-generated line. Non-jackpot prizes are fixed. Overall odds 1 in 7.5.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -39689,7 +39950,10 @@
         "sessionField": null
       },
       "mainNumbersField": "numbers",
-      "specialNumbers": null,
+      "specialNumbers": {
+        "field": "special_number",
+        "wrapScalar": true
+      },
       "winningTeamsField": null,
       "lottoMillion1Field": null,
       "lottoMillion2Field": null,
@@ -40104,7 +40368,7 @@
     "payoutTable": [
       {
         "tierKey": "5+1",
-        "label": "Match 5",
+        "label": "Match 5 (Jackpot)",
         "basePrize": null,
         "isJackpotTier": true,
         "odds": null,
@@ -40112,10 +40376,10 @@
       },
       {
         "tierKey": "5+0",
-        "label": "Match 5",
+        "label": "Match 5 (Jackpot)",
         "basePrize": null,
         "isJackpotTier": true,
-        "odds": null,
+        "odds": "1 in 501,942",
         "multiplierPrizes": null
       },
       {
@@ -40123,7 +40387,7 @@
         "label": "Match 4 + Extra",
         "basePrize": 1500,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 100,388",
         "multiplierPrizes": null
       },
       {
@@ -40131,7 +40395,7 @@
         "label": "Match 4",
         "basePrize": 200,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 3,137",
         "multiplierPrizes": null
       },
       {
@@ -40139,7 +40403,7 @@
         "label": "Match 3 + Extra",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 1,268",
         "multiplierPrizes": null
       },
       {
@@ -40147,7 +40411,7 @@
         "label": "Match 3",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 101",
         "multiplierPrizes": null
       },
       {
@@ -40155,7 +40419,7 @@
         "label": "Match 2 + Extra",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 101",
         "multiplierPrizes": null
       },
       {
@@ -40163,14 +40427,14 @@
         "label": "Match 1 + Extra",
         "basePrize": 1,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 20",
         "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
-    "jackpotDescription": null,
+    "jackpotDescription": "Wild Money's jackpot grows until won; it is divided equally among multiple winners.",
     "overallOddsText": null,
-    "payoutNote": "Real schedule confirmed from rilot.com's own page: 'Drawings held Monday and Thursday at 9:00 p.m. ET!' — resolves an earlier conflicting 'daily' vs 'Tue/Thu/Sat' claim from third-party research. Extra Ball is drawn from the same 1-38 pool (the 33 numbers not drawn as main numbers), not a separate smaller pool — modeled as a standard special ball since by construction it never duplicates a main number.",
+    "payoutNote": "All prizes except the jackpot are fixed. The Extra ball is drawn from the 33 numbers not drawn as main numbers and is matched against your own 5 numbers. Overall odds 1 in 14.26 (per $1 play).",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -43859,7 +44123,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 675,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -44086,7 +44350,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 675,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -44313,7 +44577,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 675,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -44540,7 +44804,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 675,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,500 to 1 in 2,778",
         "multiplierPrizes": null
       },
       {
@@ -44853,7 +45117,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 90,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -45012,7 +45276,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 90,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -45171,7 +45435,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 90,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -45330,7 +45594,7 @@
         "label": "Straight + Fireball (1 win)",
         "basePrize": 90,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 333 to 1 in 370",
         "multiplierPrizes": null
       },
       {
@@ -51556,7 +51820,7 @@
         "label": "$25 (5x your $5 POP)",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 40",
         "multiplierPrizes": null
       },
       {
@@ -51564,7 +51828,7 @@
         "label": "$35 (7x your $5 POP)",
         "basePrize": 35,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 75",
         "multiplierPrizes": null
       },
       {
@@ -51572,7 +51836,7 @@
         "label": "$50 (10x your $5 POP)",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 90",
         "multiplierPrizes": null
       },
       {
@@ -51580,7 +51844,7 @@
         "label": "$70 (14x your $5 POP)",
         "basePrize": 70,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 120",
         "multiplierPrizes": null
       },
       {
@@ -51588,7 +51852,7 @@
         "label": "$100 (20x your $5 POP)",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 150",
         "multiplierPrizes": null
       },
       {
@@ -51596,7 +51860,7 @@
         "label": "$125 (25x your $5 POP)",
         "basePrize": 125,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 675",
         "multiplierPrizes": null
       },
       {
@@ -51604,7 +51868,7 @@
         "label": "$200 (40x your $5 POP)",
         "basePrize": 200,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 2,630",
         "multiplierPrizes": null
       },
       {
@@ -51612,7 +51876,7 @@
         "label": "$250 (50x your $5 POP)",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 4,500",
         "multiplierPrizes": null
       },
       {
@@ -51620,7 +51884,7 @@
         "label": "$500 (100x your $5 POP)",
         "basePrize": 500,
         "isJackpotTier": false,
-        "odds": null,
+        "odds": "1 in 7,500",
         "multiplierPrizes": null
       }
     ],
@@ -52271,7 +52535,7 @@
     "doublePlay": null,
     "drawSchedule": "Wed/Sat 9:00 PM CT",
     "id": "wi-megabucks",
-    "jackpotDescription": "Wisconsin's own 6-of-49 in-state jackpot game (branded \"Very Own Megabucks\" — distinct from any multi-state game of a similar name).",
+    "jackpotDescription": "Wisconsin's own 6-of-49 Megabucks jackpot starts at $1 million and grows with each draw until won.",
     "liveMapping": {
       "addOnDigitField": null,
       "cachePath": "live/wisconsin/megabucks/latest.json",
@@ -52342,7 +52606,7 @@
       "addOnMarkerPattern": null
     },
     "overallOddsText": null,
-    "payoutNote": "Exact per-tier prize amounts are not confirmed (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment); jackpot/top-prize figure is pulled live, lower tiers pending the state's own published figures.",
+    "payoutNote": "Prizes and odds shown are per 50-cent play (a $1 purchase buys two plays, the minimum). Match 3-5 prizes are fixed; the jackpot starts at $1 million and grows until won. Optional EZ Match add-on not modeled.",
     "payoutTable": [
       {
         "tierKey": "6",
@@ -52350,6 +52614,30 @@
         "basePrize": null,
         "isJackpotTier": true,
         "odds": "1 in 13,983,816",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "5",
+        "label": "Match 5",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 54,201",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "4",
+        "label": "Match 4",
+        "basePrize": 30,
+        "isJackpotTier": false,
+        "odds": "1 in 1,032",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "3",
+        "label": "Match 3",
+        "basePrize": 2,
+        "isJackpotTier": false,
+        "odds": "1 in 56.7",
         "multiplierPrizes": null
       }
     ],

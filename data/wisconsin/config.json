@@ -1374,7 +1374,7 @@
       "doublePlay": null,
       "drawSchedule": "Wed/Sat 9:00 PM CT",
       "id": "wi-megabucks",
-      "jackpotDescription": "Wisconsin's own 6-of-49 in-state jackpot game (branded \"Very Own Megabucks\" — distinct from any multi-state game of a similar name).",
+      "jackpotDescription": "Wisconsin's own 6-of-49 Megabucks jackpot starts at $1 million and grows with each draw until won.",
       "liveMapping": {
         "addOnDigitField": null,
         "cachePath": "live/wisconsin/megabucks/latest.json",
@@ -1445,7 +1445,7 @@
         "addOnMarkerPattern": null
       },
       "overallOddsText": null,
-      "payoutNote": "Exact per-tier prize amounts are not confirmed (wilottery.com's official site is TLS/WAF-blocked from this project's scraping environment); jackpot/top-prize figure is pulled live, lower tiers pending the state's own published figures.",
+      "payoutNote": "Prizes and odds shown are per 50-cent play (a $1 purchase buys two plays, the minimum). Match 3-5 prizes are fixed; the jackpot starts at $1 million and grows until won. Optional EZ Match add-on not modeled.",
       "payoutTable": [
         {
           "tierKey": "6",
@@ -1453,6 +1453,30 @@
           "basePrize": null,
           "isJackpotTier": true,
           "odds": "1 in 13,983,816",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": 500,
+          "isJackpotTier": false,
+          "odds": "1 in 54,201",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 30,
+          "isJackpotTier": false,
+          "odds": "1 in 1,032",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 2,
+          "isJackpotTier": false,
+          "odds": "1 in 56.7",
           "multiplierPrizes": null
         }
       ],

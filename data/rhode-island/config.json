@@ -954,7 +954,7 @@
       "payoutTable": [
         {
           "tierKey": "5+1",
-          "label": "Match 5",
+          "label": "Match 5 (Jackpot)",
           "basePrize": null,
           "isJackpotTier": true,
           "odds": null,
@@ -962,10 +962,10 @@
         },
         {
           "tierKey": "5+0",
-          "label": "Match 5",
+          "label": "Match 5 (Jackpot)",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 501,942",
           "multiplierPrizes": null
         },
         {
@@ -973,7 +973,7 @@
           "label": "Match 4 + Extra",
           "basePrize": 1500,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100,388",
           "multiplierPrizes": null
         },
         {
@@ -981,7 +981,7 @@
           "label": "Match 4",
           "basePrize": 200,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 3,137",
           "multiplierPrizes": null
         },
         {
@@ -989,7 +989,7 @@
           "label": "Match 3 + Extra",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,268",
           "multiplierPrizes": null
         },
         {
@@ -997,7 +997,7 @@
           "label": "Match 3",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 101",
           "multiplierPrizes": null
         },
         {
@@ -1005,7 +1005,7 @@
           "label": "Match 2 + Extra",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 101",
           "multiplierPrizes": null
         },
         {
@@ -1013,14 +1013,14 @@
           "label": "Match 1 + Extra",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 20",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": null,
+      "jackpotDescription": "Wild Money's jackpot grows until won; it is divided equally among multiple winners.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from rilot.com's own page: 'Drawings held Monday and Thursday at 9:00 p.m. ET!' — resolves an earlier conflicting 'daily' vs 'Tue/Thu/Sat' claim from third-party research. Extra Ball is drawn from the same 1-38 pool (the 33 numbers not drawn as main numbers), not a separate smaller pool — modeled as a standard special ball since by construction it never duplicates a main number.",
+      "payoutNote": "All prizes except the jackpot are fixed. The Extra ball is drawn from the 33 numbers not drawn as main numbers and is matched against your own 5 numbers. Overall odds 1 in 14.26 (per $1 play).",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

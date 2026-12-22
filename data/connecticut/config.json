@@ -1533,7 +1533,7 @@
           "label": "Straight (exact match)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
@@ -1541,7 +1541,7 @@
           "label": "Box (4-way)",
           "basePrize": 1250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
@@ -1549,7 +1549,7 @@
           "label": "Box (6-way)",
           "basePrize": 834,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,667",
           "multiplierPrizes": null
         },
         {
@@ -1557,7 +1557,7 @@
           "label": "Box (12-way)",
           "basePrize": 416,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833",
           "multiplierPrizes": null
         },
         {
@@ -1565,7 +1565,7 @@
           "label": "Box (24-way)",
           "basePrize": 208,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 417",
           "multiplierPrizes": null
         },
         {
@@ -1626,7 +1626,7 @@
         },
         {
           "tierKey": "splitpair",
-          "label": "Split Pair",
+          "label": "Split Pair (first and last digits)",
           "basePrize": 50,
           "isJackpotTier": false,
           "odds": "1 in 100",
@@ -1635,7 +1635,7 @@
         {
           "tierKey": "frontpair-addon",
           "label": "Front Pair + Wild Ball",
-          "basePrize": 14,
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
@@ -1643,22 +1643,22 @@
         {
           "tierKey": "backpair-addon",
           "label": "Back Pair + Wild Ball",
-          "basePrize": 14,
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
         },
         {
           "tierKey": "splitpair-addon",
-          "label": "Split Pair + Wild Ball",
-          "basePrize": 14,
+          "label": "Split Pair (first and last digits) + Wild Ball",
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
+      "payoutNote": "Prizes for a $1 play from the CT Lottery's official prize chart. Split Pair is the first and last of the four digits. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
         "cachePath": "live/ct-play4/latest.json",
@@ -1758,7 +1758,7 @@
           "label": "Straight (exact match)",
           "basePrize": 5000,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10,000",
           "multiplierPrizes": null
         },
         {
@@ -1766,7 +1766,7 @@
           "label": "Box (4-way)",
           "basePrize": 1250,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 2,500",
           "multiplierPrizes": null
         },
         {
@@ -1774,7 +1774,7 @@
           "label": "Box (6-way)",
           "basePrize": 834,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,667",
           "multiplierPrizes": null
         },
         {
@@ -1782,7 +1782,7 @@
           "label": "Box (12-way)",
           "basePrize": 416,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 833",
           "multiplierPrizes": null
         },
         {
@@ -1790,7 +1790,7 @@
           "label": "Box (24-way)",
           "basePrize": 208,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 417",
           "multiplierPrizes": null
         },
         {
@@ -1851,7 +1851,7 @@
         },
         {
           "tierKey": "splitpair",
-          "label": "Split Pair",
+          "label": "Split Pair (first and last digits)",
           "basePrize": 50,
           "isJackpotTier": false,
           "odds": "1 in 100",
@@ -1860,7 +1860,7 @@
         {
           "tierKey": "frontpair-addon",
           "label": "Front Pair + Wild Ball",
-          "basePrize": 14,
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
@@ -1868,22 +1868,22 @@
         {
           "tierKey": "backpair-addon",
           "label": "Back Pair + Wild Ball",
-          "basePrize": 14,
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
         },
         {
           "tierKey": "splitpair-addon",
-          "label": "Split Pair + Wild Ball",
-          "basePrize": 14,
+          "label": "Split Pair (first and last digits) + Wild Ball",
+          "basePrize": 28,
           "isJackpotTier": false,
           "odds": "1 in 25",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Straight/box prizes for a $1 play are confirmed from a published prize chart. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
+      "payoutNote": "Prizes for a $1 play from the CT Lottery's official prize chart. Split Pair is the first and last of the four digits. Optional Wild Ball doubles the wager; Wild Ball prizes shown are for a $1 play with Wild Ball ($2 total), per winning Wild Ball combination.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/play4/latest.json",
         "cachePath": "live/ct-play4/latest.json",
@@ -2001,13 +2001,49 @@
           "label": "3 of 5",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": "1 in 74.6",
+          "odds": "1 in 75",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "4-kicker",
+          "label": "Kicker + 4 of 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 64,926",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "3-kicker",
+          "label": "Kicker + 3 of 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 1,119",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "2-kicker",
+          "label": "Kicker + 2 of 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 80",
+          "multiplierPrizes": null,
+          "pariMutuel": true
+        },
+        {
+          "tierKey": "1-kicker",
+          "label": "Kicker + 1 of 5",
+          "basePrize": null,
+          "isJackpotTier": false,
+          "odds": "1 in 18",
           "multiplierPrizes": null,
           "pariMutuel": true
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "All Cash5 prizes are pari-mutuel and vary each draw. Optional Kicker ($0.50 per play) adds pari-mutuel Kicker prizes for matching 1-4 numbers (not shown).",
+      "payoutNote": "All Cash5 prizes are pari-mutuel and can be lower than the published levels: 5 of 5 $100,000, 4 of 5 $300, 3 of 5 $10. The optional Kicker (+$0.50) is a sixth number from 1-35; Kicker prizes (published levels $4,650 / $75 / $5 / $2 for Kicker + 4/3/2/1) are shown for reference and are not matched by the app.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/connecticut/cash5/latest.json",
         "cachePath": "live/ct-cash5/latest.json",

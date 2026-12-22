@@ -1574,7 +1574,7 @@
           "label": "First 4 (exact)",
           "basePrize": 225,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1582,7 +1582,7 @@
           "label": "Last 4 (exact)",
           "basePrize": 225,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1590,7 +1590,7 @@
           "label": "First 3 + Last 1",
           "basePrize": 21,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1598,7 +1598,7 @@
           "label": "First 1 + Last 3",
           "basePrize": 21,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1606,7 +1606,7 @@
           "label": "First 2 + Last 2",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1614,7 +1614,7 @@
           "label": "First 3 (exact)",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1622,7 +1622,7 @@
           "label": "Last 3 (exact)",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1630,7 +1630,7 @@
           "label": "First 2 + Last 1",
           "basePrize": 11,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1638,7 +1638,7 @@
           "label": "First 1 + Last 2",
           "basePrize": 11,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1646,7 +1646,7 @@
           "label": "First 2 (exact)",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1654,7 +1654,7 @@
           "label": "Last 2 (exact)",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1662,7 +1662,7 @@
           "label": "First 1 + Last 1",
           "basePrize": 2,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1670,7 +1670,7 @@
           "label": "First 1",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 12.3",
           "multiplierPrizes": null
         },
         {
@@ -1678,12 +1678,12 @@
           "label": "Last 1",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 12.3",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
+      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Each play wins only its single best tier: the longest run of matches from the front plus the longest run from the back. Partial-position prizes are shown for reference; the app checks the full straight match.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
         "cachePath": "live/ga-georgia-five/latest.json",
@@ -1778,7 +1778,7 @@
           "label": "First 4 (exact)",
           "basePrize": 225,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1786,7 +1786,7 @@
           "label": "Last 4 (exact)",
           "basePrize": 225,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1794,7 +1794,7 @@
           "label": "First 3 + Last 1",
           "basePrize": 21,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1802,7 +1802,7 @@
           "label": "First 1 + Last 3",
           "basePrize": 21,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1810,7 +1810,7 @@
           "label": "First 2 + Last 2",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 11,111",
           "multiplierPrizes": null
         },
         {
@@ -1818,7 +1818,7 @@
           "label": "First 3 (exact)",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1826,7 +1826,7 @@
           "label": "Last 3 (exact)",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1834,7 +1834,7 @@
           "label": "First 2 + Last 1",
           "basePrize": 11,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1842,7 +1842,7 @@
           "label": "First 1 + Last 2",
           "basePrize": 11,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,235",
           "multiplierPrizes": null
         },
         {
@@ -1850,7 +1850,7 @@
           "label": "First 2 (exact)",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1858,7 +1858,7 @@
           "label": "Last 2 (exact)",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1866,7 +1866,7 @@
           "label": "First 1 + Last 1",
           "basePrize": 2,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 123",
           "multiplierPrizes": null
         },
         {
@@ -1874,7 +1874,7 @@
           "label": "First 1",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 12.3",
           "multiplierPrizes": null
         },
         {
@@ -1882,12 +1882,12 @@
           "label": "Last 1",
           "basePrize": 1,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 12.3",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Partial-position prizes are shown for reference; the app checks the full straight match.",
+      "payoutNote": "Prizes are fixed for a $1 play and paid only for digits matched in exact position (no box play). Each play wins only its single best tier: the longest run of matches from the front plus the longest run from the back. Partial-position prizes are shown for reference; the app checks the full straight match.",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/georgia/georgia-five/latest.json",
         "cachePath": "live/ga-georgia-five/latest.json",

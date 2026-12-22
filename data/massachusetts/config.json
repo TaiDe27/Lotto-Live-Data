@@ -1175,7 +1175,7 @@
           "label": "Any 4 (any order)",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 416.7 (all different) to 1 in 2,500 (3 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1184,7 +1184,7 @@
           "label": "Exact 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1193,7 +1193,7 @@
           "label": "Exact 2",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1202,7 +1202,7 @@
           "label": "Exact 1",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1211,7 +1211,7 @@
           "label": "Any First 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1220,7 +1220,7 @@
           "label": "Any Last 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         }
@@ -1342,7 +1342,7 @@
           "label": "Any 4 (any order)",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 416.7 (all different) to 1 in 2,500 (3 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1351,7 +1351,7 @@
           "label": "Exact 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 1,000",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1360,7 +1360,7 @@
           "label": "Exact 2",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 100",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1369,7 +1369,7 @@
           "label": "Exact 1",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 10",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1378,7 +1378,7 @@
           "label": "Any First 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         },
@@ -1387,7 +1387,7 @@
           "label": "Any Last 3",
           "basePrize": null,
           "isJackpotTier": false,
-          "odds": null,
+          "odds": "1 in 166.7 (all different) or 1 in 333.3 (2 the same)",
           "multiplierPrizes": null,
           "pariMutuel": true
         }
@@ -1502,12 +1502,28 @@
           "isJackpotTier": false,
           "odds": "1 in 324,632",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,164",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 74.6",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "Prizes for a $1 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1606,12 +1622,28 @@
           "isJackpotTier": false,
           "odds": "1 in 324,632",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 250,
+          "isJackpotTier": false,
+          "odds": "1 in 2,164",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 10,
+          "isJackpotTier": false,
+          "odds": "1 in 74.6",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "Prizes for a $1 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -1708,14 +1740,38 @@
           "label": "Match 6",
           "basePrize": null,
           "isJackpotTier": true,
-          "odds": null,
+          "odds": "1 in 7,059,052",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "5",
+          "label": "Match 5",
+          "basePrize": 5000,
+          "isJackpotTier": false,
+          "odds": "1 in 30,961",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4",
+          "label": "Match 4",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": "1 in 669",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3",
+          "label": "Match 3",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 42",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
-      "jackpotDescription": null,
+      "jackpotDescription": "The jackpot is at least $500,000 ($25,000 a year for 20 years) and grows until won. Split equally among jackpot winners; winners choose annuity or cash within 60 days.",
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "Prizes for a $2 play from the Mass Lottery's official chart. If total prizes for a drawing exceed its net sales, prizes are reduced by formula.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

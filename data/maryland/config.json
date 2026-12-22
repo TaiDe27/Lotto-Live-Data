@@ -2224,7 +2224,7 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": "1 in 2.04",
+          "odds": null,
           "multiplierPrizes": null
         },
         {
@@ -2288,14 +2288,14 @@
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": "1 in 1,000",
+          "odds": null,
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": "Cash POP is not a \"match count\" game: you choose any of the 15 numbers (1 up to all 15), one number is drawn, and you win if it is among your picks. Maryland wagers are $1, $2, $5 or $10 per POP. The prize is printed beneath each POP at purchase (5x-250x your wager), so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels from the official Maryland Lottery prize structure.",
+      "payoutNote": "Cash POP is not a \"match count\" game: you choose any of the 15 numbers (1 up to all 15), one number is drawn, and you win if it is among your picks. Maryland wagers are $1, $2, $5 or $10 per POP. The prize is printed beneath each POP at purchase (5x-250x your wager), so the app can tell you whether you matched but not your exact prize. The table shows the $1-wager prize levels; the odds are the chance that each prize is printed under a POP (each POP has a 1 in 15 chance of being drawn). Maryland publishes the odds of each prize level being printed on a POP (e.g. 5x: 1 in 2.04), not the odds of winning it; a POP wins 1 in 15.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

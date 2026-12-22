@@ -2298,16 +2298,15 @@
       "payoutTable": [
         {
           "tierKey": "6",
-          "label": "Match 6 (top prize, est. $250,000)",
-          "basePrize": null,
+          "label": "Match 6 (top prize $250,000)",
+          "basePrize": 250000,
           "isJackpotTier": false,
           "odds": "1 in 9,366,819",
-          "multiplierPrizes": null,
-          "pariMutuel": true
+          "multiplierPrizes": null
         },
         {
           "tierKey": "5",
-          "label": "Match 5",
+          "label": "Match 5 (est. $2,500)",
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 39,028",
@@ -2316,7 +2315,7 @@
         },
         {
           "tierKey": "4",
-          "label": "Match 4",
+          "label": "Match 4 (est. $50)",
           "basePrize": null,
           "isJackpotTier": false,
           "odds": "1 in 801",
@@ -2335,7 +2334,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "Separate second drawing from the same 6/46 pool. The top prize is pari-mutuel (about $250,000) and does not roll over.",
       "overallOddsText": null,
-      "payoutNote": "Match 6, 5 and 4 prizes are pari-mutuel and vary each draw (top prize about $250,000, does not roll); Match 3 pays a fixed $3. Optional XTRA not modeled.",
+      "payoutNote": "Match 6 pays a guaranteed fixed $250,000 (it does not roll). Match 5 and Match 4 are pari-mutuel and vary each draw (estimated $2,500 and $50); Match 3 pays a fixed $3. Amounts are for the $1 Double Play add-on. The XTRA multiplier (included with a $2 Pick-6 play) can multiply non-top Double Play prizes up to 10x; not modeled.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

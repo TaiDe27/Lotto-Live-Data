@@ -1748,12 +1748,68 @@
           "isJackpotTier": false,
           "odds": "1 in 1,309,000",
           "multiplierPrizes": null
+        },
+        {
+          "tierKey": "4+0",
+          "label": "4 + 0",
+          "basePrize": 2250,
+          "isJackpotTier": false,
+          "odds": "1 in 54,542",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+1",
+          "label": "3 + Cash Ball",
+          "basePrize": 225,
+          "isJackpotTier": false,
+          "odds": "1 in 10,556",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "3+0",
+          "label": "3 + 0",
+          "basePrize": 50,
+          "isJackpotTier": false,
+          "odds": "1 in 440",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+1",
+          "label": "2 + Cash Ball",
+          "basePrize": 25,
+          "isJackpotTier": false,
+          "odds": "1 in 469",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "1+1",
+          "label": "1 + Cash Ball",
+          "basePrize": 5,
+          "isJackpotTier": false,
+          "odds": "1 in 73",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "2+0",
+          "label": "2 + 0",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 20",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "0+1",
+          "label": "0 + Cash Ball (free ticket)",
+          "basePrize": 1,
+          "isJackpotTier": false,
+          "odds": "1 in 42",
+          "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": null,
       "overallOddsText": null,
-      "payoutNote": null,
+      "payoutNote": "Prizes for a $1 play. Matching only the Cash Ball wins a free play, shown at its $1 value. The $225,000 top prize has a $1,000,000 maximum payout per drawing, so it is shared if more than four tickets win. The optional EZmatch instant add-on is not shown.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
