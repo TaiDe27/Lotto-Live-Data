@@ -1,6 +1,18 @@
 [
   {
     "game": "Pick 3 (Midday)",
+    "draw_date": "2026-12-23",
+    "session": "midday",
+    "digits": [
+      1,
+      5,
+      9
+    ],
+    "fetched_at": "2026-12-23T17:48:00.323832+00:00",
+    "source_url": "https://www.mdlottery.com/games/pick-3-pick-4-pick-5/"
+  },
+  {
+    "game": "Pick 3 (Midday)",
     "draw_date": "2026-12-22",
     "session": "midday",
     "digits": [
