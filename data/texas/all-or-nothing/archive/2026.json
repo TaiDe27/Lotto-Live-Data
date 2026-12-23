@@ -1,5 +1,6 @@
 [
 {"draw_date":"2026-12-22","session":"morning","numbers":[1,6,8,9,10,11,13,15,17,19,20,22],"backfill_source":"tx-csv:allornothingmorning.csv"},
+{"draw_date":"2026-12-22","session":"evening","numbers":[1,2,3,4,6,8,12,13,16,17,19,20],"backfill_source":"tx-csv:allornothingevening.csv"},
 {"draw_date":"2026-12-22","session":"day","numbers":[3,6,7,11,13,15,16,17,19,20,21,23],"backfill_source":"tx-csv:allornothingday.csv"},
 {"draw_date":"2026-12-21","session":"night","numbers":[2,3,9,11,13,14,16,17,18,19,21,22],"backfill_source":"tx-csv:allornothingnight.csv"},
 {"draw_date":"2026-12-21","session":"morning","numbers":[1,2,4,8,11,12,13,15,18,19,20,24],"backfill_source":"tx-csv:allornothingmorning.csv"},

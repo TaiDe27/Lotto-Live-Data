@@ -1,5 +1,6 @@
 [
 {"draw_date":"2026-12-22","session":"morning","numbers":[5,2,8,3],"backfill_source":"tx-csv:daily4morning.csv","fireball":8},
+{"draw_date":"2026-12-22","session":"evening","numbers":[9,4,8,5],"backfill_source":"tx-csv:daily4evening.csv","fireball":0},
 {"draw_date":"2026-12-22","session":"day","numbers":[0,8,5,8],"backfill_source":"tx-csv:daily4day.csv","fireball":2},
 {"draw_date":"2026-12-21","session":"night","numbers":[4,7,9,9],"backfill_source":"tx-csv:daily4night.csv","fireball":6},
 {"draw_date":"2026-12-21","session":"morning","numbers":[7,4,1,0],"backfill_source":"tx-csv:daily4morning.csv","fireball":9},
