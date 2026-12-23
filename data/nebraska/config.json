@@ -1580,7 +1580,8 @@
           "basePrize": 500,
           "isJackpotTier": false,
           "odds": "1 in 3,760",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "sharedWhen": "Paid pari-mutuel (lower than listed) only in unusual circumstances, per the Nebraska Lottery."
         },
         {
           "tierKey": "3",
@@ -1588,7 +1589,8 @@
           "basePrize": 9,
           "isJackpotTier": false,
           "odds": "1 in 111",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "sharedWhen": "Paid pari-mutuel (lower than listed) only in unusual circumstances, per the Nebraska Lottery."
         },
         {
           "tierKey": "2",

@@ -1279,7 +1279,8 @@
           "basePrize": 1000000,
           "isJackpotTier": false,
           "odds": "1 in 9,366,819",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "sharedWhen": "If the Match 6 prizes in one drawing would total more than $2,000,000, $2,000,000 is shared equally among the winners."
         },
         {
           "tierKey": "5",
@@ -2214,7 +2215,8 @@
           "basePrize": 300000,
           "isJackpotTier": false,
           "odds": "1 in 8,911,711",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "sharedWhen": "If the Match 10 prizes in one drawing would total more than $3,000,000, $3,000,000 is shared equally among the winners."
         },
         {
           "tierKey": "9",
@@ -2437,7 +2439,8 @@
           "basePrize": 300000,
           "isJackpotTier": false,
           "odds": "1 in 8,911,711",
-          "multiplierPrizes": null
+          "multiplierPrizes": null,
+          "sharedWhen": "If the Match 10 prizes in one drawing would total more than $3,000,000, $3,000,000 is shared equally among the winners."
         },
         {
           "tierKey": "9",
