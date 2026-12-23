@@ -1,6 +1,23 @@
 [
   {
     "game": "Hoosier Lotto +PLUS",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      4,
+      21,
+      30,
+      33,
+      42,
+      45
+    ],
+    "jackpot_amount": null,
+    "fetched_at": "2026-12-23T07:06:34.752915+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/hoosier-lotto/",
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": 1000000
+  },
+  {
+    "game": "Hoosier Lotto +PLUS",
     "draw_date": "2026-11-18",
     "numbers": [
       11,
