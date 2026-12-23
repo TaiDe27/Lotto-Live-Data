@@ -1,5 +1,33 @@
 [
   {
+    "draw_date": "Tue, Dec 22, 2026",
+    "white_balls": [
+      12,
+      17,
+      18,
+      31,
+      53
+    ],
+    "millionaire_ball": 1,
+    "next_drawing": {
+      "next_draw_date": "Wed, Dec 23, 2026",
+      "top_prize": "$1 Million a Year for Life",
+      "cash_option": "18 Million"
+    },
+    "winners_by_tier": {
+      "Top Prize": {
+        "prize": "$1 MILLION A YEAR FOR LIFE",
+        "states": []
+      },
+      "Match 5": {
+        "prize": "$100,000 A YEAR FOR LIFE",
+        "states": []
+      }
+    },
+    "fetched_at": "2026-12-23T07:09:19.089394+00:00",
+    "source_url": "https://www.powerball.com/millionaire-for-life"
+  },
+  {
     "draw_date": "Wed, Nov 18, 2026",
     "white_balls": [
       9,
