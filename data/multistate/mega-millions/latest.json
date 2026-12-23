@@ -1,5 +1,34 @@
 [
   {
+    "draw_date": "2026-12-22T00:00:00",
+    "white_balls": [
+      13,
+      17,
+      20,
+      32,
+      50
+    ],
+    "mega_ball": 20,
+    "megaplier": null,
+    "current_prize_pool": 80000000.0,
+    "current_cash_value": 33500000.0,
+    "jackpot_winners": 0,
+    "next_draw_date": "2026-12-25T23:00:00",
+    "next_prize_pool": 90000000.0,
+    "next_cash_value": 37700000.0,
+    "match5_winner_text": "Match 5 + 0:",
+    "match5_locations": [
+      {
+        "PlayDate": "2026-12-22T00:00:00",
+        "PrizeLevel": "2X",
+        "StateCode": "PA",
+        "WinnerCount": 1
+      }
+    ],
+    "fetched_at": "2026-12-23T07:06:52.811483+00:00",
+    "source_url": "https://www.megamillions.com/"
+  },
+  {
     "draw_date": "2026-11-17T00:00:00",
     "white_balls": [
       3,
