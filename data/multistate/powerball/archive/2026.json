@@ -1,5 +1,5 @@
 [
-{"game":"Powerball","draw_date":"Mon, Dec 21, 2026","white_balls":[3,6,10,28,52],"red_ball":8,"backfill_source":"ny-open-data:d6yy-54nr","power_play":10},
+{"game":"Powerball","draw_date":"Mon, Dec 21, 2026","white_balls":[3,6,10,28,52],"red_ball":8,"power_play":10,"next_drawing":{"next_draw_date":"Wed, Dec 23, 2026","estimated_jackpot":"89 Million","cash_value":"37.6 Million"},"winners_by_tier":{"Powerball JACKPOT":{"prize":null,"states":[]},"Match 5 + Power Play":{"prize":"2 MILLION","states":["NC"]},"Match 5":{"prize":"1 MILLION","states":["MN"]}},"fetched_at":"2026-12-23T07:11:56.269746+00:00","source_url":"https://www.powerball.com/","settled_jackpot":"77 MILLION","settled_cash_value":"32.4 MILLION"},
 {"game":"Powerball","draw_date":"Sat, Dec 19, 2026","white_balls":[6,50,54,58,66],"red_ball":25,"backfill_source":"ny-open-data:d6yy-54nr","power_play":2},
 {"game":"Powerball","draw_date":"Wed, Dec 16, 2026","white_balls":[1,12,15,28,67],"red_ball":16,"backfill_source":"ny-open-data:d6yy-54nr","power_play":2},
 {"game":"Powerball","draw_date":"Mon, Dec 14, 2026","white_balls":[1,2,49,55,56],"red_ball":11,"backfill_source":"ny-open-data:d6yy-54nr","power_play":2},
