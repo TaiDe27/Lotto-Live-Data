@@ -1,6 +1,306 @@
 [
   {
     "game": "Pick 3",
+    "draw_date": "2026-12-22",
+    "session": "evening",
+    "digits": [
+      1,
+      1,
+      2
+    ],
+    "fireball": 1,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.080060+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-21",
+    "session": "evening",
+    "digits": [
+      0,
+      9,
+      7
+    ],
+    "fireball": 4,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.080338+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-20",
+    "session": "evening",
+    "digits": [
+      4,
+      6,
+      3
+    ],
+    "fireball": 5,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.080552+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-19",
+    "session": "evening",
+    "digits": [
+      0,
+      1,
+      1
+    ],
+    "fireball": 4,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.080756+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-18",
+    "session": "evening",
+    "digits": [
+      6,
+      2,
+      5
+    ],
+    "fireball": 1,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.080967+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-17",
+    "session": "evening",
+    "digits": [
+      6,
+      0,
+      1
+    ],
+    "fireball": 2,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.081166+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-16",
+    "session": "evening",
+    "digits": [
+      1,
+      9,
+      2
+    ],
+    "fireball": 1,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.081357+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-15",
+    "session": "evening",
+    "digits": [
+      6,
+      5,
+      7
+    ],
+    "fireball": 8,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.081547+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-14",
+    "session": "evening",
+    "digits": [
+      0,
+      8,
+      4
+    ],
+    "fireball": 8,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.081738+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-13",
+    "session": "evening",
+    "digits": [
+      7,
+      1,
+      2
+    ],
+    "fireball": 3,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.081937+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-22",
+    "session": "midday",
+    "digits": [
+      5,
+      4,
+      2
+    ],
+    "fireball": 7,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.348581+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-21",
+    "session": "midday",
+    "digits": [
+      3,
+      1,
+      2
+    ],
+    "fireball": 5,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.348813+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-20",
+    "session": "midday",
+    "digits": [
+      8,
+      5,
+      7
+    ],
+    "fireball": 7,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349025+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-19",
+    "session": "midday",
+    "digits": [
+      4,
+      8,
+      7
+    ],
+    "fireball": 6,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349219+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-18",
+    "session": "midday",
+    "digits": [
+      8,
+      6,
+      6
+    ],
+    "fireball": 7,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349406+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-17",
+    "session": "midday",
+    "digits": [
+      4,
+      7,
+      3
+    ],
+    "fireball": 4,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349596+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-16",
+    "session": "midday",
+    "digits": [
+      0,
+      2,
+      5
+    ],
+    "fireball": 2,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349782+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-15",
+    "session": "midday",
+    "digits": [
+      9,
+      9,
+      8
+    ],
+    "fireball": 9,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.349982+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-14",
+    "session": "midday",
+    "digits": [
+      9,
+      4,
+      8
+    ],
+    "fireball": 8,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.350173+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-13",
+    "session": "midday",
+    "digits": [
+      6,
+      1,
+      2
+    ],
+    "fireball": 5,
+    "next_draw_date": "2026-12-23",
+    "next_session": "midday",
+    "fetched_at": "2026-12-23T07:05:02.350360+00:00",
+    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
+  },
+  {
+    "game": "Pick 3",
     "draw_date": "2026-11-18",
     "session": "evening",
     "digits": [
@@ -1122,265 +1422,5 @@
     "fireball": 1,
     "fetched_at": "2026-10-22T09:06:58.935955+00:00",
     "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-11",
-    "session": "evening",
-    "digits": [
-      5,
-      6,
-      7
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-22T00:22:58.586553+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-11",
-    "session": "midday",
-    "digits": [
-      1,
-      3,
-      5
-    ],
-    "fireball": 0,
-    "fetched_at": "2026-10-21T09:06:56.803538+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-10",
-    "session": "evening",
-    "digits": [
-      6,
-      6,
-      9
-    ],
-    "fireball": 6,
-    "fetched_at": "2026-10-21T00:23:00.296206+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-09",
-    "session": "evening",
-    "digits": [
-      7,
-      8,
-      4
-    ],
-    "fireball": 5,
-    "fetched_at": "2026-10-20T09:07:03.634175+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-10",
-    "session": "midday",
-    "digits": [
-      9,
-      5,
-      8
-    ],
-    "fireball": 4,
-    "fetched_at": "2026-10-20T09:07:04.061741+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-09",
-    "session": "midday",
-    "digits": [
-      7,
-      8,
-      9
-    ],
-    "fireball": 3,
-    "fetched_at": "2026-10-19T18:33:02.524061+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-08",
-    "session": "evening",
-    "digits": [
-      3,
-      8,
-      9
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-19T09:06:58.570479+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-08",
-    "session": "midday",
-    "digits": [
-      7,
-      9,
-      7
-    ],
-    "fireball": 1,
-    "fetched_at": "2026-10-18T18:33:00.398085+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-07",
-    "session": "evening",
-    "digits": [
-      5,
-      2,
-      4
-    ],
-    "fireball": 4,
-    "fetched_at": "2026-10-18T00:22:57.700356+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-07",
-    "session": "midday",
-    "digits": [
-      0,
-      4,
-      7
-    ],
-    "fireball": 9,
-    "fetched_at": "2026-10-17T09:06:58.499998+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-06",
-    "session": "evening",
-    "digits": [
-      3,
-      4,
-      1
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-16T03:16:56.322643+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-06",
-    "session": "midday",
-    "digits": [
-      3,
-      9,
-      4
-    ],
-    "fireball": 7,
-    "fetched_at": "2026-10-16T03:16:56.657090+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-05",
-    "session": "evening",
-    "digits": [
-      6,
-      0,
-      8
-    ],
-    "fireball": 3,
-    "fetched_at": "2026-10-16T00:22:56.868442+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-05",
-    "session": "midday",
-    "digits": [
-      7,
-      5,
-      6
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-15T09:06:57.305689+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-04",
-    "session": "evening",
-    "digits": [
-      9,
-      8,
-      0
-    ],
-    "fireball": 7,
-    "fetched_at": "2026-10-15T00:22:59.103924+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-04",
-    "session": "midday",
-    "digits": [
-      9,
-      2,
-      6
-    ],
-    "fireball": 2,
-    "fetched_at": "2026-10-14T09:06:57.996122+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/midday-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-03",
-    "session": "evening",
-    "digits": [
-      1,
-      3,
-      9
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-14T00:22:58.159210+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-02",
-    "session": "evening",
-    "digits": [
-      6,
-      1,
-      6
-    ],
-    "fireball": 4,
-    "fetched_at": "2026-10-10T12:28:32.301306+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-01",
-    "session": "evening",
-    "digits": [
-      6,
-      5,
-      5
-    ],
-    "fireball": 2,
-    "fetched_at": "2026-10-10T12:28:32.302313+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-09-30",
-    "session": "evening",
-    "digits": [
-      9,
-      1,
-      7
-    ],
-    "fireball": 8,
-    "fetched_at": "2026-10-10T12:28:32.303319+00:00",
-    "source_url": "https://www.lotteryusa.com/illinois/daily-3/"
   }
 ]
