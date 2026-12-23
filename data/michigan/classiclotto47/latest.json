@@ -1,6 +1,150 @@
 [
   {
     "game": "Classic Lotto 47",
+    "draw_date": "2026-12-19",
+    "numbers": [
+      5,
+      32,
+      36,
+      37,
+      40,
+      42
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:35.187281+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-12-16",
+    "numbers": [
+      5,
+      10,
+      11,
+      34,
+      40,
+      46
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:36.910735+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-12-12",
+    "numbers": [
+      9,
+      14,
+      22,
+      29,
+      30,
+      40
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:38.637616+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-12-09",
+    "numbers": [
+      12,
+      13,
+      21,
+      38,
+      40,
+      45
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:40.387219+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-12-05",
+    "numbers": [
+      7,
+      17,
+      37,
+      38,
+      39,
+      41
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:42.301168+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-12-02",
+    "numbers": [
+      13,
+      23,
+      24,
+      26,
+      40,
+      47
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:44.121603+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-11-28",
+    "numbers": [
+      3,
+      6,
+      23,
+      25,
+      39,
+      42
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:46.207716+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-11-25",
+    "numbers": [
+      7,
+      16,
+      17,
+      33,
+      34,
+      36
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:49.604951+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-11-21",
+    "numbers": [
+      2,
+      4,
+      14,
+      22,
+      39,
+      47
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:51.426461+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
     "draw_date": "2026-11-18",
     "numbers": [
       2,
@@ -10,10 +154,10 @@
       41,
       45
     ],
-    "fetched_at": "2026-11-19T01:51:05.184285+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:53.330178+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -26,10 +170,10 @@
       30,
       33
     ],
-    "fetched_at": "2026-11-19T01:51:05.184396+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:55.071517+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -42,10 +186,10 @@
       40,
       42
     ],
-    "fetched_at": "2026-11-19T01:51:05.184487+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:57.221329+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -58,10 +202,10 @@
       32,
       43
     ],
-    "fetched_at": "2026-11-19T01:51:05.184575+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:49:58.954098+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -74,10 +218,10 @@
       30,
       41
     ],
-    "fetched_at": "2026-11-19T01:51:05.184665+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:00.772590+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -90,10 +234,10 @@
       32,
       44
     ],
-    "fetched_at": "2026-11-19T01:51:05.184752+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:02.690882+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -106,10 +250,10 @@
       39,
       45
     ],
-    "fetched_at": "2026-11-19T01:51:05.184838+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:04.681103+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -122,10 +266,10 @@
       42,
       43
     ],
-    "fetched_at": "2026-11-19T01:51:05.184946+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:07.542291+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -138,10 +282,10 @@
       33,
       38
     ],
-    "fetched_at": "2026-11-19T01:51:05.185034+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:09.383891+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -154,10 +298,10 @@
       33,
       37
     ],
-    "fetched_at": "2026-11-19T01:51:05.185119+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": "$3.7 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:11.169675+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -170,10 +314,10 @@
       28,
       31
     ],
-    "fetched_at": "2026-11-19T00:51:06.433214+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-21",
-    "next_jackpot_amount": null
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:12.935695+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -186,10 +330,10 @@
       35,
       40
     ],
-    "fetched_at": "2026-11-14T13:30:42.573117+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/",
-    "next_draw_date": "2026-11-14",
-    "next_jackpot_amount": "$3.25 Million"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:14.782780+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -202,8 +346,10 @@
       26,
       40
     ],
-    "fetched_at": "2026-11-12T00:56:00.410908+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:17.290200+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -216,8 +362,10 @@
       30,
       45
     ],
-    "fetched_at": "2026-11-08T00:51:02.260943+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:19.260842+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -230,8 +378,10 @@
       46,
       47
     ],
-    "fetched_at": "2026-11-05T00:51:02.864954+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:21.571761+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -244,8 +394,10 @@
       43,
       45
     ],
-    "fetched_at": "2026-10-31T23:51:59.750955+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:24.008414+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -258,8 +410,10 @@
       21,
       25
     ],
-    "fetched_at": "2026-10-28T23:57:02.660881+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:25.975329+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -272,8 +426,10 @@
       30,
       45
     ],
-    "fetched_at": "2026-10-24T23:56:57.162850+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:27.709236+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -286,8 +442,10 @@
       28,
       29
     ],
-    "fetched_at": "2026-10-21T23:51:00.828806+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:29.609666+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -300,8 +458,10 @@
       33,
       36
     ],
-    "fetched_at": "2026-10-17T23:50:07.327152+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:31.815507+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   },
   {
     "game": "Classic Lotto 47",
@@ -314,7 +474,41 @@
       31,
       42
     ],
-    "fetched_at": "2026-10-14T09:37:56.855013+00:00",
-    "source_url": "https://www.lotteryusa.com/michigan/classic-lotto-47/"
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:33.778623+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-09-05",
+    "numbers": [
+      10,
+      22,
+      30,
+      33,
+      34,
+      35
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:35.616239+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
+    "draw_date": "2026-09-02",
+    "numbers": [
+      7,
+      9,
+      19,
+      20,
+      38,
+      41
+    ],
+    "next_draw_date": "2026-12-23",
+    "next_jackpot_amount": "$6 Million",
+    "fetched_at": "2026-12-23T07:50:38.015986+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
   }
 ]
