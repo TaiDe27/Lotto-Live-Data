@@ -1,5 +1,38 @@
 [
   {
+    "draw_date": "Sun, Dec 20, 2026",
+    "winning_teams": [
+      "BAL",
+      "CIN",
+      "DAL",
+      "HOU",
+      "IND",
+      "LAR",
+      "TB",
+      "WAS"
+    ],
+    "next_drawing": {
+      "next_draw_date": "Sun, Dec 27, 2026",
+      "estimated_jackpot": "3.35 Million"
+    },
+    "winners_by_tier": {
+      "Match 8 of 8 Teams": {
+        "states": []
+      },
+      "Match 7 of 8 Teams": {
+        "states": [
+          "MN",
+          "PA (2)",
+          "RI",
+          "SC"
+        ]
+      }
+    },
+    "fetched_at": "2026-12-23T07:11:47.233485+00:00",
+    "source_url": "https://www.powerball.com/xo",
+    "settled_jackpot": "3.20 MILLION"
+  },
+  {
     "draw_date": "Sun, Nov 8, 2026",
     "winning_teams": [
       "ATL",
