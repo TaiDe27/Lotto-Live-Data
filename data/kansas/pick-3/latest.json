@@ -1,6 +1,150 @@
 [
   {
     "game": "Pick 3",
+    "draw_date": "2026-12-22",
+    "session": "evening",
+    "digits": [
+      0,
+      4,
+      6
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597096+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-22",
+    "session": "midday",
+    "digits": [
+      7,
+      0,
+      4
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424405+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-21",
+    "session": "evening",
+    "digits": [
+      8,
+      3,
+      3
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597107+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-21",
+    "session": "midday",
+    "digits": [
+      1,
+      0,
+      5
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424424+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-20",
+    "session": "evening",
+    "digits": [
+      2,
+      7,
+      6
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597110+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-20",
+    "session": "midday",
+    "digits": [
+      3,
+      5,
+      9
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424433+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-19",
+    "session": "evening",
+    "digits": [
+      5,
+      5,
+      2
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597113+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-19",
+    "session": "midday",
+    "digits": [
+      1,
+      8,
+      3
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424439+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-18",
+    "session": "evening",
+    "digits": [
+      1,
+      8,
+      1
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597116+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-18",
+    "session": "midday",
+    "digits": [
+      6,
+      1,
+      3
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424447+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-17",
+    "session": "evening",
+    "digits": [
+      4,
+      6,
+      5
+    ],
+    "fetched_at": "2026-12-23T07:06:34.597120+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-17",
+    "session": "midday",
+    "digits": [
+      9,
+      0,
+      9
+    ],
+    "fetched_at": "2026-12-23T07:06:34.424451+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
     "draw_date": "2026-11-18",
     "session": "evening",
     "digits": [
@@ -1053,150 +1197,6 @@
       5
     ],
     "fetched_at": "2026-10-12T08:51:00.763472+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-05",
-    "session": "evening",
-    "digits": [
-      8,
-      1,
-      4
-    ],
-    "fetched_at": "2026-10-12T00:50:58.880406+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-05",
-    "session": "midday",
-    "digits": [
-      6,
-      7,
-      6
-    ],
-    "fetched_at": "2026-10-11T08:50:55.591774+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-04",
-    "session": "evening",
-    "digits": [
-      2,
-      7,
-      6
-    ],
-    "fetched_at": "2026-10-11T00:50:57.738990+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-04",
-    "session": "midday",
-    "digits": [
-      8,
-      4,
-      1
-    ],
-    "fetched_at": "2026-10-10T08:50:57.254475+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-03",
-    "session": "evening",
-    "digits": [
-      6,
-      5,
-      3
-    ],
-    "fetched_at": "2026-10-10T00:50:57.332393+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-03",
-    "session": "midday",
-    "digits": [
-      6,
-      1,
-      4
-    ],
-    "fetched_at": "2026-10-09T08:50:55.798488+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-02",
-    "session": "evening",
-    "digits": [
-      3,
-      4,
-      5
-    ],
-    "fetched_at": "2026-10-09T00:50:59.605128+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-02",
-    "session": "midday",
-    "digits": [
-      3,
-      5,
-      5
-    ],
-    "fetched_at": "2026-10-08T19:01:09.168249+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-01",
-    "session": "evening",
-    "digits": [
-      0,
-      9,
-      4
-    ],
-    "fetched_at": "2026-10-08T00:51:01.688315+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-01",
-    "session": "midday",
-    "digits": [
-      6,
-      4,
-      3
-    ],
-    "fetched_at": "2026-10-07T08:51:07.094261+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-09-30",
-    "session": "evening",
-    "digits": [
-      7,
-      6,
-      1
-    ],
-    "fetched_at": "2026-10-07T00:51:36.819221+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-09-30",
-    "session": "midday",
-    "digits": [
-      0,
-      2,
-      7
-    ],
-    "fetched_at": "2026-10-06T09:53:10.009890+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   }
 ]
