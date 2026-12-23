@@ -128,7 +128,7 @@
         "secondaryEntryGameID": "powerball-double-play"
       },
       "overallOddsText": "Overall Odds: 1 in 24.87",
-      "payoutNote": "For states except California.",
+      "payoutNote": null,
       "payoutTable": [
         {
           "basePrize": null,
@@ -1543,7 +1543,8 @@
         },
         "multiplierField": null,
         "winnersByTier": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/tn-cash"
     },
     {
       "id": "tn-daily-jackpot",

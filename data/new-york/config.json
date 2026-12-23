@@ -128,7 +128,7 @@
         "secondaryEntryGameID": "powerball-double-play"
       },
       "overallOddsText": "Overall Odds: 1 in 24.87",
-      "payoutNote": "For states except California.",
+      "payoutNote": null,
       "payoutTable": [
         {
           "basePrize": null,
@@ -1558,7 +1558,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/ny-take5-midday"
     },
     {
       "id": "ny-take5-evening",
@@ -1687,7 +1688,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/ny-take5-evening"
     },
     {
       "id": "ny-pick10",
@@ -1974,7 +1976,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/ny-lotto"
     }
   ]
 }

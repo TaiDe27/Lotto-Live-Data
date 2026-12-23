@@ -128,7 +128,7 @@
         "secondaryEntryGameID": "powerball-double-play"
       },
       "overallOddsText": "Overall Odds: 1 in 24.87",
-      "payoutNote": "For states except California.",
+      "payoutNote": null,
       "payoutTable": [
         {
           "basePrize": null,
@@ -2277,7 +2277,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/nj-pick6"
     },
     {
       "id": "nj-pick6-double-play",
@@ -2406,7 +2407,8 @@
         "boardLabelPattern": null,
         "verifiedAgainstRealTicket": false,
         "addOnMarkerPattern": null
-      }
+      },
+      "drawPrizesPath": "data/prizes/nj-pick6-double-play"
     }
   ]
 }

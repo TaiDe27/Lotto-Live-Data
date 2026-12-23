@@ -16,6 +16,13 @@ the advertised jackpot for the top tier).
 Tier mapping (all amounts are for the game's base play, pickRule.price, no conversion needed):
 - SuperLotto Plus ($1): "5 + Mega" -> 5+1, "5" -> 5+0, "4 + Mega" -> 4+1, "4" -> 4+0,
   "3 + Mega" -> 3+1, "3" -> 3+0, "2 + Mega" -> 2+1, "1 + Mega" -> 1+1, "Mega" -> 0+1.
+- Powerball ($2) and Mega Millions ($5): California pays every tier pari-mutuel (calottery.com: "In
+  California, ... prize amounts are pari-mutuel ... will differ from the fixed prizes shown on the
+  ... website"), so the California amounts are stored apart from the national game, as
+  powerball-california / mega-millions-california. Same descriptions as SuperLotto Plus with
+  "Powerball" or "Mega" as the special ball. Mega Millions amounts are the base prize: each ticket's
+  built-in 2x-10x multiplier applies to non-jackpot prizes on top (one per-tier amount cannot carry
+  a per-ticket random multiplier).
 - Fantasy 5 ($1): "Matched N of 5 numbers" -> N for N = 5, 4, 3. "Matched 2" (free play) has no tier.
 - Daily 3 / Daily 4 ($1): "Straight" -> straight. "Box" is the $1 box prize for this draw's actual
   digit pattern, so it goes to the one box tier that pattern makes: Daily 3 pair -> box3way, all
@@ -52,6 +59,8 @@ SUPERLOTTO = {"5 + Mega": "5+1", "5": "5+0", "4 + Mega": "4+1", "4": "4+0", "3 +
               "3": "3+0", "2 + Mega": "2+1", "1 + Mega": "1+1", "Mega": "0+1"}
 FANTASY5 = {"Matched 5 of 5 numbers": "5", "Matched 4 of 5 numbers": "4",
             "Matched 3 of 5 numbers": "3"}
+POWERBALL = {"5 + Powerball": "5+1", "5": "5+0", "4 + Powerball": "4+1", "4": "4+0", "3 + Powerball": "3+1",
+             "3": "3+0", "2 + Powerball": "2+1", "1 + Powerball": "1+1", "Powerball": "0+1"}
 DERBY = {"Grand Prize": "grandprize+1", "Trifecta": "trifecta", "Exacta / RT": "exacta-rt",
          "Exacta": "exacta", "Win / RT": "win-rt", "Win": "win", "Race Time": "racetime"}
 
@@ -129,7 +138,9 @@ def fetch(days: int) -> dict[str, list[dict]]:
     for game_id, gid, mapping in (("ca-superlotto-plus", 8, SUPERLOTTO),
                                   ("ca-fantasy-5", 10, FANTASY5),
                                   ("ca-daily4", 14, None),
-                                  ("ca-dailyderby", 11, DERBY)):
+                                  ("ca-dailyderby", 11, DERBY),
+                                  ("powerball-california", 12, POWERBALL),
+                                  ("mega-millions-california", 15, SUPERLOTTO)):
         result[game_id] = [_entry(r, mapping) for r in _draws(gid, cutoff)]
     midday, evening = [], []
     for r in _draws(9, cutoff):

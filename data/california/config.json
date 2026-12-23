@@ -128,7 +128,7 @@
         "secondaryEntryGameID": "powerball-double-play"
       },
       "overallOddsText": "Overall Odds: 1 in 24.87",
-      "payoutNote": "For states except California.",
+      "payoutNote": "In California every POWERBALL prize is pari-mutuel: amounts depend on California sales and winners in each drawing and differ from the national fixed prizes.",
       "payoutTable": [
         {
           "basePrize": null,
@@ -139,116 +139,76 @@
           "tierKey": "5+1"
         },
         {
-          "basePrize": 1000000,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "5 + 0",
-          "multiplierPrizes": {
-            "10": 2000000,
-            "2": 2000000,
-            "3": 2000000,
-            "4": 2000000,
-            "5": 2000000
-          },
+          "multiplierPrizes": null,
           "odds": "11,688,053.52",
-          "tierKey": "5+0"
+          "tierKey": "5+0",
+          "pariMutuel": true
         },
         {
-          "basePrize": 50000,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "4 + Powerball",
-          "multiplierPrizes": {
-            "10": 500000,
-            "2": 100000,
-            "3": 150000,
-            "4": 200000,
-            "5": 250000
-          },
+          "multiplierPrizes": null,
           "odds": "913,129.18",
-          "tierKey": "4+1"
+          "tierKey": "4+1",
+          "pariMutuel": true
         },
         {
-          "basePrize": 100,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "4 + 0",
-          "multiplierPrizes": {
-            "10": 1000,
-            "2": 200,
-            "3": 300,
-            "4": 400,
-            "5": 500
-          },
+          "multiplierPrizes": null,
           "odds": "36,525.17",
-          "tierKey": "4+0"
+          "tierKey": "4+0",
+          "pariMutuel": true
         },
         {
-          "basePrize": 100,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "3 + Powerball",
-          "multiplierPrizes": {
-            "10": 1000,
-            "2": 200,
-            "3": 300,
-            "4": 400,
-            "5": 500
-          },
+          "multiplierPrizes": null,
           "odds": "14,494.11",
-          "tierKey": "3+1"
+          "tierKey": "3+1",
+          "pariMutuel": true
         },
         {
-          "basePrize": 7,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "3 + 0",
-          "multiplierPrizes": {
-            "10": 70,
-            "2": 14,
-            "3": 21,
-            "4": 28,
-            "5": 35
-          },
+          "multiplierPrizes": null,
           "odds": "579.76",
-          "tierKey": "3+0"
+          "tierKey": "3+0",
+          "pariMutuel": true
         },
         {
-          "basePrize": 7,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "2 + Powerball",
-          "multiplierPrizes": {
-            "10": 70,
-            "2": 14,
-            "3": 21,
-            "4": 28,
-            "5": 35
-          },
+          "multiplierPrizes": null,
           "odds": "701.33",
-          "tierKey": "2+1"
+          "tierKey": "2+1",
+          "pariMutuel": true
         },
         {
-          "basePrize": 4,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "1 + Powerball",
-          "multiplierPrizes": {
-            "10": 40,
-            "2": 8,
-            "3": 12,
-            "4": 16,
-            "5": 20
-          },
+          "multiplierPrizes": null,
           "odds": "91.98",
-          "tierKey": "1+1"
+          "tierKey": "1+1",
+          "pariMutuel": true
         },
         {
-          "basePrize": 4,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "0 + Powerball",
-          "multiplierPrizes": {
-            "10": 40,
-            "2": 8,
-            "3": 12,
-            "4": 16,
-            "5": 20
-          },
+          "multiplierPrizes": null,
           "odds": "38.32",
-          "tierKey": "0+1"
+          "tierKey": "0+1",
+          "pariMutuel": true
         }
       ],
       "pickRule": {
@@ -344,7 +304,8 @@
       "multiplierIncludedStates": [
         "ID",
         "MT"
-      ]
+      ],
+      "drawPrizesPath": "data/prizes/powerball-california"
     },
     {
       "buyTicketBaseURLs": {},
@@ -438,76 +399,84 @@
           "tierKey": "5+1"
         },
         {
-          "basePrize": 2000000,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "5 + 0",
           "multiplierPrizes": null,
           "odds": "1 in 12,629,232",
           "tierKey": "5+0",
-          "unmultipliedPrize": 1000000
+          "unmultipliedPrize": 1000000,
+          "pariMutuel": true
         },
         {
-          "basePrize": 20000,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "4 + Mega Ball",
           "multiplierPrizes": null,
           "odds": "1 in 893,761",
           "tierKey": "4+1",
-          "unmultipliedPrize": 10000
+          "unmultipliedPrize": 10000,
+          "pariMutuel": true
         },
         {
-          "basePrize": 1000,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "4 + 0",
           "multiplierPrizes": null,
           "odds": "1 in 38,859",
           "tierKey": "4+0",
-          "unmultipliedPrize": 500
+          "unmultipliedPrize": 500,
+          "pariMutuel": true
         },
         {
-          "basePrize": 400,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "3 + Mega Ball",
           "multiplierPrizes": null,
           "odds": "1 in 13,965",
           "tierKey": "3+1",
-          "unmultipliedPrize": 200
+          "unmultipliedPrize": 200,
+          "pariMutuel": true
         },
         {
-          "basePrize": 20,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "3 + 0",
           "multiplierPrizes": null,
           "odds": "1 in 607",
           "tierKey": "3+0",
-          "unmultipliedPrize": 10
+          "unmultipliedPrize": 10,
+          "pariMutuel": true
         },
         {
-          "basePrize": 20,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "2 + Mega Ball",
           "multiplierPrizes": null,
           "odds": "1 in 665",
           "tierKey": "2+1",
-          "unmultipliedPrize": 10
+          "unmultipliedPrize": 10,
+          "pariMutuel": true
         },
         {
-          "basePrize": 14,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "1 + Mega Ball",
           "multiplierPrizes": null,
           "odds": "1 in 86",
           "tierKey": "1+1",
-          "unmultipliedPrize": 7
+          "unmultipliedPrize": 7,
+          "pariMutuel": true
         },
         {
-          "basePrize": 10,
+          "basePrize": null,
           "isJackpotTier": false,
           "label": "0 + Mega Ball",
           "multiplierPrizes": null,
           "odds": "1 in 35",
           "tierKey": "0+1",
-          "unmultipliedPrize": 5
+          "unmultipliedPrize": 5,
+          "pariMutuel": true
         }
       ],
       "pickRule": {
@@ -577,7 +546,9 @@
       "builtInMultiplierRange": [
         2,
         10
-      ]
+      ],
+      "payoutNote": "In California every Mega Millions prize is pari-mutuel: amounts depend on California sales and winners in each drawing and differ from the national fixed prizes. Your ticket's built-in multiplier (2x-10x) applies to the California non-jackpot amount.",
+      "drawPrizesPath": "data/prizes/mega-millions-california"
     },
     {
       "buyTicketBaseURLs": {},
@@ -744,7 +715,8 @@
       "stateCodes": [
         "CA"
       ],
-      "type": "inStateJackpot"
+      "type": "inStateJackpot",
+      "drawPrizesPath": "data/prizes/ca-superlotto-plus"
     },
     {
       "buyTicketBaseURLs": {},
@@ -861,7 +833,8 @@
         "CA"
       ],
       "type": "inStateJackpot",
-      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play, shown at its $1 ticket value."
+      "payoutNote": "Match 3-5 prizes are pari-mutuel and vary by draw. Match 2 wins a free play, shown at its $1 ticket value.",
+      "drawPrizesPath": "data/prizes/ca-fantasy-5"
     },
     {
       "buyTicketBaseURLs": {},
@@ -975,7 +948,8 @@
       "stateCodes": [
         "CA"
       ],
-      "type": "dailyNumbers"
+      "type": "dailyNumbers",
+      "drawPrizesPath": "data/prizes/ca-daily3-midday"
     },
     {
       "buyTicketBaseURLs": {},
@@ -1089,7 +1063,8 @@
       "stateCodes": [
         "CA"
       ],
-      "type": "dailyNumbers"
+      "type": "dailyNumbers",
+      "drawPrizesPath": "data/prizes/ca-daily3-evening"
     },
     {
       "buyTicketBaseURLs": {},
@@ -1220,7 +1195,8 @@
       "stateCodes": [
         "CA"
       ],
-      "type": "dailyNumbers"
+      "type": "dailyNumbers",
+      "drawPrizesPath": "data/prizes/ca-daily4"
     },
     {
       "buyTicketBaseURLs": {},
@@ -1385,7 +1361,8 @@
       "stateCodes": [
         "CA"
       ],
-      "type": "dailyDerby"
+      "type": "dailyDerby",
+      "drawPrizesPath": "data/prizes/ca-dailyderby"
     }
   ]
 }
