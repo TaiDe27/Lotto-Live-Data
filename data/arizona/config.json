@@ -1685,7 +1685,17 @@
         "mainRangeUpper": 41,
         "mainMustBeUnique": true,
         "specialCount": 0,
-        "price": 1
+        "price": 1,
+        "addOns": [
+          {
+            "name": "EXTRA! ($1)",
+            "price": 1
+          },
+          {
+            "name": "EXTRA! ($2)",
+            "price": 2
+          }
+        ]
       },
       "drawSchedule": "Daily 19:00 MST",
       "payoutTable": [
@@ -1818,7 +1828,7 @@
         "verifiedAgainstRealTicket": true,
         "addOnMarkerPattern": null
       },
-      "payoutNote": "EXTRA! is an optional add-on; the EXTRA! prizes are shown for reference only (display-only, the app does not track whether a ticket has EXTRA!)."
+      "payoutNote": "EXTRA! is an optional add-on of $1 or $2 per play (so $2 or $3 in total). It adds an instant prize of up to $250 ($1 option) or $500 ($2 option) and is not tied to the draw, so the app shows EXTRA! prizes for reference only."
     },
     {
       "id": "az-triple-twist",

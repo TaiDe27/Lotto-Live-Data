@@ -929,7 +929,17 @@
       "mainRangeUpper": 41,
       "mainMustBeUnique": true,
       "specialCount": 0,
-      "price": 1
+      "price": 1,
+      "addOns": [
+        {
+          "name": "EXTRA! ($1)",
+          "price": 1
+        },
+        {
+          "name": "EXTRA! ($2)",
+          "price": 2
+        }
+      ]
     },
     "drawSchedule": "Daily 19:00 MST",
     "payoutTable": [
@@ -1062,7 +1072,7 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "payoutNote": "EXTRA! is an optional add-on; the EXTRA! prizes are shown for reference only (display-only, the app does not track whether a ticket has EXTRA!)."
+    "payoutNote": "EXTRA! is an optional add-on of $1 or $2 per play (so $2 or $3 in total). It adds an instant prize of up to $250 ($1 option) or $500 ($2 option) and is not tied to the draw, so the app shows EXTRA! prizes for reference only."
   },
   "az-pick3-evening": {
     "id": "az-pick3-evening",
@@ -10681,6 +10691,230 @@
         "isJackpotTier": false,
         "odds": "1 in 100",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-0",
+        "label": "Sum it up! (sum 0)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-1",
+        "label": "Sum it up! (sum 1)",
+        "basePrize": 166,
+        "isJackpotTier": false,
+        "odds": "1 in 333",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-2",
+        "label": "Sum it up! (sum 2)",
+        "basePrize": 83,
+        "isJackpotTier": false,
+        "odds": "1 in 167",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-3",
+        "label": "Sum it up! (sum 3)",
+        "basePrize": 50,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-4",
+        "label": "Sum it up! (sum 4)",
+        "basePrize": 33,
+        "isJackpotTier": false,
+        "odds": "1 in 66.67",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-5",
+        "label": "Sum it up! (sum 5)",
+        "basePrize": 23,
+        "isJackpotTier": false,
+        "odds": "1 in 47.62",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-6",
+        "label": "Sum it up! (sum 6)",
+        "basePrize": 17,
+        "isJackpotTier": false,
+        "odds": "1 in 35.71",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-7",
+        "label": "Sum it up! (sum 7)",
+        "basePrize": 13,
+        "isJackpotTier": false,
+        "odds": "1 in 27.78",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-8",
+        "label": "Sum it up! (sum 8)",
+        "basePrize": 11,
+        "isJackpotTier": false,
+        "odds": "1 in 22.22",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-9",
+        "label": "Sum it up! (sum 9)",
+        "basePrize": 9,
+        "isJackpotTier": false,
+        "odds": "1 in 18.18",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-10",
+        "label": "Sum it up! (sum 10)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 15.87",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-11",
+        "label": "Sum it up! (sum 11)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 14.49",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-12",
+        "label": "Sum it up! (sum 12)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.70",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-13",
+        "label": "Sum it up! (sum 13)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-14",
+        "label": "Sum it up! (sum 14)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-15",
+        "label": "Sum it up! (sum 15)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.70",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-16",
+        "label": "Sum it up! (sum 16)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 14.49",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-17",
+        "label": "Sum it up! (sum 17)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 15.87",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-18",
+        "label": "Sum it up! (sum 18)",
+        "basePrize": 9,
+        "isJackpotTier": false,
+        "odds": "1 in 18.18",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-19",
+        "label": "Sum it up! (sum 19)",
+        "basePrize": 11,
+        "isJackpotTier": false,
+        "odds": "1 in 22.22",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-20",
+        "label": "Sum it up! (sum 20)",
+        "basePrize": 13,
+        "isJackpotTier": false,
+        "odds": "1 in 27.78",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-21",
+        "label": "Sum it up! (sum 21)",
+        "basePrize": 17,
+        "isJackpotTier": false,
+        "odds": "1 in 35.71",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-22",
+        "label": "Sum it up! (sum 22)",
+        "basePrize": 23,
+        "isJackpotTier": false,
+        "odds": "1 in 47.62",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-23",
+        "label": "Sum it up! (sum 23)",
+        "basePrize": 33,
+        "isJackpotTier": false,
+        "odds": "1 in 66.67",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-24",
+        "label": "Sum it up! (sum 24)",
+        "basePrize": 50,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-25",
+        "label": "Sum it up! (sum 25)",
+        "basePrize": 83,
+        "isJackpotTier": false,
+        "odds": "1 in 167",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-26",
+        "label": "Sum it up! (sum 26)",
+        "basePrize": 166,
+        "isJackpotTier": false,
+        "odds": "1 in 333",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-27",
+        "label": "Sum it up! (sum 27)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
@@ -10750,7 +10984,7 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown. Sum it up! is a $1 add-on per $1 played (not on Pair plays): it wins when the digits drawn add up to the sum of your digits. Prizes shown are per $1 add-on; a larger wager pays proportionally more. Shown for reference; the app does not track it."
   },
   "idaho-pick3-midday": {
     "id": "idaho-pick3-midday",
@@ -10807,6 +11041,230 @@
         "basePrize": 50,
         "isJackpotTier": false,
         "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-0",
+        "label": "Sum it up! (sum 0)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-1",
+        "label": "Sum it up! (sum 1)",
+        "basePrize": 166,
+        "isJackpotTier": false,
+        "odds": "1 in 333",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-2",
+        "label": "Sum it up! (sum 2)",
+        "basePrize": 83,
+        "isJackpotTier": false,
+        "odds": "1 in 167",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-3",
+        "label": "Sum it up! (sum 3)",
+        "basePrize": 50,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-4",
+        "label": "Sum it up! (sum 4)",
+        "basePrize": 33,
+        "isJackpotTier": false,
+        "odds": "1 in 66.67",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-5",
+        "label": "Sum it up! (sum 5)",
+        "basePrize": 23,
+        "isJackpotTier": false,
+        "odds": "1 in 47.62",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-6",
+        "label": "Sum it up! (sum 6)",
+        "basePrize": 17,
+        "isJackpotTier": false,
+        "odds": "1 in 35.71",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-7",
+        "label": "Sum it up! (sum 7)",
+        "basePrize": 13,
+        "isJackpotTier": false,
+        "odds": "1 in 27.78",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-8",
+        "label": "Sum it up! (sum 8)",
+        "basePrize": 11,
+        "isJackpotTier": false,
+        "odds": "1 in 22.22",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-9",
+        "label": "Sum it up! (sum 9)",
+        "basePrize": 9,
+        "isJackpotTier": false,
+        "odds": "1 in 18.18",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-10",
+        "label": "Sum it up! (sum 10)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 15.87",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-11",
+        "label": "Sum it up! (sum 11)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 14.49",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-12",
+        "label": "Sum it up! (sum 12)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.70",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-13",
+        "label": "Sum it up! (sum 13)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-14",
+        "label": "Sum it up! (sum 14)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-15",
+        "label": "Sum it up! (sum 15)",
+        "basePrize": 6,
+        "isJackpotTier": false,
+        "odds": "1 in 13.70",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-16",
+        "label": "Sum it up! (sum 16)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 14.49",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-17",
+        "label": "Sum it up! (sum 17)",
+        "basePrize": 7,
+        "isJackpotTier": false,
+        "odds": "1 in 15.87",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-18",
+        "label": "Sum it up! (sum 18)",
+        "basePrize": 9,
+        "isJackpotTier": false,
+        "odds": "1 in 18.18",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-19",
+        "label": "Sum it up! (sum 19)",
+        "basePrize": 11,
+        "isJackpotTier": false,
+        "odds": "1 in 22.22",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-20",
+        "label": "Sum it up! (sum 20)",
+        "basePrize": 13,
+        "isJackpotTier": false,
+        "odds": "1 in 27.78",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-21",
+        "label": "Sum it up! (sum 21)",
+        "basePrize": 17,
+        "isJackpotTier": false,
+        "odds": "1 in 35.71",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-22",
+        "label": "Sum it up! (sum 22)",
+        "basePrize": 23,
+        "isJackpotTier": false,
+        "odds": "1 in 47.62",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-23",
+        "label": "Sum it up! (sum 23)",
+        "basePrize": 33,
+        "isJackpotTier": false,
+        "odds": "1 in 66.67",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-24",
+        "label": "Sum it up! (sum 24)",
+        "basePrize": 50,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-25",
+        "label": "Sum it up! (sum 25)",
+        "basePrize": 83,
+        "isJackpotTier": false,
+        "odds": "1 in 167",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-26",
+        "label": "Sum it up! (sum 26)",
+        "basePrize": 166,
+        "isJackpotTier": false,
+        "odds": "1 in 333",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-27",
+        "label": "Sum it up! (sum 27)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
         "multiplierPrizes": null
       }
     ],
@@ -10877,7 +11335,7 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 3 digits equals the sum of the 3 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown. Sum it up! is a $1 add-on per $1 played (not on Pair plays): it wins when the digits drawn add up to the sum of your digits. Prizes shown are per $1 add-on; a larger wager pays proportionally more. Shown for reference; the app does not track it."
   },
   "idaho-pick4-evening": {
     "id": "idaho-pick4-evening",
@@ -10959,6 +11417,302 @@
         "isJackpotTier": false,
         "odds": "1 in 100",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-0",
+        "label": "Sum it up! (sum 0)",
+        "basePrize": 5000,
+        "isJackpotTier": false,
+        "odds": "1 in 10,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-1",
+        "label": "Sum it up! (sum 1)",
+        "basePrize": 1250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-2",
+        "label": "Sum it up! (sum 2)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-3",
+        "label": "Sum it up! (sum 3)",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-4",
+        "label": "Sum it up! (sum 4)",
+        "basePrize": 142,
+        "isJackpotTier": false,
+        "odds": "1 in 286",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-5",
+        "label": "Sum it up! (sum 5)",
+        "basePrize": 90,
+        "isJackpotTier": false,
+        "odds": "1 in 179",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-6",
+        "label": "Sum it up! (sum 6)",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 119",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-7",
+        "label": "Sum it up! (sum 7)",
+        "basePrize": 42,
+        "isJackpotTier": false,
+        "odds": "1 in 83.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-8",
+        "label": "Sum it up! (sum 8)",
+        "basePrize": 30,
+        "isJackpotTier": false,
+        "odds": "1 in 60.61",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-9",
+        "label": "Sum it up! (sum 9)",
+        "basePrize": 22,
+        "isJackpotTier": false,
+        "odds": "1 in 45.45",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-10",
+        "label": "Sum it up! (sum 10)",
+        "basePrize": 18,
+        "isJackpotTier": false,
+        "odds": "1 in 35.46",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-11",
+        "label": "Sum it up! (sum 11)",
+        "basePrize": 14,
+        "isJackpotTier": false,
+        "odds": "1 in 28.74",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-12",
+        "label": "Sum it up! (sum 12)",
+        "basePrize": 12,
+        "isJackpotTier": false,
+        "odds": "1 in 24.10",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-13",
+        "label": "Sum it up! (sum 13)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 20.83",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-14",
+        "label": "Sum it up! (sum 14)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 18.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-15",
+        "label": "Sum it up! (sum 15)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 16.89",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-16",
+        "label": "Sum it up! (sum 16)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.80",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-17",
+        "label": "Sum it up! (sum 17)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.15",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-18",
+        "label": "Sum it up! (sum 18)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 14.93",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-19",
+        "label": "Sum it up! (sum 19)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.15",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-20",
+        "label": "Sum it up! (sum 20)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.80",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-21",
+        "label": "Sum it up! (sum 21)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 16.89",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-22",
+        "label": "Sum it up! (sum 22)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 18.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-23",
+        "label": "Sum it up! (sum 23)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 20.83",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-24",
+        "label": "Sum it up! (sum 24)",
+        "basePrize": 12,
+        "isJackpotTier": false,
+        "odds": "1 in 24.10",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-25",
+        "label": "Sum it up! (sum 25)",
+        "basePrize": 14,
+        "isJackpotTier": false,
+        "odds": "1 in 28.74",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-26",
+        "label": "Sum it up! (sum 26)",
+        "basePrize": 18,
+        "isJackpotTier": false,
+        "odds": "1 in 35.46",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-27",
+        "label": "Sum it up! (sum 27)",
+        "basePrize": 22,
+        "isJackpotTier": false,
+        "odds": "1 in 45.45",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-28",
+        "label": "Sum it up! (sum 28)",
+        "basePrize": 30,
+        "isJackpotTier": false,
+        "odds": "1 in 60.61",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-29",
+        "label": "Sum it up! (sum 29)",
+        "basePrize": 42,
+        "isJackpotTier": false,
+        "odds": "1 in 83.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-30",
+        "label": "Sum it up! (sum 30)",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 119",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-31",
+        "label": "Sum it up! (sum 31)",
+        "basePrize": 90,
+        "isJackpotTier": false,
+        "odds": "1 in 179",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-32",
+        "label": "Sum it up! (sum 32)",
+        "basePrize": 142,
+        "isJackpotTier": false,
+        "odds": "1 in 286",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-33",
+        "label": "Sum it up! (sum 33)",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-34",
+        "label": "Sum it up! (sum 34)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-35",
+        "label": "Sum it up! (sum 35)",
+        "basePrize": 1250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-36",
+        "label": "Sum it up! (sum 36)",
+        "basePrize": 5000,
+        "isJackpotTier": false,
+        "odds": "1 in 10,000",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
@@ -11030,7 +11784,7 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown. Sum it up! is a $1 add-on per $1 played (not on Pair plays): it wins when the digits drawn add up to the sum of your digits. Prizes shown are per $1 add-on; a larger wager pays proportionally more. Shown for reference; the app does not track it."
   },
   "idaho-pick4-midday": {
     "id": "idaho-pick4-midday",
@@ -11112,6 +11866,302 @@
         "isJackpotTier": false,
         "odds": "1 in 100",
         "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-0",
+        "label": "Sum it up! (sum 0)",
+        "basePrize": 5000,
+        "isJackpotTier": false,
+        "odds": "1 in 10,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-1",
+        "label": "Sum it up! (sum 1)",
+        "basePrize": 1250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-2",
+        "label": "Sum it up! (sum 2)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-3",
+        "label": "Sum it up! (sum 3)",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-4",
+        "label": "Sum it up! (sum 4)",
+        "basePrize": 142,
+        "isJackpotTier": false,
+        "odds": "1 in 286",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-5",
+        "label": "Sum it up! (sum 5)",
+        "basePrize": 90,
+        "isJackpotTier": false,
+        "odds": "1 in 179",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-6",
+        "label": "Sum it up! (sum 6)",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 119",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-7",
+        "label": "Sum it up! (sum 7)",
+        "basePrize": 42,
+        "isJackpotTier": false,
+        "odds": "1 in 83.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-8",
+        "label": "Sum it up! (sum 8)",
+        "basePrize": 30,
+        "isJackpotTier": false,
+        "odds": "1 in 60.61",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-9",
+        "label": "Sum it up! (sum 9)",
+        "basePrize": 22,
+        "isJackpotTier": false,
+        "odds": "1 in 45.45",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-10",
+        "label": "Sum it up! (sum 10)",
+        "basePrize": 18,
+        "isJackpotTier": false,
+        "odds": "1 in 35.46",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-11",
+        "label": "Sum it up! (sum 11)",
+        "basePrize": 14,
+        "isJackpotTier": false,
+        "odds": "1 in 28.74",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-12",
+        "label": "Sum it up! (sum 12)",
+        "basePrize": 12,
+        "isJackpotTier": false,
+        "odds": "1 in 24.10",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-13",
+        "label": "Sum it up! (sum 13)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 20.83",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-14",
+        "label": "Sum it up! (sum 14)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 18.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-15",
+        "label": "Sum it up! (sum 15)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 16.89",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-16",
+        "label": "Sum it up! (sum 16)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.80",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-17",
+        "label": "Sum it up! (sum 17)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.15",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-18",
+        "label": "Sum it up! (sum 18)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 14.93",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-19",
+        "label": "Sum it up! (sum 19)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.15",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-20",
+        "label": "Sum it up! (sum 20)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 15.80",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-21",
+        "label": "Sum it up! (sum 21)",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 16.89",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-22",
+        "label": "Sum it up! (sum 22)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 18.52",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-23",
+        "label": "Sum it up! (sum 23)",
+        "basePrize": 10,
+        "isJackpotTier": false,
+        "odds": "1 in 20.83",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-24",
+        "label": "Sum it up! (sum 24)",
+        "basePrize": 12,
+        "isJackpotTier": false,
+        "odds": "1 in 24.10",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-25",
+        "label": "Sum it up! (sum 25)",
+        "basePrize": 14,
+        "isJackpotTier": false,
+        "odds": "1 in 28.74",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-26",
+        "label": "Sum it up! (sum 26)",
+        "basePrize": 18,
+        "isJackpotTier": false,
+        "odds": "1 in 35.46",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-27",
+        "label": "Sum it up! (sum 27)",
+        "basePrize": 22,
+        "isJackpotTier": false,
+        "odds": "1 in 45.45",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-28",
+        "label": "Sum it up! (sum 28)",
+        "basePrize": 30,
+        "isJackpotTier": false,
+        "odds": "1 in 60.61",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-29",
+        "label": "Sum it up! (sum 29)",
+        "basePrize": 42,
+        "isJackpotTier": false,
+        "odds": "1 in 83.33",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-30",
+        "label": "Sum it up! (sum 30)",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 119",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-31",
+        "label": "Sum it up! (sum 31)",
+        "basePrize": 90,
+        "isJackpotTier": false,
+        "odds": "1 in 179",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-32",
+        "label": "Sum it up! (sum 32)",
+        "basePrize": 142,
+        "isJackpotTier": false,
+        "odds": "1 in 286",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-33",
+        "label": "Sum it up! (sum 33)",
+        "basePrize": 250,
+        "isJackpotTier": false,
+        "odds": "1 in 500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-34",
+        "label": "Sum it up! (sum 34)",
+        "basePrize": 500,
+        "isJackpotTier": false,
+        "odds": "1 in 1,000",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-35",
+        "label": "Sum it up! (sum 35)",
+        "basePrize": 1250,
+        "isJackpotTier": false,
+        "odds": "1 in 2,500",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "sumitup-36",
+        "label": "Sum it up! (sum 36)",
+        "basePrize": 5000,
+        "isJackpotTier": false,
+        "odds": "1 in 10,000",
+        "multiplierPrizes": null
       }
     ],
     "buyTicketBaseURLs": {},
@@ -11183,7 +12233,7 @@
       "verifiedAgainstRealTicket": true,
       "addOnMarkerPattern": null
     },
-    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown."
+    "payoutNote": "Optional Sum it up! add-on costs an extra $1 per dollar wagered and wins when the sum of your 4 digits equals the sum of the 4 digits drawn (in any order). It cannot be used with pair wagers. Sum it up! prizes are not shown. Sum it up! is a $1 add-on per $1 played (not on Pair plays): it wins when the digits drawn add up to the sum of your digits. Prizes shown are per $1 add-on; a larger wager pays proportionally more. Shown for reference; the app does not track it."
   },
   "il-lotto": {
     "id": "il-lotto",
@@ -35316,72 +36366,135 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31.05",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31.05",
+          "2": "1 in 31.30",
+          "5": "1 in 30.82",
+          "10": "1 in 31.88",
+          "20": "1 in 32.84"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105",
+          "20": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120",
+          "20": "1 in 125"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150",
+          "20": "1 in 135"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180",
+          "20": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240",
+          "20": "1 in 225"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350",
+          "20": "1 in 1,125"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125",
+          "20": "1 in 3,000"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000",
+          "20": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -35492,72 +36605,135 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31.05",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31.05",
+          "2": "1 in 31.30",
+          "5": "1 in 30.82",
+          "10": "1 in 31.88",
+          "20": "1 in 32.84"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105",
+          "20": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120",
+          "20": "1 in 125"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150",
+          "20": "1 in 135"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180",
+          "20": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240",
+          "20": "1 in 225"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350",
+          "20": "1 in 1,125"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125",
+          "20": "1 in 3,000"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000",
+          "20": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -35668,72 +36844,135 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31.05",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31.05",
+          "2": "1 in 31.30",
+          "5": "1 in 30.82",
+          "10": "1 in 31.88",
+          "20": "1 in 32.84"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105",
+          "20": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120",
+          "20": "1 in 125"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150",
+          "20": "1 in 135"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180",
+          "20": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240",
+          "20": "1 in 225"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350",
+          "20": "1 in 1,125"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125",
+          "20": "1 in 3,000"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000",
+          "20": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -35844,72 +37083,135 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31.05",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31.05",
+          "2": "1 in 31.30",
+          "5": "1 in 30.82",
+          "10": "1 in 31.88",
+          "20": "1 in 32.84"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105",
+          "20": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120",
+          "20": "1 in 125"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150",
+          "20": "1 in 135"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180",
+          "20": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240",
+          "20": "1 in 225"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350",
+          "20": "1 in 1,125"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125",
+          "20": "1 in 3,000"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000",
+          "20": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -40565,72 +41867,126 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31",
+          "2": "1 in 31",
+          "5": "1 in 31",
+          "10": "1 in 32"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -40741,72 +42097,126 @@
         "label": "5x your wager",
         "basePrize": 5,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 31",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 31",
+          "2": "1 in 31",
+          "5": "1 in 31",
+          "10": "1 in 32"
+        }
       },
       {
         "tierKey": "7x",
         "label": "7x your wager",
         "basePrize": 7,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 75",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 75",
+          "2": "1 in 90",
+          "5": "1 in 105",
+          "10": "1 in 105"
+        }
       },
       {
         "tierKey": "10x",
         "label": "10x your wager",
         "basePrize": 10,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 105",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 105",
+          "2": "1 in 105",
+          "5": "1 in 120",
+          "10": "1 in 120"
+        }
       },
       {
         "tierKey": "15x",
         "label": "15x your wager",
         "basePrize": 15,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 180",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 180",
+          "2": "1 in 150",
+          "5": "1 in 150",
+          "10": "1 in 150"
+        }
       },
       {
         "tierKey": "20x",
         "label": "20x your wager",
         "basePrize": 20,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 270",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 270",
+          "2": "1 in 225",
+          "5": "1 in 180",
+          "10": "1 in 180"
+        }
       },
       {
         "tierKey": "25x",
         "label": "25x your wager",
         "basePrize": 25,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 630",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 630",
+          "2": "1 in 450",
+          "5": "1 in 300",
+          "10": "1 in 240"
+        }
       },
       {
         "tierKey": "50x",
         "label": "50x your wager",
         "basePrize": 50,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 2,250",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 2,250",
+          "2": "1 in 2,250",
+          "5": "1 in 2,025",
+          "10": "1 in 1,350"
+        }
       },
       {
         "tierKey": "100x",
         "label": "100x your wager",
         "basePrize": 100,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 4,125",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 4,125",
+          "2": "1 in 4,125",
+          "5": "1 in 4,125",
+          "10": "1 in 4,125"
+        }
       },
       {
         "tierKey": "250x",
         "label": "250x your wager",
         "basePrize": 250,
         "isJackpotTier": false,
-        "odds": null,
-        "multiplierPrizes": null
+        "odds": "1 in 15,000",
+        "multiplierPrizes": null,
+        "oddsByWager": {
+          "1": "1 in 15,000",
+          "2": "1 in 15,000",
+          "5": "1 in 15,000",
+          "10": "1 in 15,000"
+        }
       }
     ],
     "buyTicketBaseURLs": {},
@@ -47800,11 +49210,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 1 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "pale-12",
+        "label": "Pale: 1st and 2nd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-13",
+        "label": "Pale: 1st and 3rd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-23",
+        "label": "Pale: 2nd and 3rd numbers",
+        "basePrize": 100,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -47907,11 +49342,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 3 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "pale-12",
+        "label": "Pale: 1st and 2nd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-13",
+        "label": "Pale: 1st and 3rd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-23",
+        "label": "Pale: 2nd and 3rd numbers",
+        "basePrize": 100,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48014,11 +49474,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 9 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "pale-12",
+        "label": "Pale: 1st and 2nd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-13",
+        "label": "Pale: 1st and 3rd numbers",
+        "basePrize": 1200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "pale-23",
+        "label": "Pale: 2nd and 3rd numbers",
+        "basePrize": 100,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48121,11 +49606,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 1 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "quiniela-1st",
+        "label": "Quiniela: your number is 1st",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-2nd",
+        "label": "Quiniela: your number is 2nd",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-3rd",
+        "label": "Quiniela: your number is 3rd",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48228,11 +49738,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 3 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "quiniela-1st",
+        "label": "Quiniela: your number is 1st",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-2nd",
+        "label": "Quiniela: your number is 2nd",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-3rd",
+        "label": "Quiniela: your number is 3rd",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48335,11 +49870,36 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 9 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "quiniela-1st",
+        "label": "Quiniela: your number is 1st",
+        "basePrize": 60,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-2nd",
+        "label": "Quiniela: your number is 2nd",
+        "basePrize": 8,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "quiniela-3rd",
+        "label": "Quiniela: your number is 3rd",
+        "basePrize": 4,
+        "isJackpotTier": false,
+        "odds": "1 in 100",
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48442,11 +50002,44 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 1 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "tripleta-all3",
+        "label": "Tripleta: all 3 numbers",
+        "basePrize": 20000,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-12",
+        "label": "Tripleta: 1st and 2nd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-13",
+        "label": "Tripleta: 1st and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-23",
+        "label": "Tripleta: 2nd and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48549,11 +50142,44 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 3 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "tripleta-all3",
+        "label": "Tripleta: all 3 numbers",
+        "basePrize": 20000,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-12",
+        "label": "Tripleta: 1st and 2nd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-13",
+        "label": "Tripleta: 1st and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-23",
+        "label": "Tripleta: 2nd and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -48656,11 +50282,44 @@
       "price": 1.0
     },
     "drawSchedule": "Daily 9 PM AST",
-    "payoutTable": [],
+    "payoutTable": [
+      {
+        "tierKey": "tripleta-all3",
+        "label": "Tripleta: all 3 numbers",
+        "basePrize": 20000,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-12",
+        "label": "Tripleta: 1st and 2nd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-13",
+        "label": "Tripleta: 1st and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      },
+      {
+        "tierKey": "tripleta-23",
+        "label": "Tripleta: 2nd and 3rd",
+        "basePrize": 200,
+        "isJackpotTier": false,
+        "odds": null,
+        "multiplierPrizes": null
+      }
+    ],
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+    "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,
@@ -51692,7 +53351,7 @@
     "buyTicketBaseURLs": {},
     "jackpotDescription": "The Caribbean Lottery's shared Super Lotto jackpot game, offered in USVI.",
     "overallOddsText": null,
-    "payoutNote": "Real schedule confirmed from thecaribbeanlottery.com/game-schedules (real schedule table: Super Lotto only populated on Tuesday/Friday at 9:00 p.m.). Pick shape confirmed from the game's own \"How to Play\" text: \"the first set from 1 to 35 and the second set from 1 to 10 ... in St. Maarten and USVI each play costs US$2.\"",
+    "payoutNote": "Real schedule confirmed from thecaribbeanlottery.com/game-schedules (real schedule table: Super Lotto only populated on Tuesday/Friday at 9:00 p.m.). Pick shape confirmed from the game's own \"How to Play\" text: \"the first set from 1 to 35 and the second set from 1 to 10 ... in St. Maarten and USVI each play costs US$2.\" The jackpot is shared by its winners: full-price tickets (US$2 in the USVI) share equally, while Jamaica's lower-price ticket carries a 0.6 share (e.g. a 2017 EC$6.53 million jackpot split 62.5% / 37.5% between a full and a Jamaican ticket). This rule is inferred from official winner announcements.",
     "powerPlay": null,
     "doublePlay": null,
     "multiplierLabel": null,

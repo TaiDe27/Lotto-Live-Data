@@ -1704,72 +1704,126 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 31",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 31",
+            "2": "1 in 31",
+            "5": "1 in 31",
+            "10": "1 in 32"
+          }
         },
         {
           "tierKey": "7x",
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 75",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 75",
+            "2": "1 in 90",
+            "5": "1 in 105",
+            "10": "1 in 105"
+          }
         },
         {
           "tierKey": "10x",
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 105",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 105",
+            "2": "1 in 105",
+            "5": "1 in 120",
+            "10": "1 in 120"
+          }
         },
         {
           "tierKey": "15x",
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 180",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 180",
+            "2": "1 in 150",
+            "5": "1 in 150",
+            "10": "1 in 150"
+          }
         },
         {
           "tierKey": "20x",
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 270",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 270",
+            "2": "1 in 225",
+            "5": "1 in 180",
+            "10": "1 in 180"
+          }
         },
         {
           "tierKey": "25x",
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 630",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 630",
+            "2": "1 in 450",
+            "5": "1 in 300",
+            "10": "1 in 240"
+          }
         },
         {
           "tierKey": "50x",
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 2,250",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 2,250",
+            "2": "1 in 2,250",
+            "5": "1 in 2,025",
+            "10": "1 in 1,350"
+          }
         },
         {
           "tierKey": "100x",
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 4,125",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 4,125",
+            "2": "1 in 4,125",
+            "5": "1 in 4,125",
+            "10": "1 in 4,125"
+          }
         },
         {
           "tierKey": "250x",
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 15,000",
+            "2": "1 in 15,000",
+            "5": "1 in 15,000",
+            "10": "1 in 15,000"
+          }
         }
       ],
       "buyTicketBaseURLs": {},
@@ -1880,72 +1934,126 @@
           "label": "5x your wager",
           "basePrize": 5,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 31",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 31",
+            "2": "1 in 31",
+            "5": "1 in 31",
+            "10": "1 in 32"
+          }
         },
         {
           "tierKey": "7x",
           "label": "7x your wager",
           "basePrize": 7,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 75",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 75",
+            "2": "1 in 90",
+            "5": "1 in 105",
+            "10": "1 in 105"
+          }
         },
         {
           "tierKey": "10x",
           "label": "10x your wager",
           "basePrize": 10,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 105",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 105",
+            "2": "1 in 105",
+            "5": "1 in 120",
+            "10": "1 in 120"
+          }
         },
         {
           "tierKey": "15x",
           "label": "15x your wager",
           "basePrize": 15,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 180",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 180",
+            "2": "1 in 150",
+            "5": "1 in 150",
+            "10": "1 in 150"
+          }
         },
         {
           "tierKey": "20x",
           "label": "20x your wager",
           "basePrize": 20,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 270",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 270",
+            "2": "1 in 225",
+            "5": "1 in 180",
+            "10": "1 in 180"
+          }
         },
         {
           "tierKey": "25x",
           "label": "25x your wager",
           "basePrize": 25,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 630",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 630",
+            "2": "1 in 450",
+            "5": "1 in 300",
+            "10": "1 in 240"
+          }
         },
         {
           "tierKey": "50x",
           "label": "50x your wager",
           "basePrize": 50,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 2,250",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 2,250",
+            "2": "1 in 2,250",
+            "5": "1 in 2,025",
+            "10": "1 in 1,350"
+          }
         },
         {
           "tierKey": "100x",
           "label": "100x your wager",
           "basePrize": 100,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 4,125",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 4,125",
+            "2": "1 in 4,125",
+            "5": "1 in 4,125",
+            "10": "1 in 4,125"
+          }
         },
         {
           "tierKey": "250x",
           "label": "250x your wager",
           "basePrize": 250,
           "isJackpotTier": false,
-          "odds": null,
-          "multiplierPrizes": null
+          "odds": "1 in 15,000",
+          "multiplierPrizes": null,
+          "oddsByWager": {
+            "1": "1 in 15,000",
+            "2": "1 in 15,000",
+            "5": "1 in 15,000",
+            "10": "1 in 15,000"
+          }
         }
       ],
       "buyTicketBaseURLs": {},

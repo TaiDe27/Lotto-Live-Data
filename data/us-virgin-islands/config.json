@@ -868,7 +868,7 @@
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's shared Super Lotto jackpot game, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Real schedule confirmed from thecaribbeanlottery.com/game-schedules (real schedule table: Super Lotto only populated on Tuesday/Friday at 9:00 p.m.). Pick shape confirmed from the game's own \"How to Play\" text: \"the first set from 1 to 35 and the second set from 1 to 10 ... in St. Maarten and USVI each play costs US$2.\"",
+      "payoutNote": "Real schedule confirmed from thecaribbeanlottery.com/game-schedules (real schedule table: Super Lotto only populated on Tuesday/Friday at 9:00 p.m.). Pick shape confirmed from the game's own \"How to Play\" text: \"the first set from 1 to 35 and the second set from 1 to 10 ... in St. Maarten and USVI each play costs US$2.\" The jackpot is shared by its winners: full-price tickets (US$2 in the USVI) share equally, while Jamaica's lower-price ticket carries a 0.6 share (e.g. a 2017 EC$6.53 million jackpot split 62.5% / 37.5% between a full and a Jamaican ticket). This rule is inferred from official winner announcements.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4058,11 +4058,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "quiniela-1st",
+          "label": "Quiniela: your number is 1st",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-2nd",
+          "label": "Quiniela: your number is 2nd",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-3rd",
+          "label": "Quiniela: your number is 3rd",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4165,11 +4190,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 3 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "quiniela-1st",
+          "label": "Quiniela: your number is 1st",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-2nd",
+          "label": "Quiniela: your number is 2nd",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-3rd",
+          "label": "Quiniela: your number is 3rd",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4272,11 +4322,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "quiniela-1st",
+          "label": "Quiniela: your number is 1st",
+          "basePrize": 60,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-2nd",
+          "label": "Quiniela: your number is 2nd",
+          "basePrize": 8,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "quiniela-3rd",
+          "label": "Quiniela: your number is 3rd",
+          "basePrize": 4,
+          "isJackpotTier": false,
+          "odds": "1 in 100",
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Quiniela modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Quiniela (pick 1): wins the prize for EVERY spot matched, ADDITIVELY - the site's own worked example: drawing 5,5,5 on a pick of 5 pays $60+$8+$4=$72. Base price not explicitly stated on this page (no $ wager column shown, unlike Pick 3/4's table) - used $1 as the standard digit-game default, flagged rather than silently assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4379,11 +4454,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "pale-12",
+          "label": "Pale: 1st and 2nd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-13",
+          "label": "Pale: 1st and 3rd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-23",
+          "label": "Pale: 2nd and 3rd numbers",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4486,11 +4586,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 3 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "pale-12",
+          "label": "Pale: 1st and 2nd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-13",
+          "label": "Pale: 1st and 3rd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-23",
+          "label": "Pale: 2nd and 3rd numbers",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4593,11 +4718,36 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "pale-12",
+          "label": "Pale: 1st and 2nd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-13",
+          "label": "Pale: 1st and 3rd numbers",
+          "basePrize": 1200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "pale-23",
+          "label": "Pale: 2nd and 3rd numbers",
+          "basePrize": 100,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Pale modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Pale (pick 2): wins only if both picks match 2 of the 3 spots (any of the 3 possible spot-pairs), paying only the highest-value matching pair if more than one applies (site's own rule: \"player can only win the Spot with the highest price\"). Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4700,11 +4850,44 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 1 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "tripleta-all3",
+          "label": "Tripleta: all 3 numbers",
+          "basePrize": 20000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-12",
+          "label": "Tripleta: 1st and 2nd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-13",
+          "label": "Tripleta: 1st and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-23",
+          "label": "Tripleta: 2nd and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4807,11 +4990,44 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 3 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "tripleta-all3",
+          "label": "Tripleta: all 3 numbers",
+          "basePrize": 20000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-12",
+          "label": "Tripleta: 1st and 2nd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-13",
+          "label": "Tripleta: 1st and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-23",
+          "label": "Tripleta: 2nd and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,
@@ -4914,11 +5130,44 @@
         "price": 1.0
       },
       "drawSchedule": "Daily 9 PM AST",
-      "payoutTable": [],
+      "payoutTable": [
+        {
+          "tierKey": "tripleta-all3",
+          "label": "Tripleta: all 3 numbers",
+          "basePrize": 20000,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-12",
+          "label": "Tripleta: 1st and 2nd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-13",
+          "label": "Tripleta: 1st and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "tripleta-23",
+          "label": "Tripleta: 2nd and 3rd",
+          "basePrize": 200,
+          "isJackpotTier": false,
+          "odds": null,
+          "multiplierPrizes": null
+        }
+      ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The Caribbean Lottery's Caribbean Numbers! game, Tripleta modality, offered in USVI.",
       "overallOddsText": null,
-      "payoutNote": "Confirmed from thecaribbeanlottery.com/games/caribbean-numbers's own \"How to Play\"/\"How to Win\" text: 3 sessions daily (1 PM, 3 PM, 9 PM AST). One session draws 3 independent 2-digit (00-99) numbers (1st/2nd/3rd spot). Tripleta (pick 3): wins the top prize for matching all 3 spots in any order, or a smaller consolation prize for matching any 2 of 3, again only the highest-paying outcome if multiple apply. Base price not explicitly stated on this page - used $1 as the standard default, flagged not assumed confirmed.",
+      "payoutNote": "Prizes for a $1 bet. You choose $1 to $20 per bet and prizes scale with the amount (e.g. $5 pays five times these). Each number is 00-99.",
       "powerPlay": null,
       "doublePlay": null,
       "multiplierLabel": null,

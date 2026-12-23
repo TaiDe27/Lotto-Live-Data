@@ -204,7 +204,7 @@
     "2 $1",
     "EXTRA! add-on: 4 $1000, 3 $10, 2 $2 (not in config)"
    ],
-   "evidence": "Official API https://api.arizonalottery.com/v2/drawgames/4/prizetiers: '2 of 5' 1.00, '3 of 5' 5.00, '4 of 5' 500.00, '2/3/4 of 5 EXTRA!' 2.00/10.00/1000.00, '5 of 5' 'Jackpot' (no amount). /v2/drawgames/4/drawings: jackpotAmount differs every draw.",
+   "evidence": "Official API https://api.arizonalottery.com/v2/drawgames/4/prizetiers: '2 of 5' 1.00, '3 of 5' 5.00, '4 of 5' 500.00, '2/3/4 of 5 EXTRA!' 2.00/10.00/1000.00, '5 of 5' 'Jackpot' (no amount). /v2/drawgames/4/drawings: jackpotAmount differs every draw. | Owner checked arizonalottery.com 2026-12-22: EXTRA! add-on $1 or $2 per play; instant prize up to $250 / $500.",
    "configMismatches": [
     "EXTRA! add-on tiers (2 $2, 3 $10, 4 $1000) exist officially but are not in config"
    ],
@@ -1379,7 +1379,7 @@
     "2of5plusSuperBall $3",
     "1of5plusSuperBall $2"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/super-lotto 'USVI & St. Maarten' prize table (match count rendered as ball icons): 5+SB Jackpot, 5 $5,000, 4+SB $500, 4 $100, 3+SB $20, 3 $3, 2+SB $3, 1+SB $2. No pari-mutuel language for lower tiers. Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/super-lotto 'USVI & St. Maarten' prize table (match count rendered as ball icons): 5+SB Jackpot, 5 $5,000, 4+SB $500, 4 $100, 3+SB $20, 3 $3, 2+SB $3, 1+SB $2. No pari-mutuel language for lower tiers. Per-draw: POST https://www.thecaribbeanlottery.com/check-history/<slug> (form date=YYYY-MM-DD) returns only winning numbers + 'Jackpot for this draw: USD $X' - no per-tier prize/winner data. | Owner: jackpot shared - full-price tickets equal, Jamaica low-price ticket 0.6 weight (inferred from official 2017 winner announcement, EC$6.53M split 62.5/37.5).",
    "configMismatches": [
     "no tiers in config (all 8 tiers missing)"
    ],
@@ -2491,7 +2491,7 @@
     "match 2nd spot $8",
     "match 3rd spot $4 (cumulative: can win all spots matched, e.g. $72) - wager per page unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2506,7 +2506,7 @@
     "match 2nd spot $8",
     "match 3rd spot $4 (cumulative: can win all spots matched, e.g. $72) - wager per page unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2521,7 +2521,7 @@
     "match 2nd spot $8",
     "match 3rd spot $4 (cumulative: can win all spots matched, e.g. $72) - wager per page unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. Quiniela: 'Player will win Prizes for ALL the Spots when matched'. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2536,7 +2536,7 @@
     "1st+3rd spot $1,200",
     "2nd+3rd spot $100 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2551,7 +2551,7 @@
     "1st+3rd spot $1,200",
     "2nd+3rd spot $100 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2566,7 +2566,7 @@
     "1st+3rd spot $1,200",
     "2nd+3rd spot $100 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2580,7 +2580,7 @@
     "all 3 spots any order $20,000",
     "any 2 of 3 (example rows: 1st&2nd, 2nd&3rd) $200 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2594,7 +2594,7 @@
     "all 3 spots any order $20,000",
     "any 2 of 3 (example rows: 1st&2nd, 2nd&3rd) $200 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -2608,7 +2608,7 @@
     "all 3 spots any order $20,000",
     "any 2 of 3 (example rows: 1st&2nd, 2nd&3rd) $200 (only highest prize paid) - wager unstated, likely $1"
    ],
-   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language.",
+   "evidence": "https://www.thecaribbeanlottery.com/games/caribbean-numbers Prize Table (3 numbers 00-99 drawn into 1st/2nd/3rd spot). Wager size not stated on page (amounts presumably per $1 base play). No pari-mutuel language. | Owner: $1-$20 per bet, prizes per $1 (Quiniela $60/$8/$4, Pale $1,200/$1,200/$100, Tripleta $20,000/$200), scale with the bet.",
    "configMismatches": [
     "config has no tiers (tiers: [])"
    ],
@@ -3173,7 +3173,7 @@
    "fixed": [
     "per-ticket prize printed on ticket, randomly assigned at purchase, fixed for that ticket: $1 wager -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500; $20 -> $100..$5,000 (all = 5x,7x,10x,15x,20x,25x,50x,100x,250x of wager)"
    ],
-   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15.",
+   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty -> should list multiplier tiers 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base: $5..$250)",
     "session naming: site calls draws Morning Buzz / Lunch Break / Prime Time / Night Owl (config ids morning/matinee/afternoon/latenight) - cosmetic only"
@@ -3186,7 +3186,7 @@
    "fixed": [
     "per-ticket prize printed on ticket, randomly assigned at purchase, fixed for that ticket: $1 wager -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500; $20 -> $100..$5,000 (all = 5x,7x,10x,15x,20x,25x,50x,100x,250x of wager)"
    ],
-   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15.",
+   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty -> should list multiplier tiers 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base: $5..$250)",
     "session naming: site calls draws Morning Buzz / Lunch Break / Prime Time / Night Owl (config ids morning/matinee/afternoon/latenight) - cosmetic only"
@@ -3199,7 +3199,7 @@
    "fixed": [
     "per-ticket prize printed on ticket, randomly assigned at purchase, fixed for that ticket: $1 wager -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500; $20 -> $100..$5,000 (all = 5x,7x,10x,15x,20x,25x,50x,100x,250x of wager)"
    ],
-   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15.",
+   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty -> should list multiplier tiers 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base: $5..$250)",
     "session naming: site calls draws Morning Buzz / Lunch Break / Prime Time / Night Owl (config ids morning/matinee/afternoon/latenight) - cosmetic only"
@@ -3212,7 +3212,7 @@
    "fixed": [
     "per-ticket prize printed on ticket, randomly assigned at purchase, fixed for that ticket: $1 wager -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500; $20 -> $100..$5,000 (all = 5x,7x,10x,15x,20x,25x,50x,100x,250x of wager)"
    ],
-   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15.",
+   "evidence": "https://www.lottery.net/pennsylvania/cash-pop quote: 'Your ticket will show you the prize you can win if your selected number is drawn. The payout value is generated at random, but it also depends on your wager amount... If your number matches the Cash Pop number drawn by the PA Lottery, you win the amount shown on your ticket.' Tables per wager $1/$2/$5/$10/$20. Four daily draws (Morning Buzz 9:00, Lunch Break 1:35, Prime Time 6:59, Night Owl 11:00 PM ET) share one chart. Pick 1 of 1-15. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty -> should list multiplier tiers 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base: $5..$250)",
     "session naming: site calls draws Morning Buzz / Lunch Break / Prime Time / Night Owl (config ids morning/matinee/afternoon/latenight) - cosmetic only"
@@ -3459,7 +3459,7 @@
    "fixed": [
     "per-ticket prize printed on ticket at purchase, fixed: $1 -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500 (no $20 wager in SC)"
    ],
-   "evidence": "https://www.sceducationlottery.com/Games/CashPOP quotes: 'Your potential cash prize will instantly show on your printed ticket!' 'If your number matches the Lottery drawn CASH POP number, you win the amount shown on your ticket.' 'You could win from 5X all the way up to 250X your wager.' Prize tables $1/$2/$5/$10.",
+   "evidence": "https://www.sceducationlottery.com/Games/CashPOP quotes: 'Your potential cash prize will instantly show on your printed ticket!' 'If your number matches the Lottery drawn CASH POP number, you win the amount shown on your ticket.' 'You could win from 5X all the way up to 250X your wager.' Prize tables $1/$2/$5/$10. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty - should list 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base $5..$250)"
    ],
@@ -3471,7 +3471,7 @@
    "fixed": [
     "per-ticket prize printed on ticket at purchase, fixed: $1 -> $5,$7,$10,$15,$20,$25,$50,$100,$250 (5x..250x); $2 -> $10..$500; $5 -> $25..$1,250; $10 -> $50..$2,500 (no $20 wager in SC)"
    ],
-   "evidence": "https://www.sceducationlottery.com/Games/CashPOP quotes: 'Your potential cash prize will instantly show on your printed ticket!' 'If your number matches the Lottery drawn CASH POP number, you win the amount shown on your ticket.' 'You could win from 5X all the way up to 250X your wager.' Prize tables $1/$2/$5/$10.",
+   "evidence": "https://www.sceducationlottery.com/Games/CashPOP quotes: 'Your potential cash prize will instantly show on your printed ticket!' 'If your number matches the Lottery drawn CASH POP number, you win the amount shown on your ticket.' 'You could win from 5X all the way up to 250X your wager.' Prize tables $1/$2/$5/$10. | Owner checked the official site: odds of winning each level differ by wager; stored per wager (oddsByWager).",
    "configMismatches": [
     "tiers empty - should list 5x,7x,10x,15x,20x,25x,50x,100x,250x ($1 base $5..$250)"
    ],
@@ -4925,7 +4925,7 @@
     "exact/any 6-way $290/$40",
     "frontpair/backpair $50 (all $1)"
    ],
-   "evidence": "https://www.idaholottery.com/games/draw/pick-3: 'Exact Order $500 ... Any Order 3 Way $160 ... Any Order 6 Way $80 ... Front Pair $50 ... Back Pair $50. Prize amounts listed are based on a $1 wager.' Page also shows 'Idaho Winners' table per Day/Night with the same fixed amounts. Sum it up! add-on exists ($1 per $1) but its prize table is not on the page.",
+   "evidence": "https://www.idaholottery.com/games/draw/pick-3: 'Exact Order $500 ... Any Order 3 Way $160 ... Any Order 6 Way $80 ... Front Pair $50 ... Back Pair $50. Prize amounts listed are based on a $1 wager.' Page also shows 'Idaho Winners' table per Day/Night with the same fixed amounts. Sum it up! add-on exists ($1 per $1) but its prize table is not on the page. | Owner checked idaholottery.com: Sum it up! add-on ($1 per $1 played, not on Pair) prize table by sum.",
    "configMismatches": [
     "Amounts match.",
     "Missing tiers: front/back pair $50, exact/any; Sum it up! add-on not modeled (prize not shown on site)."
@@ -4945,7 +4945,7 @@
     "exact/any exact $3100/$2900/$2700/$2600, any $600/$400/$200/$100",
     "front/mid/back pair $50 (all $1)"
    ],
-   "evidence": "https://www.idaholottery.com/games/draw/pick-4: 'Exact Order $5000 ... Any Order 4 Way $1200 ... 6 Way $800 ... 12 Way $400 ... 24 Way $200 ... Front Pair $50 Mid Pair $50 Back Pair $50. Prize amounts listed are based on a $1 wager.'",
+   "evidence": "https://www.idaholottery.com/games/draw/pick-4: 'Exact Order $5000 ... Any Order 4 Way $1200 ... 6 Way $800 ... 12 Way $400 ... 24 Way $200 ... Front Pair $50 Mid Pair $50 Back Pair $50. Prize amounts listed are based on a $1 wager.' | Owner checked idaholottery.com: Sum it up! add-on ($1 per $1 played, not on Pair) prize table by sum.",
    "configMismatches": [
     "Amounts match.",
     "Missing tiers: front/mid/back pair $50, exact/any; Sum it up! not modeled."
@@ -4964,7 +4964,7 @@
     "exact/any 6-way $290/$40",
     "frontpair/backpair $50 (all $1)"
    ],
-   "evidence": "https://www.idaholottery.com/games/draw/pick-3: 'Exact Order $500 ... Any Order 3 Way $160 ... Any Order 6 Way $80 ... Front Pair $50 ... Back Pair $50. Prize amounts listed are based on a $1 wager.' Page also shows 'Idaho Winners' table per Day/Night with the same fixed amounts. Sum it up! add-on exists ($1 per $1) but its prize table is not on the page.",
+   "evidence": "https://www.idaholottery.com/games/draw/pick-3: 'Exact Order $500 ... Any Order 3 Way $160 ... Any Order 6 Way $80 ... Front Pair $50 ... Back Pair $50. Prize amounts listed are based on a $1 wager.' Page also shows 'Idaho Winners' table per Day/Night with the same fixed amounts. Sum it up! add-on exists ($1 per $1) but its prize table is not on the page. | Owner checked idaholottery.com: Sum it up! add-on ($1 per $1 played, not on Pair) prize table by sum.",
    "configMismatches": [
     "Amounts match.",
     "Missing tiers: front/back pair $50, exact/any; Sum it up! add-on not modeled (prize not shown on site)."
@@ -4984,7 +4984,7 @@
     "exact/any exact $3100/$2900/$2700/$2600, any $600/$400/$200/$100",
     "front/mid/back pair $50 (all $1)"
    ],
-   "evidence": "https://www.idaholottery.com/games/draw/pick-4: 'Exact Order $5000 ... Any Order 4 Way $1200 ... 6 Way $800 ... 12 Way $400 ... 24 Way $200 ... Front Pair $50 Mid Pair $50 Back Pair $50. Prize amounts listed are based on a $1 wager.'",
+   "evidence": "https://www.idaholottery.com/games/draw/pick-4: 'Exact Order $5000 ... Any Order 4 Way $1200 ... 6 Way $800 ... 12 Way $400 ... 24 Way $200 ... Front Pair $50 Mid Pair $50 Back Pair $50. Prize amounts listed are based on a $1 wager.' | Owner checked idaholottery.com: Sum it up! add-on ($1 per $1 played, not on Pair) prize table by sum.",
    "configMismatches": [
     "Amounts match.",
     "Missing tiers: front/mid/back pair $50, exact/any; Sum it up! not modeled."
