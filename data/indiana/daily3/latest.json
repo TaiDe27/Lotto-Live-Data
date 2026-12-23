@@ -1,17 +1,17 @@
 [
   {
     "game": "Daily 3",
-    "draw_date": "2026-12-22",
+    "draw_date": "2026-12-23",
     "session": "midday",
     "digits": [
-      6,
-      5,
-      6
+      2,
+      7,
+      2
     ],
-    "superball": 3,
+    "superball": 6,
     "next_draw_date": "2026-12-23",
-    "next_session": "midday",
-    "fetched_at": "2026-12-23T10:42:59.056366+00:00",
+    "next_session": "evening",
+    "fetched_at": "2026-12-23T18:41:03.969365+00:00",
     "source_url": "https://www.hoosierlottery.com/games/draw/daily-3/"
   },
   {
@@ -25,8 +25,23 @@
     ],
     "superball": 2,
     "next_draw_date": "2026-12-23",
+    "next_session": "evening",
+    "fetched_at": "2026-12-23T18:41:03.969560+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/daily-3/"
+  },
+  {
+    "game": "Daily 3",
+    "draw_date": "2026-12-22",
+    "session": "midday",
+    "digits": [
+      6,
+      5,
+      6
+    ],
+    "superball": 3,
+    "next_draw_date": "2026-12-23",
     "next_session": "midday",
-    "fetched_at": "2026-12-23T10:42:59.056482+00:00",
+    "fetched_at": "2026-12-23T10:42:59.056366+00:00",
     "source_url": "https://www.hoosierlottery.com/games/draw/daily-3/"
   },
   {
