@@ -374,7 +374,7 @@
     "0+1 $5",
     "2 (2 of 6, no Extra Shot) $1 - tier missing from config"
    ],
-   "evidence": "https://www.lotteryusa.com/illinois/lotto/ 'Prizes and odds' table: 6 Jackpot*, 5+Extra Shot 'Match 5 x 25*', 5 'Match 5*', 4+Extra Shot 'Match 4 x 25*', 4 'Match 4*', 3+ES $125, 3 $5, 2+ES $25, 2 $1, 1+ES $10, 0+ES $5; footnote quote: '*Prizes are pari-mutuel, so the amount can vary.' Lotto Million 1/2 are separate fixed $1 Million draws. No per-tier per-draw data on lotteryusa (only numbers + est. jackpot).",
+   "evidence": "https://www.lotteryusa.com/illinois/lotto/ 'Prizes and odds' table: 6 Jackpot*, 5+Extra Shot 'Match 5 x 25*', 5 'Match 5*', 4+Extra Shot 'Match 4 x 25*', 4 'Match 4*', 3+ES $125, 3 $5, 2+ES $25, 2 $1, 1+ES $10, 0+ES $5; footnote quote: '*Prizes are pari-mutuel, so the amount can vary.' Lotto Million 1/2 are separate fixed $1 Million draws. No per-tier per-draw data on lotteryusa (only numbers + est. jackpot). | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed; 2 of 6 is $2 (config had $1, fixed); Lotto Million 1/2: 6 of 6 = $1,000,000 each, shared if several winners",
    "configMismatches": [
     "5: config $2500 fixed, real pari-mutuel (varies)",
     "4: config $100 fixed, real pari-mutuel",
@@ -882,7 +882,7 @@
     "0+1 $10",
     "2+0 $2"
    ],
-   "evidence": "https://www.lotteryusa.com/montana/big-sky-bonus/ 'Prizes and odds': 4+Bonus 'Jackpot + $10'; 4 'Jackpot'; 3+Bonus '$20 + $10'; 3 $20; 2+Bonus '$2 + $10'; 2 $2; 1+Bonus $10; Bonus $10. Jackpot history shows variation.",
+   "evidence": "https://www.lotteryusa.com/montana/big-sky-bonus/ 'Prizes and odds': 4+Bonus 'Jackpot + $10'; 4 'Jackpot'; 3+Bonus '$20 + $10'; 3 $20; 2+Bonus '$2 + $10'; 2 $2; 1+Bonus $10; Bonus $10. Jackpot history shows variation. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed; ticket price $2 per play confirmed",
    "configMismatches": [
     "4+0: config jackpot=false, real = Jackpot (variable)",
     "3+1: config null, real $30",
@@ -905,7 +905,7 @@
     "3 $5",
     "2 $1"
    ],
-   "evidence": "https://www.lotteryusa.com/montana/montana-cash/ 'Prizes and odds': 5 Jackpot, 4 $200, 3 $5, 2 $1 (5 with Max Cash: 'Max Cash Jackpot').",
+   "evidence": "https://www.lotteryusa.com/montana/montana-cash/ 'Prizes and odds': 5 Jackpot, 4 $200, 3 $5, 2 $1 (5 with Max Cash: 'Max Cash Jackpot'). | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "4: config null, real $200",
     "3: config null, real $5",
@@ -924,7 +924,7 @@
     "3 $5",
     "2 $1"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ prize chart (Main Draw): \"5 Jackpot* / 4 $250* / 3 $5 / 2 $1 ... *Prizes may become pari-mutuel, so the amount can vary.\" Things to know: \"The jackpot starts at $100,000 and rolls over until someone wins. If there are too many second prize winners the prize may become pari-mutuel.\"",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ prize chart (Main Draw): \"5 Jackpot* / 4 $250* / 3 $5 / 2 $1 ... *Prizes may become pari-mutuel, so the amount can vary.\" Things to know: \"The jackpot starts at $100,000 and rolls over until someone wins. If there are too many second prize winners the prize may become pari-mutuel.\" | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "4: missing from config (real $250 set, may go pari-mutuel)",
     "3: missing from config (real $5)",
@@ -942,7 +942,7 @@
     "3 $12",
     "2 $3"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ Double Play chart: \"5 50,000* / 4 $500* / 3 $12 / 2 $3 ... *Prizes may become pari-mutuel, so the amount can vary.\" Top prize does NOT roll (\"chance to win up to $50,000\").",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-5/ Double Play chart: \"5 50,000* / 4 $500* / 3 $12 / 2 $3 ... *Prizes may become pari-mutuel, so the amount can vary.\" Top prize does NOT roll (\"chance to win up to $50,000\"). | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "5: config $50,000 matches, but it is a capped/pari-mutuel-if-needed prize, not a rolling jackpot (jackpot flag true is questionable)",
     "4: missing (real $500*)",
@@ -1085,7 +1085,7 @@
     "3 $10",
     "2 Free Quick Pick ticket"
    ],
-   "evidence": "https://www.lotteryusa.com/oklahoma/cash-5/ chart \"5 $25,000 / 4 $500 / 3 $10 / 2 Free Quick Pick Ticket\"; \"The top prize is $25,000... If there are more than five winning tickets, the winners will equally split $200,000.\" Latest-numbers list shows \"Top prize $25,000\" on every draw 12/13-12/21 (9 draws).",
+   "evidence": "https://www.lotteryusa.com/oklahoma/cash-5/ chart \"5 $25,000 / 4 $500 / 3 $10 / 2 Free Quick Pick Ticket\"; \"The top prize is $25,000... If there are more than five winning tickets, the winners will equally split $200,000.\" Latest-numbers list shows \"Top prize $25,000\" on every draw 12/13-12/21 (9 draws). | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed; Match 5 $25,000 is after taxes; more than 5 winners split $200,000 before taxes",
    "configMismatches": [
     "5: config null + jackpot=true, real fixed $25,000 (not a rolling jackpot)",
     "4: config null, real $500",
@@ -3724,7 +3724,7 @@
     "50/50 3-way: exact $330 / any $80; 50/50 6-way: exact $290 / any $40 ($1)",
     "Fireball ($1 wager, ticket cost $2): straight-with-Fireball (1 win) $180, box3way (1 win) $60, box6way (1 win) $30, pair (1 win) $18; multi-win combos per chart"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/pick-3/ 'Prizes and odds' table: '$1 Exact $500 ... Any Order 3-Way $160 ... Any Order 6-Way $80 ... Front Pair $50 ... Back Pair $50'. Fireball chart: https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-3-fireball-prizes-and-odds.pdf ('Exact 3 different Exact - 1 Win $1 $2 $180'; 'Any 3-Way 2 like Any - 1 Win $1 $2 $60'; 'Any 6-Way 3 different Any - 1 Win $1 $2 $30'). All amounts are fixed chart amounts; midday-3 page is the same game (Daytime session) sharing one chart. No pari-mutuel wording on page.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/pick-3/ 'Prizes and odds' table: '$1 Exact $500 ... Any Order 3-Way $160 ... Any Order 6-Way $80 ... Front Pair $50 ... Back Pair $50'. Fireball chart: https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-3-fireball-prizes-and-odds.pdf ('Exact 3 different Exact - 1 Win $1 $2 $180'; 'Any 3-Way 2 like Any - 1 Win $1 $2 $60'; 'Any 6-Way 3 different Any - 1 Win $1 $2 $30'). All amounts are fixed chart amounts; midday-3 page is the same game (Daytime session) sharing one chart. No pari-mutuel wording on page. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "Base amounts match ($500/$160/$80 at $1).",
     "matchKind is positionalDigitsWithAddOn but no Fireball tiers configured (Fireball 1-win: straight $180, box3way $60, box6way $30 at $1 base/$2 total).",
@@ -3745,7 +3745,7 @@
     "50/50 3-way: exact $330 / any $80; 50/50 6-way: exact $290 / any $40 ($1)",
     "Fireball ($1 wager, ticket cost $2): straight-with-Fireball (1 win) $180, box3way (1 win) $60, box6way (1 win) $30, pair (1 win) $18; multi-win combos per chart"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/pick-3/ 'Prizes and odds' table: '$1 Exact $500 ... Any Order 3-Way $160 ... Any Order 6-Way $80 ... Front Pair $50 ... Back Pair $50'. Fireball chart: https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-3-fireball-prizes-and-odds.pdf ('Exact 3 different Exact - 1 Win $1 $2 $180'; 'Any 3-Way 2 like Any - 1 Win $1 $2 $60'; 'Any 6-Way 3 different Any - 1 Win $1 $2 $30'). All amounts are fixed chart amounts; midday-3 page is the same game (Daytime session) sharing one chart. No pari-mutuel wording on page.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/pick-3/ 'Prizes and odds' table: '$1 Exact $500 ... Any Order 3-Way $160 ... Any Order 6-Way $80 ... Front Pair $50 ... Back Pair $50'. Fireball chart: https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-3-fireball-prizes-and-odds.pdf ('Exact 3 different Exact - 1 Win $1 $2 $180'; 'Any 3-Way 2 like Any - 1 Win $1 $2 $60'; 'Any 6-Way 3 different Any - 1 Win $1 $2 $30'). All amounts are fixed chart amounts; midday-3 page is the same game (Daytime session) sharing one chart. No pari-mutuel wording on page. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "Base amounts match ($500/$160/$80 at $1).",
     "matchKind is positionalDigitsWithAddOn but no Fireball tiers configured (Fireball 1-win: straight $180, box3way $60, box6way $30 at $1 base/$2 total).",
@@ -3767,7 +3767,7 @@
     "50/50 exact $3,100/$2,900/$2,700/$2,600 (4/6/12/24-way), any = box amount/2 ($1)",
     "Fireball ($1 wager, cost $2) 1-win: straight $1,350, box4way $340, box6way $224, box12way $112, box24way $56"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/pick-4/ table: '$1 Exact $5,000; Any 4-Way $1,200; Any 6-Way $800; Any 12-Way $400; Any 24-Way $200; Front/Back Pair $50'. Fireball PDF https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-4-fireball-prizes-and-odds.pdf ('Exact 4 different Exact - 1 Win $1 $2 $1,350'; 'Any 4-Way 3 like Any - 1 Win $1 $2 $340'; 'Any 6-Way ... 1 Win $1 $2 $224'; 'Any 12-Way ... 1 Win $1 $2 $112'; 'Any 24-Way ... 1 Win $1 $2 $56'). Midday-pick-4 page = same game.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/pick-4/ table: '$1 Exact $5,000; Any 4-Way $1,200; Any 6-Way $800; Any 12-Way $400; Any 24-Way $200; Front/Back Pair $50'. Fireball PDF https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-4-fireball-prizes-and-odds.pdf ('Exact 4 different Exact - 1 Win $1 $2 $1,350'; 'Any 4-Way 3 like Any - 1 Win $1 $2 $340'; 'Any 6-Way ... 1 Win $1 $2 $224'; 'Any 12-Way ... 1 Win $1 $2 $112'; 'Any 24-Way ... 1 Win $1 $2 $56'). Midday-pick-4 page = same game. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed; Pair + Fireball $14 per win, wins can add up",
    "configMismatches": [
     "Only 'straight' tier configured: missing box4way $1,200, box6way $800, box12way $400, box24way $200, pairs $50.",
     "positionalDigitsWithAddOn but no Fireball tiers (1-win straight $1,350, box 4/6/12/24-way $340/$224/$112/$56 at $1)."
@@ -3788,7 +3788,7 @@
     "50/50 exact $3,100/$2,900/$2,700/$2,600 (4/6/12/24-way), any = box amount/2 ($1)",
     "Fireball ($1 wager, cost $2) 1-win: straight $1,350, box4way $340, box6way $224, box12way $112, box24way $56"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/pick-4/ table: '$1 Exact $5,000; Any 4-Way $1,200; Any 6-Way $800; Any 12-Way $400; Any 24-Way $200; Front/Back Pair $50'. Fireball PDF https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-4-fireball-prizes-and-odds.pdf ('Exact 4 different Exact - 1 Win $1 $2 $1,350'; 'Any 4-Way 3 like Any - 1 Win $1 $2 $340'; 'Any 6-Way ... 1 Win $1 $2 $224'; 'Any 12-Way ... 1 Win $1 $2 $112'; 'Any 24-Way ... 1 Win $1 $2 $56'). Midday-pick-4 page = same game.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/pick-4/ table: '$1 Exact $5,000; Any 4-Way $1,200; Any 6-Way $800; Any 12-Way $400; Any 24-Way $200; Front/Back Pair $50'. Fireball PDF https://assets.lotteryusa.com/prizes-odds/north-carolina-pick-4-fireball-prizes-and-odds.pdf ('Exact 4 different Exact - 1 Win $1 $2 $1,350'; 'Any 4-Way 3 like Any - 1 Win $1 $2 $340'; 'Any 6-Way ... 1 Win $1 $2 $224'; 'Any 12-Way ... 1 Win $1 $2 $112'; 'Any 24-Way ... 1 Win $1 $2 $56'). Midday-pick-4 page = same game. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed; Pair + Fireball $14 per win, wins can add up",
    "configMismatches": [
     "Only 'straight' tier configured: missing box4way $1,200, box6way $800, box12way $400, box24way $200, pairs $50.",
     "positionalDigitsWithAddOn but no Fireball tiers (1-win straight $1,350, box 4/6/12/24-way $340/$224/$112/$56 at $1)."
@@ -3803,7 +3803,7 @@
     "$1 wager prize levels: $5,$7,$10,$15,$20,$25,$50,$100,$250 (multipliers 5,7,10,15,20,25,50,100,250x)",
     "$2 wager: $10,$14,... top $500; max prize $2,500 at $10"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed (same chart as all NC Cash Pop sessions)",
    "configMismatches": [
     "No tiers configured (tiers: []). Should be per-ticket printed multiplier 5x/7x/10x/15x/20x/25x/50x/100x/250x of wager (same model as in-cashpop)."
    ],
@@ -3817,7 +3817,7 @@
     "$1 wager prize levels: $5,$7,$10,$15,$20,$25,$50,$100,$250 (multipliers 5,7,10,15,20,25,50,100,250x)",
     "$2 wager: $10,$14,... top $500; max prize $2,500 at $10"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed (same chart as all NC Cash Pop sessions)",
    "configMismatches": [
     "No tiers configured (tiers: []). Should be per-ticket printed multiplier 5x/7x/10x/15x/20x/25x/50x/100x/250x of wager (same model as in-cashpop)."
    ],
@@ -3831,7 +3831,7 @@
     "$1 wager prize levels: $5,$7,$10,$15,$20,$25,$50,$100,$250 (multipliers 5,7,10,15,20,25,50,100,250x)",
     "$2 wager: $10,$14,... top $500; max prize $2,500 at $10"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed (same chart as all NC Cash Pop sessions)",
    "configMismatches": [
     "No tiers configured (tiers: []). Should be per-ticket printed multiplier 5x/7x/10x/15x/20x/25x/50x/100x/250x of wager (same model as in-cashpop)."
    ],
@@ -3845,7 +3845,7 @@
     "$1 wager prize levels: $5,$7,$10,$15,$20,$25,$50,$100,$250 (multipliers 5,7,10,15,20,25,50,100,250x)",
     "$2 wager: $10,$14,... top $500; max prize $2,500 at $10"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed (same chart as all NC Cash Pop sessions)",
    "configMismatches": [
     "No tiers configured (tiers: []). Should be per-ticket printed multiplier 5x/7x/10x/15x/20x/25x/50x/100x/250x of wager (same model as in-cashpop)."
    ],
@@ -3859,7 +3859,7 @@
     "$1 wager prize levels: $5,$7,$10,$15,$20,$25,$50,$100,$250 (multipliers 5,7,10,15,20,25,50,100,250x)",
     "$2 wager: $10,$14,... top $500; max prize $2,500 at $10"
    ],
-   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart.",
+   "evidence": "https://www.lotteryusa.com/north-carolina/cash-pop-midnight-money/ 'Prizes and odds Wager: $1 ... $5 1 in 2.07 ... $250 1 in 1,000 (odds of prize appearing on ticket)'; 'Prizes are assigned randomly based on your wager. Prizes can be 5 to 250 times your bet per POP. The maximum prize in Cash POP is $2,500.' Per-draw pages list only 'Top prize $250' every draw (cash-pop-morning-buzz). All 5 sessions share one chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "No tiers configured (tiers: []). Should be per-ticket printed multiplier 5x/7x/10x/15x/20x/25x/50x/100x/250x of wager (same model as in-cashpop)."
    ],
@@ -4427,7 +4427,7 @@
     "frontPair $50 ($1)",
     "backPair $50 ($1)"
    ],
-   "evidence": "https://www.lotteryusa.com/oklahoma/pick-3/ 'Prizes and odds Play Type Match Order Cost Prize Odds Straight Exact $1 $500 1 in 1,000 Box 3-Way Any $1 $160 1 in 333 Box 6-Way Any $1 $80 1 in 167 Front Pair Exact $1 $50 ... Back Pair Exact $1 $50'. Single nightly draw, $1 only.",
+   "evidence": "https://www.lotteryusa.com/oklahoma/pick-3/ 'Prizes and odds Play Type Match Order Cost Prize Odds Straight Exact $1 $500 1 in 1,000 Box 3-Way Any $1 $160 1 in 333 Box 6-Way Any $1 $80 1 in 167 Front Pair Exact $1 $50 ... Back Pair Exact $1 $50'. Single nightly draw, $1 only. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "straight basePrize null -> should be $500",
     "box3way basePrize null -> $160",
@@ -5611,7 +5611,7 @@
     "box6way-addon $30",
     "front/back pair addon $20"
    ],
-   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. $1: Straight $500, 3-Way Box $160, 6-Way Box $80, Front/Back Pair $50. FIREBALL $1: Straight $200, 3-Way Box $60, 6-Way Box $30, Pairs $20. Midday+Evening share chart.",
+   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. $1: Straight $500, 3-Way Box $160, 6-Way Box $80, Front/Back Pair $50. FIREBALL $1: Straight $200, 3-Way Box $60, 6-Way Box $30, Pairs $20. Midday+Evening share chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "straight-addon: config $250 vs official $200 ($1 Fireball)",
     "box3way-addon: config $80 vs official $60",
@@ -5633,7 +5633,7 @@
     "box6way-addon $30",
     "front/back pair addon $20"
    ],
-   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. $1: Straight $500, 3-Way Box $160, 6-Way Box $80, Front/Back Pair $50. FIREBALL $1: Straight $200, 3-Way Box $60, 6-Way Box $30, Pairs $20. Midday+Evening share chart.",
+   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. $1: Straight $500, 3-Way Box $160, 6-Way Box $80, Front/Back Pair $50. FIREBALL $1: Straight $200, 3-Way Box $60, 6-Way Box $30, Pairs $20. Midday+Evening share chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "straight-addon: config $250 vs official $200 ($1 Fireball)",
     "box3way-addon: config $80 vs official $60",
@@ -5657,7 +5657,7 @@
     "box12way-addon $120",
     "box24way-addon $60"
    ],
-   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. daily-4 $1: Straight $5,000, 4-Way $1,200, 6-Way $800, 12-Way $400, 24-Way $200. FIREBALL $1: Straight $1,500, 4-Way $360, 6-Way $240, 12-Way $120, 24-Way $60. Midday+Evening share chart.",
+   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. daily-4 $1: Straight $5,000, 4-Way $1,200, 6-Way $800, 12-Way $400, 24-Way $200. FIREBALL $1: Straight $1,500, 4-Way $360, 6-Way $240, 12-Way $120, 24-Way $60. Midday+Evening share chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "box24way-addon: config $80 vs official $60 ($1 Fireball)"
    ],
@@ -5678,7 +5678,7 @@
     "box12way-addon $120",
     "box24way-addon $60"
    ],
-   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. daily-4 $1: Straight $5,000, 4-Way $1,200, 6-Way $800, 12-Way $400, 24-Way $200. FIREBALL $1: Straight $1,500, 4-Way $360, 6-Way $240, 12-Way $120, 24-Way $60. Midday+Evening share chart.",
+   "evidence": "Verified site https://www.lotteryusa.com/illinois/daily-3/ (and /daily-4/) 'Prizes and odds' + 'Plus FIREBALL prizes and odds' tables, set amounts per wager $0.50-$5; Plus FIREBALL table 'shows only the additional cost'. daily-4 $1: Straight $5,000, 4-Way $1,200, 6-Way $800, 12-Way $400, 24-Way $200. FIREBALL $1: Straight $1,500, 4-Way $360, 6-Way $240, 12-Way $120, 24-Way $60. Midday+Evening share chart. | Owner checked against the official state lottery site on 2026-12-22 (site blocks automated access): amounts confirmed",
    "configMismatches": [
     "box24way-addon: config $80 vs official $60 ($1 Fireball)"
    ],

@@ -636,7 +636,7 @@
         {
           "tierKey": "2",
           "label": "2 of 6",
-          "basePrize": 1,
+          "basePrize": 2,
           "isJackpotTier": false,
           "odds": "1 in 8.3",
           "multiplierPrizes": null
@@ -720,15 +720,31 @@
         {
           "tierKey": "2+0",
           "label": "2 of 6",
-          "basePrize": 1,
+          "basePrize": 2,
           "isJackpotTier": false,
           "odds": null,
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "million1-6",
+          "label": "Lotto Million 1: 6 of 6",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "odds": "1 in 15,890,700",
+          "multiplierPrizes": null
+        },
+        {
+          "tierKey": "million2-6",
+          "label": "Lotto Million 2: 6 of 6",
+          "basePrize": 1000000,
+          "isJackpotTier": false,
+          "odds": "1 in 15,890,700",
           "multiplierPrizes": null
         }
       ],
       "buyTicketBaseURLs": {},
       "jackpotDescription": "The jackpot starts at $2 million and grows until it's won.",
-      "payoutNote": "Extra Shot is a $1 add-on with an independently drawn 1-25 number; it never affects the jackpot. Match 5 and Match 4 prizes (with or without Extra Shot) are pari-mutuel and vary each draw. The two Lotto Million draws are not modeled.",
+      "payoutNote": "Extra Shot is a $1 add-on with an independently drawn 1-25 number; it never affects the jackpot or the Lotto Million prizes. Match 5 and Match 4 prizes (with or without Extra Shot) are pari-mutuel and vary each draw; with Extra Shot they are 25 times the base prize. Every play is also entered in two separate Lotto Million drawings: matching all 6 in either wins $1,000,000, shared equally if there are several winners (shown for reference; the app checks the main draw only).",
       "liveMapping": {
         "sourceURL": "https://cdn.jsdelivr.net/gh/TaiDe27/Lotto-Live-Data@main/data/illinois/lotto/latest.json",
         "cachePath": "live/il-lotto/latest.json",
