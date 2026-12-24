@@ -1,6 +1,23 @@
 [
   {
     "game": "Hoosier Lotto",
+    "draw_date": "2026-12-23",
+    "numbers": [
+      3,
+      4,
+      7,
+      10,
+      43,
+      46
+    ],
+    "jackpot_amount": "$1,600,000",
+    "fetched_at": "2026-12-24T04:31:03.808499+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/hoosier-lotto/",
+    "next_draw_date": "2026-12-26",
+    "next_jackpot_amount": 1600000
+  },
+  {
+    "game": "Hoosier Lotto",
     "draw_date": "2026-12-19",
     "numbers": [
       14,
