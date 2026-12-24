@@ -1,5 +1,5 @@
 """
-Illinois Lotto 抓取 — lotteryusa.com
+Illinois Lotto 抓取 — lottery.net (2026-12-24 起；之前是 lotteryusa.com，11-13 起一直 403)
 
 合规说明：illinoislottery.com 官网整站(含它自己的移动端API域名mapp.illinoislottery.com)
 挂着Cloudflare managed challenge(用本脚本UA和标准浏览器UA都试过，都是403 cf-mitigated:
@@ -55,7 +55,7 @@ USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36
 REQUEST_TIMEOUT_SEC = 15
 MAX_RETRIES = 3
 RETRY_BACKOFF_SEC = 5
-FETCH_COUNT = 10
+FETCH_COUNT = 30
 MAX_HISTORY = 100
 
 OUTPUT_DIR = Path("data")
@@ -79,62 +79,136 @@ class LottoResult:
         return dataclasses.asdict(self)
 
 
-def fetch() -> list[LottoResult]:
-    import requests
-    from bs4 import BeautifulSoup
+LOTTERYNET_NUMBERS_URL = "https://www.lottery.net/illinois/lotto/numbers"
+LOTTERYNET_GAME_URL = "https://www.lottery.net/illinois/lotto"
+WEEKDAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 
+
+def compact_money(raw: Optional[str]) -> Optional[str]:
+    """"$5,450,000" -> "5.45 Million" (the compactWords format the app/site configs expect)."""
+    if not raw:
+        return None
+    words = parse_money(raw)
+    if words and re.search(r"[A-Za-z]", words):
+        return words
+    digits = re.sub(r"[^\d.]", "", raw)
+    if not digits:
+        return None
+    value = float(digits)
+    if value >= 1_000_000:
+        return f"{value / 1_000_000:.2f}".rstrip("0").rstrip(".") + " Million"
+    return f"{value:,.0f}"
+
+
+def _get(url: str) -> str:
+    import requests
+    resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT_SEC)
+    resp.raise_for_status()
+    return resp.text
+
+
+def parse_next_draw(game_html: str, latest_draw: str) -> dict:
+    """lottery.net's game page shows e.g. "Thursday's Estimated Jackpot: $5.6 Million". The next draw is the
+    first day with that weekday after the latest result."""
+    m = re.search(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)'s Estimated Jackpot:\s*</div>\s*<div[^>]*heroJackpot[^>]*>\s*([^<]+?)\s*<", game_html)
+    if not m:
+        return {"next_draw_date": None, "next_jackpot_amount": None}
+    target = WEEKDAYS.index(m.group(1))
+    day = dt.date.fromisoformat(latest_draw) + dt.timedelta(days=1)
+    while day.weekday() != target:
+        day += dt.timedelta(days=1)
+    amount = parse_money(m.group(2))
+    return {"next_draw_date": day.isoformat(), "next_jackpot_amount": f"${amount}" if amount else None}
+
+
+def parse_numbers_page(page_html: str) -> list[dict]:
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(page_html, "html.parser")
+    out = []
+    for box in soup.select("div.resultBox"):
+        date_el = box.select_one(".resultDate")
+        if not date_el:
+            continue
+        date_text = " ".join(date_el.get_text(" ", strip=True).split()[1:])  # drop the weekday
+        try:
+            draw_date = dt.datetime.strptime(date_text, "%B %d, %Y").strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+        ball_lists = box.select("ul.balls")
+        if not ball_lists:
+            continue
+        main = ball_lists[0]
+        numbers = [int(li.get_text(strip=True)) for li in main.select("li.ball")]
+        extra = main.select_one("li.extra-shot")
+        millions = [[int(li.get_text(strip=True)) for li in ul.select("li.ball")] or None for ul in ball_lists[1:3]]
+        jackpot_el = box.select_one(".resultJackpotAmount span")
+        out.append({
+            "draw_date": draw_date,
+            "numbers": numbers,
+            "bonus_number": int(extra.get_text(strip=True)) if extra else None,
+            "jackpot_amount": compact_money(jackpot_el.get_text(strip=True)) if jackpot_el else None,
+            "lotto_million_1": millions[0] if len(millions) > 0 else None,
+            "lotto_million_2": millions[1] if len(millions) > 1 else None,
+        })
+    return out
+
+
+def parse_year_page(page_html: str) -> list[dict]:
+    """/illinois/lotto/numbers/<year>: one <tr> per draw (date, ball lists, winners, jackpot), newest first."""
+    from bs4 import BeautifulSoup
+    soup = BeautifulSoup(page_html, "html.parser")
+    out = []
+    for tr in soup.select("tr"):
+        date_td = tr.select_one("td.colour")
+        if not date_td:
+            continue
+        try:
+            draw_date = dt.datetime.strptime(date_td.get_text(strip=True), "%B %d, %Y").strftime("%Y-%m-%d")
+        except ValueError:
+            continue
+        ball_lists = tr.select("ul.balls")
+        if not ball_lists:
+            continue
+        main = ball_lists[0]
+        extra = main.select_one("li.extra-shot")
+        millions = [[int(li.get_text(strip=True)) for li in ul.select("li.ball")] or None for ul in ball_lists[1:3]]
+        jackpot_td = tr.select_one('td[data-title="Jackpot"]')
+        out.append({
+            "draw_date": draw_date,
+            "numbers": [int(li.get_text(strip=True)) for li in main.select("li.ball")],
+            "bonus_number": int(extra.get_text(strip=True)) if extra else None,
+            "jackpot_amount": compact_money(jackpot_td.get_text(strip=True)) if jackpot_td else None,
+            "lotto_million_1": millions[0] if len(millions) > 0 else None,
+            "lotto_million_2": millions[1] if len(millions) > 1 else None,
+        })
+    return out
+
+
+def fetch() -> list[LottoResult]:
+    """2026-12-24: source moved from lotteryusa.com (403 on every request since 2026-11-13) to lottery.net,
+    whose robots.txt allows these pages and which serves them as plain HTML. Same output fields."""
     last_err = None
     for attempt in range(1, MAX_RETRIES + 1):
         try:
-            resp = requests.get(URL, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT_SEC)
-            resp.raise_for_status()
-            soup = BeautifulSoup(resp.text, "html.parser")
-            rows = soup.select("tr.c-draw-card")[:FETCH_COUNT]
+            rows = parse_numbers_page(_get(LOTTERYNET_NUMBERS_URL))
             if not rows:
-                raise ValueError("页面里没找到任何 c-draw-card 开奖记录行")
-
-            next_draw = lu.parse_next_draw_info(resp.text)
-
-            results = []
-            for row in rows:
-                date_el = row.select_one(".c-draw-card__draw-date-sub")
-                if not date_el:
-                    continue
-                draw_date = iso_date(date_el.get_text(strip=True))
-
-                ball_boxes = row.select(".c-draw-card__ball-box")
-                if not ball_boxes:
-                    continue
-                jackpot_box = ball_boxes[0]  # "Jackpot" box
-                balls = jackpot_box.select("li.c-ball")
-                numbers = [int(b.get_text(strip=True)) for b in balls]
-                bonus_el = jackpot_box.select_one(".c-result__bonus .c-ball")
-                bonus_number = int(bonus_el.get_text(strip=True)) if bonus_el else None
-
-                def read_million_box(box) -> Optional[list[int]]:
-                    nums = [int(b.get_text(strip=True)) for b in box.select("li.c-ball")]
-                    return nums or None
-
-                lotto_million_1 = read_million_box(ball_boxes[1]) if len(ball_boxes) > 1 else None
-                lotto_million_2 = read_million_box(ball_boxes[2]) if len(ball_boxes) > 2 else None
-
-                prize_el = row.select_one(".c-draw-card__prize-value")
-                jackpot_amount = parse_money(prize_el.get_text(strip=True)) if prize_el else None
-
-                results.append(LottoResult(
-                    game="Lotto",
-                    draw_date=draw_date,
-                    numbers=numbers,
-                    bonus_number=bonus_number,
-                    jackpot_amount=jackpot_amount,
-                    lotto_million_1=lotto_million_1,
-                    lotto_million_2=lotto_million_2,
-                    fetched_at=dt.datetime.now(dt.timezone.utc).isoformat(),
-                    source_url=URL,
-                    next_draw_date=next_draw["next_draw_date"],
-                    next_jackpot_amount=next_draw["next_jackpot_amount"],
-                ))
-            return results
+                raise ValueError("lottery.net numbers page had no result boxes")
+            # The numbers page only lists the last ~12 draws; the year page fills any longer gap.
+            try:
+                seen = {r["draw_date"] for r in rows}
+                year = rows[0]["draw_date"][:4]
+                rows += [r for r in parse_year_page(_get(f"{LOTTERYNET_NUMBERS_URL}/{year}")) if r["draw_date"] not in seen]
+            except Exception as e:  # noqa: BLE001
+                log.warning("year page unavailable (latest draws still saved): %s", e)
+            rows = sorted(rows, key=lambda r: r["draw_date"], reverse=True)[:FETCH_COUNT]
+            try:
+                next_draw = parse_next_draw(_get(LOTTERYNET_GAME_URL), rows[0]["draw_date"])
+            except Exception as e:  # noqa: BLE001
+                log.warning("next-draw info unavailable: %s", e)
+                next_draw = {"next_draw_date": None, "next_jackpot_amount": None}
+            now = dt.datetime.now(dt.timezone.utc).isoformat()
+            return [LottoResult(game="Lotto", fetched_at=now, source_url=LOTTERYNET_NUMBERS_URL, **r, **next_draw)
+                    for r in rows]
         except Exception as e:  # noqa: BLE001
             last_err = e
             log.warning("第 %d 次尝试失败: %s", attempt, e)
@@ -168,7 +242,7 @@ def save_results(results: list[LottoResult]) -> Path:
     new_keys = {e["draw_date"] for e in new_entries}
     history = [h for h in history if h.get("draw_date") not in new_keys]
 
-    merged = new_entries + history
+    merged = sorted(new_entries + history, key=lambda e: e.get("draw_date") or "", reverse=True)
     merged = merged[:MAX_HISTORY]
 
     out_path.write_text(json.dumps(merged, ensure_ascii=False, indent=2))
