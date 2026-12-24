@@ -316,7 +316,9 @@ def main():
         ("Pick 3", lambda: scrape_pick_with_fireball(1050, "pick3", "Pick 3", "pick3", 3)),
         ("Pick 4", lambda: scrape_pick_with_fireball(1040, "pick4", "Pick 4", "pick4", 4)),
         ("Pick 5", lambda: scrape_pick_with_fireball(1035, "pick5", "Pick 5", "pick5", 5)),
-        ("Cash Pop", scrape_cash_pop),
+        # Cash Pop: Virginia moved it to a drawing every 4 minutes on 2026-11-16 (no session names
+        # in downloadall any more), so the 5-session model no longer fits; the game was taken out of
+        # data/virginia/config.json until it is rebuilt as a fast-draw game. scrape_cash_pop() kept.
     ]
     for name, fn in jobs:
         try:
