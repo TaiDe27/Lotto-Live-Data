@@ -2,6 +2,19 @@
   {
     "game": "Pick 4",
     "draw_date": "2026-12-23",
+    "session": "evening",
+    "digits": [
+      7,
+      3,
+      9,
+      9
+    ],
+    "fetched_at": "2026-12-24T03:22:18.540920+00:00",
+    "source_url": "https://www.idaholottery.com/games/draw/pick-4"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-23",
     "session": "midday",
     "digits": [
       1,
@@ -9,7 +22,7 @@
       0,
       2
     ],
-    "fetched_at": "2026-12-23T21:52:02.430563+00:00",
+    "fetched_at": "2026-12-24T03:22:18.540920+00:00",
     "source_url": "https://www.idaholottery.com/games/draw/pick-4"
   },
   {
