@@ -2,13 +2,25 @@
   {
     "game": "Daily 3",
     "draw_date": "2026-12-23",
+    "session": "evening",
+    "digits": [
+      6,
+      7,
+      7
+    ],
+    "fetched_at": "2026-12-24T00:55:04.324591+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Daily 3",
+    "draw_date": "2026-12-23",
     "session": "midday",
     "digits": [
       0,
       7,
       8
     ],
-    "fetched_at": "2026-12-23T19:07:07.864622+00:00",
+    "fetched_at": "2026-12-24T00:55:04.324574+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -1185,18 +1197,6 @@
       6
     ],
     "fetched_at": "2026-12-23T07:34:16.248619+00:00",
-    "source_url": "https://api.michiganlottery.com/api"
-  },
-  {
-    "game": "Daily 3",
-    "draw_date": "2026-11-03",
-    "session": "evening",
-    "digits": [
-      2,
-      5,
-      7
-    ],
-    "fetched_at": "2026-12-23T07:34:18.116819+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   }
 ]
