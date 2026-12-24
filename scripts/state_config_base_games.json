@@ -1820,7 +1820,7 @@
       "specialCount": 0,
       "price": 2
     },
-    "drawSchedule": "Daily ~21:00 CT (synced to a fixed Central-time slot, not Arizona's own clock)",
+    "drawSchedule": "Daily 7:00 PM MST",
     "payoutTable": [
       {
         "tierKey": "6",
@@ -3547,7 +3547,7 @@
       "specialCount": 0,
       "price": 1
     },
-    "drawSchedule": "Daily ~12:30 PM ET",
+    "drawSchedule": "Daily 1:57 PM ET",
     "payoutTable": [
       {
         "tierKey": "straight",
@@ -3736,7 +3736,7 @@
       "specialCount": 0,
       "price": 1
     },
-    "drawSchedule": "Daily ~9:50 PM ET",
+    "drawSchedule": "Daily 10:29 PM ET",
     "payoutTable": [
       {
         "tierKey": "straight",
@@ -3925,7 +3925,7 @@
       "specialCount": 0,
       "price": 1
     },
-    "drawSchedule": "Daily ~12:30 PM ET",
+    "drawSchedule": "Daily 1:57 PM ET",
     "payoutTable": [
       {
         "tierKey": "straight",
@@ -4150,7 +4150,7 @@
       "specialCount": 0,
       "price": 1
     },
-    "drawSchedule": "Daily ~9:50 PM ET",
+    "drawSchedule": "Daily 10:29 PM ET",
     "payoutTable": [
       {
         "tierKey": "straight",
@@ -15434,7 +15434,7 @@
         "truncateToLength": null,
         "timeZoneIdentifier": "America/Chicago",
         "anchorHour": 21,
-        "anchorMinute": 0,
+        "anchorMinute": 10,
         "anchorHourBySession": null,
         "sessionField": null
       },
@@ -32072,7 +32072,7 @@
         "truncateToLength": null,
         "timeZoneIdentifier": "America/Chicago",
         "anchorHour": 21,
-        "anchorMinute": 10,
+        "anchorMinute": 0,
         "anchorHourBySession": null,
         "sessionField": null
       },
@@ -41752,7 +41752,7 @@
       "specialRangeUpper": 38,
       "specialName": "Extra Ball"
     },
-    "drawSchedule": "Mon/Thu 9:00 PM ET",
+    "drawSchedule": "Mon/Thu 7:29 PM ET",
     "payoutTable": [
       {
         "tierKey": "5+1",
@@ -43491,7 +43491,7 @@
         "dateFormat": "yyyy-MM-dd",
         "truncateToLength": null,
         "timeZoneIdentifier": "America/New_York",
-        "anchorHour": 22,
+        "anchorHour": 23,
         "anchorMinute": 30,
         "anchorHourBySession": null,
         "sessionField": null
