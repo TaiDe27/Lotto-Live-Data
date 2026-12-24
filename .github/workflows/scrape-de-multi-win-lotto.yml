@@ -41,8 +41,8 @@ jobs:
           until git push; do
             attempt=$((attempt + 1))
             if [ "$attempt" -gt "$max_retries" ]; then
-              echo "::error::git push failed after $max_retries retries (push race with another workflow)"
-              exit 1
+              echo "::warning::git push failed after $max_retries retries (push race with another workflow); the next run will save it"
+              break
             fi
             wait_seconds=$(( (RANDOM % 241) + 60 ))
             echo "git push rejected (likely a race with another workflow) - retry ${attempt}/${max_retries} in ${wait_seconds}s"
@@ -54,8 +54,13 @@ jobs:
         run: |
           REPO="${{ github.repository }}"
           curl -s "https://purge.jsdelivr.net/gh/${REPO}@main/data/delaware/multi-win-lotto/latest.json"
-      - name: Fail job if scraper reported errors
-        if: steps.scrape.outcome == 'failure'
+      # Fail only when the data is actually stale (scripts/check_stale.py, 2026-12-24), not whenever one request
+      # failed - a later run usually fills the gap within minutes. Scraper errors still show as a warning.
+      - name: Fail only if data is stale
+        if: always()
         run: |
-          echo "::error::scraper reported 1+ game failures this run (see 'Run Delaware Multi-Win Lotto scraper' step log) - any games that DID succeed were still committed above"
-          exit 1
+          if [ "${{ steps.scrape.outcome }}" = "failure" ]; then
+            echo "::warning::scraper reported 1+ game failures this run (see the scraper step log); checking whether data is stale"
+          fi
+          git fetch -q origin main
+          python3 scripts/check_stale.py .github/workflows/scrape-de-multi-win-lotto.yml

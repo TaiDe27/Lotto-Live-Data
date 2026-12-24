@@ -55,8 +55,8 @@ jobs:
           until git push; do
             attempt=$((attempt + 1))
             if [ "$attempt" -gt "$max_retries" ]; then
-              echo "::error::git push failed after $max_retries retries (push race with another workflow)"
-              exit 1
+              echo "::warning::git push failed after $max_retries retries (push race with another workflow); the next run will save it"
+              break
             fi
             # Another workflow likely pushed to main between our checkout and
             # our push (several scrapers share the same offsetsMinutes in
@@ -73,8 +73,13 @@ jobs:
         run: |
           REPO="${{ github.repository }}"
           curl -s "https://purge.jsdelivr.net/gh/${REPO}@main/data/multistate/powerball/latest.json"
-      - name: Fail job if scraper reported errors
-        if: steps.scrape.outcome == 'failure'
+      # Fail only when the data is actually stale (scripts/check_stale.py, 2026-12-24), not whenever one request
+      # failed - a later run usually fills the gap within minutes. Scraper errors still show as a warning.
+      - name: Fail only if data is stale
+        if: always()
         run: |
-          echo "::error::scraper reported 1+ game failures this run (see 'Run Powerball scraper' step log) - any games that DID succeed were still committed above"
-          exit 1
+          if [ "${{ steps.scrape.outcome }}" = "failure" ]; then
+            echo "::warning::scraper reported 1+ game failures this run (see the scraper step log); checking whether data is stale"
+          fi
+          git fetch -q origin main
+          python3 scripts/check_stale.py .github/workflows/scrape-powerball.yml
