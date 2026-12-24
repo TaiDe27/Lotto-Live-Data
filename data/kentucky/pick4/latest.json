@@ -1,6 +1,19 @@
 [
   {
     "game": "Pick 4",
+    "draw_date": "2026-12-24",
+    "session": "midday",
+    "digits": [
+      1,
+      4,
+      3,
+      7
+    ],
+    "fetched_at": "2026-12-24T18:43:02.863804+00:00",
+    "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
+  },
+  {
+    "game": "Pick 4",
     "draw_date": "2026-12-23",
     "session": "evening",
     "digits": [
@@ -9,7 +22,7 @@
       3,
       7
     ],
-    "fetched_at": "2026-12-24T10:43:03.702038+00:00",
+    "fetched_at": "2026-12-24T18:43:02.863822+00:00",
     "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
   },
   {
