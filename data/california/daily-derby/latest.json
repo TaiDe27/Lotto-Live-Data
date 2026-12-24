@@ -1,6 +1,63 @@
 [
   {
     "game": "Daily Derby",
+    "draw_date": "2026-12-23",
+    "draw_number": "10565",
+    "first_place": "08 - Gorgeous George",
+    "second_place": "09 - Winning Spirit",
+    "third_place": "07 - Eureka",
+    "derby_positions": [
+      8,
+      9,
+      7
+    ],
+    "race_time": "1:49.12",
+    "tiers": [
+      {
+        "label": "Grand Prize",
+        "winners": 0,
+        "prize": "$83,598"
+      },
+      {
+        "label": "Exacta / RT",
+        "winners": 0,
+        "prize": "$90"
+      },
+      {
+        "label": "Win / RT",
+        "winners": 1,
+        "prize": "$72"
+      },
+      {
+        "label": "Race Time",
+        "winners": 19,
+        "prize": "$69"
+      },
+      {
+        "label": "Trifecta",
+        "winners": 21,
+        "prize": "$475"
+      },
+      {
+        "label": "Exacta",
+        "winners": 207,
+        "prize": "$21"
+      },
+      {
+        "label": "Win",
+        "winners": 2063,
+        "prize": "$3"
+      }
+    ],
+    "grand_prize_winners": 0,
+    "grand_prize_amount": "$83,598",
+    "next_draw_date": "2026-12-24",
+    "next_jackpot_estimate": "$84,000",
+    "fetched_at": "2026-12-24T02:57:02.429317+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-derby"
+  },
+  {
+    "game": "Daily Derby",
     "draw_date": "2026-12-22",
     "draw_number": "10564",
     "first_place": "10 - Solid Gold",
