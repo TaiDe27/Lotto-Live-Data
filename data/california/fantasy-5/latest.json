@@ -1,6 +1,45 @@
 [
   {
     "game": "Fantasy 5",
+    "draw_date": "2026-12-23",
+    "draw_number": "12100",
+    "numbers": [
+      3,
+      18,
+      23,
+      29,
+      39
+    ],
+    "jackpot_amount": "$168,064",
+    "tiers": [
+      {
+        "label": "Matched 5 of 5 numbers",
+        "winners": 2,
+        "prize": "$168,064"
+      },
+      {
+        "label": "Matched 4 of 5 numbers",
+        "winners": 247,
+        "prize": "$423"
+      },
+      {
+        "label": "Matched 3 of 5 numbers",
+        "winners": 8913,
+        "prize": "$14"
+      },
+      {
+        "label": "Matched 2 of 5 numbers",
+        "winners": 95063,
+        "prize": "Free play"
+      }
+    ],
+    "fetched_at": "2026-12-24T02:55:05.683441+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/fantasy-5",
+    "next_draw_date": "2026-12-25",
+    "next_jackpot_amount": "$71,000"
+  },
+  {
+    "game": "Fantasy 5",
     "draw_date": "2026-12-22",
     "draw_number": "12099",
     "numbers": [
