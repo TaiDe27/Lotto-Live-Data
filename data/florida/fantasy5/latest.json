@@ -9,7 +9,7 @@
       28,
       29
     ],
-    "fetched_at": "2026-12-24T04:37:59.915718+00:00",
+    "fetched_at": "2026-12-24T04:58:02.334779+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "midday",
     "next_jackpot_amount": "$200,000",
@@ -37,6 +37,45 @@
       }
     ],
     "jackpot_amount": "62398.97"
+  },
+  {
+    "game": "FANTASY 5",
+    "draw_date": "2026-12-23",
+    "numbers": [
+      3,
+      4,
+      12,
+      32,
+      35
+    ],
+    "fetched_at": "2026-12-24T04:58:02.334779+00:00",
+    "source_url": "https://floridalottery.com/",
+    "session": "evening",
+    "next_jackpot_amount": "$200,000",
+    "next_draw_date": "2026-12-25",
+    "tiers": [
+      {
+        "PrizeLevel": "5-of-5",
+        "PrizeAmount": "121290.6",
+        "Winners": 1
+      },
+      {
+        "PrizeLevel": "4-of-5",
+        "PrizeAmount": "171.5",
+        "Winners": 114
+      },
+      {
+        "PrizeLevel": "3-of-5",
+        "PrizeAmount": "11.5",
+        "Winners": 4753
+      },
+      {
+        "PrizeLevel": "2-of-5",
+        "PrizeAmount": "Free Ticket",
+        "Winners": 51267
+      }
+    ],
+    "jackpot_amount": "121290.6"
   },
   {
     "game": "FANTASY 5",
