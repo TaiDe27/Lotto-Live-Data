@@ -5,7 +5,7 @@
     "numbers": [
       2
     ],
-    "fetched_at": "2026-12-24T10:58:03.659239+00:00",
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "mor"
   },
@@ -15,7 +15,7 @@
     "numbers": [
       2
     ],
-    "fetched_at": "2026-12-24T10:58:03.659239+00:00",
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "mat"
   },
@@ -25,7 +25,7 @@
     "numbers": [
       11
     ],
-    "fetched_at": "2026-12-24T10:58:03.659239+00:00",
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "aft"
   },
@@ -35,7 +35,7 @@
     "numbers": [
       14
     ],
-    "fetched_at": "2026-12-24T10:58:03.659239+00:00",
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "eve"
   },
@@ -45,9 +45,29 @@
     "numbers": [
       9
     ],
-    "fetched_at": "2026-12-24T10:58:03.659239+00:00",
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "lat"
+  },
+  {
+    "game": "CASH POP",
+    "draw_date": "2026-12-24",
+    "numbers": [
+      15
+    ],
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
+    "source_url": "https://floridalottery.com/",
+    "session": "mor"
+  },
+  {
+    "game": "CASH POP",
+    "draw_date": "2026-12-24",
+    "numbers": [
+      4
+    ],
+    "fetched_at": "2026-12-24T18:26:03.954641+00:00",
+    "source_url": "https://floridalottery.com/",
+    "session": "mat"
   },
   {
     "game": "CASH POP",
@@ -978,25 +998,5 @@
     "fetched_at": "2026-11-01T03:37:58.307601+00:00",
     "source_url": "https://floridalottery.com/",
     "session": "mat"
-  },
-  {
-    "game": "CASH POP",
-    "draw_date": "2026-10-30",
-    "numbers": [
-      4
-    ],
-    "fetched_at": "2026-11-01T03:37:58.307601+00:00",
-    "source_url": "https://floridalottery.com/",
-    "session": "aft"
-  },
-  {
-    "game": "CASH POP",
-    "draw_date": "2026-10-30",
-    "numbers": [
-      4
-    ],
-    "fetched_at": "2026-11-01T03:37:58.307601+00:00",
-    "source_url": "https://floridalottery.com/",
-    "session": "eve"
   }
 ]
