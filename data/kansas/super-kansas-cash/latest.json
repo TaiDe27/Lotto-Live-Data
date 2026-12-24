@@ -1,6 +1,23 @@
 [
   {
     "game": "Super Kansas Cash",
+    "draw_date": "2026-12-23",
+    "numbers": [
+      6,
+      17,
+      22,
+      23,
+      31
+    ],
+    "cash_ball": 23,
+    "jackpot_amount": 250000.0,
+    "next_draw_date": "2026-12-26",
+    "next_jackpot_amount": 260000,
+    "fetched_at": "2026-12-24T03:33:01.480302+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=8&jackpotStatus=COMPLETE&page=0&size=100&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Super Kansas Cash",
     "draw_date": "2026-11-18",
     "numbers": [
       1,
