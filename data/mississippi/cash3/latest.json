@@ -1,5 +1,19 @@
 [
   {
+    "draw_date": "2026-12-24",
+    "session": "midday",
+    "numbers": [
+      4,
+      7,
+      3
+    ],
+    "fireball": 9,
+    "fetched_at": "2026-12-24T20:51:02.443713+00:00",
+    "source_url": "https://www.mslottery.com/games/cash-3/",
+    "next_draw_date": "2026-12-24",
+    "next_session": "evening"
+  },
+  {
     "draw_date": "2026-12-23",
     "session": "evening",
     "numbers": [
@@ -8,10 +22,10 @@
       1
     ],
     "fireball": 1,
-    "fetched_at": "2026-12-24T10:11:06.280018+00:00",
+    "fetched_at": "2026-12-24T20:51:02.443824+00:00",
     "source_url": "https://www.mslottery.com/games/cash-3/",
     "next_draw_date": "2026-12-24",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-23",
