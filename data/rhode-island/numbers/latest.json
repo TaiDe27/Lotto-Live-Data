@@ -1,5 +1,20 @@
 [
   {
+    "draw_date": "2026-12-24",
+    "session": "midday",
+    "digits": [
+      "2",
+      "3",
+      "5",
+      "7"
+    ],
+    "draw_id": "21837",
+    "fetched_at": "2026-12-24T18:51:25.910394+00:00",
+    "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
+    "next_draw_date": "2026-12-24",
+    "next_session": "evening"
+  },
+  {
     "draw_date": "2026-12-23",
     "session": "evening",
     "digits": [
@@ -9,10 +24,10 @@
       "3"
     ],
     "draw_id": "21836",
-    "fetched_at": "2026-12-24T07:10:00.906642+00:00",
+    "fetched_at": "2026-12-24T18:51:25.910394+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
     "next_draw_date": "2026-12-24",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-23",
@@ -24,10 +39,10 @@
       "8"
     ],
     "draw_id": "21835",
-    "fetched_at": "2026-12-24T07:10:00.906642+00:00",
+    "fetched_at": "2026-12-24T18:51:25.910394+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
     "next_draw_date": "2026-12-24",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-22",
@@ -39,10 +54,10 @@
       "9"
     ],
     "draw_id": "21834",
-    "fetched_at": "2026-12-24T07:10:00.906642+00:00",
+    "fetched_at": "2026-12-24T18:51:25.910394+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
     "next_draw_date": "2026-12-24",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-22",
@@ -54,10 +69,10 @@
       "9"
     ],
     "draw_id": "21833",
-    "fetched_at": "2026-12-24T07:10:00.906642+00:00",
+    "fetched_at": "2026-12-24T18:51:25.910394+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
     "next_draw_date": "2026-12-24",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-21",
