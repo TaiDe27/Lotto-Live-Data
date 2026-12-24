@@ -12,8 +12,14 @@
     "jackpot_amount": 140000,
     "next_draw_date": "2026-12-23",
     "next_jackpot_amount": 152000,
-    "winners_by_division": {},
-    "fetched_at": "2026-12-23T08:43:03.726126+00:00",
+    "winners_by_division": {
+      "division1": 4291,
+      "division2": 363,
+      "division3": 8,
+      "division4": 414,
+      "division5": 35
+    },
+    "fetched_at": "2026-12-24T02:23:08.223993+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/4/drawings"
   },
   {
