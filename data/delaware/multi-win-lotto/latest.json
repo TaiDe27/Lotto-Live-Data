@@ -1,6 +1,23 @@
 [
   {
     "game": "Multi-Win Lotto",
+    "draw_date": "2026-12-23",
+    "numbers": [
+      2,
+      11,
+      12,
+      24,
+      26,
+      34
+    ],
+    "jackpot_amount": "$50,500",
+    "fetched_at": "2026-12-24T01:24:48.659553+00:00",
+    "source_url": "https://www.delottery.com/Drawing-Games/Multi-Win-Lotto",
+    "next_draw_date": "2026-12-24",
+    "next_jackpot_amount": "$50,500"
+  },
+  {
+    "game": "Multi-Win Lotto",
     "draw_date": "2026-12-22",
     "numbers": [
       1,
