@@ -2,13 +2,25 @@
   {
     "game": "Pick 3",
     "draw_date": "2026-12-23",
+    "session": "evening",
+    "digits": [
+      2,
+      0,
+      1
+    ],
+    "fetched_at": "2026-12-24T04:21:13.677103+00:00",
+    "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-23",
     "session": "midday",
     "digits": [
       9,
       8,
       8
     ],
-    "fetched_at": "2026-12-24T01:01:23.305570+00:00",
+    "fetched_at": "2026-12-24T04:21:13.677124+00:00",
     "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
   },
   {
