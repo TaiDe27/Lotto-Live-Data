@@ -1,6 +1,18 @@
 [
   {
     "draw_date": "2026-12-24",
+    "session": "9pm",
+    "numbers": [
+      22,
+      30,
+      98
+    ],
+    "next_draw_date": "2026-12-25",
+    "fetched_at": "2026-12-25T01:26:15.156827+00:00",
+    "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers"
+  },
+  {
+    "draw_date": "2026-12-24",
     "session": "3pm",
     "numbers": [
       39,
@@ -8,7 +20,7 @@
       30
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T00:51:07.849957+00:00",
+    "fetched_at": "2026-12-25T01:26:15.156837+00:00",
     "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers"
   },
   {
@@ -20,7 +32,7 @@
       18
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T00:51:07.849967+00:00",
+    "fetched_at": "2026-12-25T01:26:15.156841+00:00",
     "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers"
   },
   {
@@ -1121,17 +1133,6 @@
       10
     ],
     "fetched_at": "2026-10-19T23:53:03.309887+00:00",
-    "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers"
-  },
-  {
-    "draw_date": "2026-10-18",
-    "session": "3pm",
-    "numbers": [
-      11,
-      67,
-      62
-    ],
-    "fetched_at": "2026-10-19T23:53:03.309901+00:00",
     "source_url": "https://www.thecaribbeanlottery.com/games/caribbean-numbers"
   }
 ]
