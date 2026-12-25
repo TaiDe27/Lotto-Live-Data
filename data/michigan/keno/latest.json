@@ -1,6 +1,37 @@
 [
   {
     "game": "Keno",
+    "draw_date": "2026-12-24",
+    "numbers": [
+      1,
+      3,
+      10,
+      19,
+      25,
+      28,
+      31,
+      34,
+      41,
+      43,
+      44,
+      45,
+      46,
+      50,
+      56,
+      62,
+      63,
+      66,
+      67,
+      70,
+      73,
+      80
+    ],
+    "next_draw_date": "2026-12-25",
+    "fetched_at": "2026-12-25T01:21:45.390176+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Keno",
     "draw_date": "2026-12-23",
     "numbers": [
       1,
@@ -27,7 +58,7 @@
       69
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:52.890861+00:00",
+    "fetched_at": "2026-12-25T01:21:46.523054+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -58,7 +89,7 @@
       79
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:54.141625+00:00",
+    "fetched_at": "2026-12-25T01:21:47.654339+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -89,7 +120,7 @@
       77
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:55.386361+00:00",
+    "fetched_at": "2026-12-25T01:21:48.794393+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -120,7 +151,7 @@
       72
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:56.649100+00:00",
+    "fetched_at": "2026-12-25T01:21:49.934172+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -151,7 +182,7 @@
       80
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:57.897915+00:00",
+    "fetched_at": "2026-12-25T01:21:51.053215+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -182,7 +213,7 @@
       75
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:15:59.169934+00:00",
+    "fetched_at": "2026-12-25T01:21:52.179204+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -213,7 +244,7 @@
       78
     ],
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:16:00.397507+00:00",
+    "fetched_at": "2026-12-25T01:21:53.292205+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -3066,37 +3097,6 @@
     ],
     "next_draw_date": "2026-12-23",
     "fetched_at": "2026-12-23T07:54:17.771349+00:00",
-    "source_url": "https://api.michiganlottery.com/api"
-  },
-  {
-    "game": "Keno",
-    "draw_date": "2026-09-15",
-    "numbers": [
-      7,
-      9,
-      10,
-      12,
-      13,
-      15,
-      16,
-      18,
-      19,
-      20,
-      25,
-      29,
-      36,
-      37,
-      39,
-      41,
-      50,
-      60,
-      65,
-      67,
-      69,
-      71
-    ],
-    "next_draw_date": "2026-12-23",
-    "fetched_at": "2026-12-23T07:54:19.785663+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   }
 ]
