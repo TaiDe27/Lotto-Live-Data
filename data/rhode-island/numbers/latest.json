@@ -1,6 +1,21 @@
 [
   {
     "draw_date": "2026-12-24",
+    "session": "evening",
+    "digits": [
+      "3",
+      "5",
+      "1",
+      "9"
+    ],
+    "draw_id": "21838",
+    "fetched_at": "2026-12-25T00:50:02.870635+00:00",
+    "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
+    "next_draw_date": "2026-12-25",
+    "next_session": "midday"
+  },
+  {
+    "draw_date": "2026-12-24",
     "session": "midday",
     "digits": [
       "2",
@@ -9,10 +24,10 @@
       "7"
     ],
     "draw_id": "21837",
-    "fetched_at": "2026-12-24T19:21:09.871044+00:00",
+    "fetched_at": "2026-12-25T00:50:02.870635+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
-    "next_draw_date": "2026-12-24",
-    "next_session": "evening"
+    "next_draw_date": "2026-12-25",
+    "next_session": "midday"
   },
   {
     "draw_date": "2026-12-23",
@@ -24,10 +39,10 @@
       "3"
     ],
     "draw_id": "21836",
-    "fetched_at": "2026-12-24T19:21:09.871044+00:00",
+    "fetched_at": "2026-12-25T00:50:02.870635+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
-    "next_draw_date": "2026-12-24",
-    "next_session": "evening"
+    "next_draw_date": "2026-12-25",
+    "next_session": "midday"
   },
   {
     "draw_date": "2026-12-23",
@@ -39,10 +54,10 @@
       "8"
     ],
     "draw_id": "21835",
-    "fetched_at": "2026-12-24T19:21:09.871044+00:00",
+    "fetched_at": "2026-12-25T00:50:02.870635+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
-    "next_draw_date": "2026-12-24",
-    "next_session": "evening"
+    "next_draw_date": "2026-12-25",
+    "next_session": "midday"
   },
   {
     "draw_date": "2026-12-22",
@@ -54,10 +69,10 @@
       "9"
     ],
     "draw_id": "21834",
-    "fetched_at": "2026-12-24T19:21:09.871044+00:00",
+    "fetched_at": "2026-12-25T00:50:02.870635+00:00",
     "source_url": "https://ris-draw-p1.ilotterydrawri.com/api/v2/draw-games/draws?previous-draws=5&next-draws=2",
-    "next_draw_date": "2026-12-24",
-    "next_session": "evening"
+    "next_draw_date": "2026-12-25",
+    "next_session": "midday"
   },
   {
     "draw_date": "2026-12-22",
