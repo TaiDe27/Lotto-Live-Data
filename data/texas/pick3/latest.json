@@ -1,6 +1,19 @@
 [
   {
     "draw_date": "2026-12-24",
+    "session": "night",
+    "numbers": [
+      4,
+      8,
+      0
+    ],
+    "fireball": 1,
+    "next_draw_date": "2026-12-25",
+    "fetched_at": "2026-12-25T04:33:03.858571+00:00",
+    "source_url": "https://www.texaslottery.com/"
+  },
+  {
+    "draw_date": "2026-12-24",
     "session": "morning",
     "numbers": [
       4,
@@ -9,7 +22,7 @@
     ],
     "fireball": 7,
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:08:14.002007+00:00",
+    "fetched_at": "2026-12-25T04:33:03.858554+00:00",
     "source_url": "https://www.texaslottery.com/"
   },
   {
@@ -22,7 +35,7 @@
     ],
     "fireball": 8,
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:08:14.002023+00:00",
+    "fetched_at": "2026-12-25T04:33:03.858568+00:00",
     "source_url": "https://www.texaslottery.com/"
   },
   {
@@ -35,7 +48,7 @@
     ],
     "fireball": 2,
     "next_draw_date": "2026-12-25",
-    "fetched_at": "2026-12-25T01:08:14.002020+00:00",
+    "fetched_at": "2026-12-25T04:33:03.858565+00:00",
     "source_url": "https://www.texaslottery.com/"
   },
   {
@@ -1228,18 +1241,6 @@
     ],
     "fireball": 4,
     "fetched_at": "2026-10-24T15:51:03.072145+00:00",
-    "source_url": "https://www.texaslottery.com/"
-  },
-  {
-    "draw_date": "2026-10-22",
-    "session": "night",
-    "numbers": [
-      3,
-      0,
-      3
-    ],
-    "fireball": 9,
-    "fetched_at": "2026-10-24T00:08:01.569067+00:00",
     "source_url": "https://www.texaslottery.com/"
   }
 ]
