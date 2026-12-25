@@ -1,6 +1,16 @@
 [
   {
     "game": "Cash POP",
+    "draw_date": "2026-12-25",
+    "session": "morning",
+    "numbers": [
+      13
+    ],
+    "fetched_at": "2026-12-25T14:51:03.012559+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/cash-pop/"
+  },
+  {
+    "game": "Cash POP",
     "draw_date": "2026-12-24",
     "session": "morning",
     "numbers": [
@@ -987,16 +997,6 @@
       9
     ],
     "fetched_at": "2026-10-31T03:55:00.893369+00:00",
-    "source_url": "https://www.hoosierlottery.com/games/draw/cash-pop/"
-  },
-  {
-    "game": "Cash POP",
-    "draw_date": "2026-10-30",
-    "session": "matinee",
-    "numbers": [
-      1
-    ],
-    "fetched_at": "2026-10-31T03:55:00.893435+00:00",
     "source_url": "https://www.hoosierlottery.com/games/draw/cash-pop/"
   }
 ]
