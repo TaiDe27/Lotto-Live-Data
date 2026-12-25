@@ -1,6 +1,21 @@
 [
   {
     "game": "Gimme 5",
+    "draw_date": "2026-12-24",
+    "numbers": [
+      5,
+      8,
+      11,
+      13,
+      30
+    ],
+    "fetched_at": "2026-12-25T00:11:03.615182+00:00",
+    "source_url": "https://www.mainelottery.com/",
+    "next_draw_date": "2026-12-25",
+    "next_jackpot_amount": "$100,000"
+  },
+  {
+    "game": "Gimme 5",
     "draw_date": "2026-12-23",
     "numbers": [
       2,
