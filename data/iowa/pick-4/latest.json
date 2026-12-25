@@ -1,6 +1,19 @@
 [
   {
     "game": "Pick 4",
+    "draw_date": "2026-12-24",
+    "session": "evening",
+    "digits": [
+      9,
+      8,
+      6,
+      1
+    ],
+    "fetched_at": "2026-12-25T04:24:01.475611+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
+  },
+  {
+    "game": "Pick 4",
     "draw_date": "2026-12-23",
     "session": "evening",
     "digits": [
@@ -9,7 +22,7 @@
       9,
       9
     ],
-    "fetched_at": "2026-12-25T01:03:02.784249+00:00",
+    "fetched_at": "2026-12-25T04:24:01.475724+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
   },
   {
@@ -22,7 +35,7 @@
       8,
       0
     ],
-    "fetched_at": "2026-12-25T01:03:02.784331+00:00",
+    "fetched_at": "2026-12-25T04:24:01.475780+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
   },
   {
@@ -35,7 +48,7 @@
       6,
       6
     ],
-    "fetched_at": "2026-12-25T01:03:02.784373+00:00",
+    "fetched_at": "2026-12-25T04:24:01.475825+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
   },
   {
@@ -48,7 +61,7 @@
       4,
       3
     ],
-    "fetched_at": "2026-12-25T01:03:02.784406+00:00",
+    "fetched_at": "2026-12-25T04:24:01.475868+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
   },
   {
@@ -61,7 +74,46 @@
       3,
       0
     ],
-    "fetched_at": "2026-12-25T01:03:02.784435+00:00",
+    "fetched_at": "2026-12-25T04:24:01.475908+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-18",
+    "session": "evening",
+    "digits": [
+      6,
+      7,
+      1,
+      5
+    ],
+    "fetched_at": "2026-12-25T04:24:01.475944+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-17",
+    "session": "evening",
+    "digits": [
+      1,
+      9,
+      6,
+      7
+    ],
+    "fetched_at": "2026-12-25T04:24:01.475979+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-16",
+    "session": "evening",
+    "digits": [
+      1,
+      4,
+      5,
+      8
+    ],
+    "fetched_at": "2026-12-25T04:24:01.476015+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
   },
   {
@@ -74,8 +126,138 @@
       7,
       0
     ],
-    "fetched_at": "2026-12-25T01:03:02.784461+00:00",
+    "fetched_at": "2026-12-25T04:24:01.476051+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-24",
+    "session": "midday",
+    "digits": [
+      8,
+      5,
+      4,
+      4
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868179+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-23",
+    "session": "midday",
+    "digits": [
+      3,
+      9,
+      3,
+      1
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868241+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-22",
+    "session": "midday",
+    "digits": [
+      6,
+      0,
+      2,
+      8
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868281+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-21",
+    "session": "midday",
+    "digits": [
+      6,
+      2,
+      7,
+      5
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868317+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-20",
+    "session": "midday",
+    "digits": [
+      0,
+      6,
+      2,
+      6
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868351+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-19",
+    "session": "midday",
+    "digits": [
+      6,
+      3,
+      4,
+      1
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868390+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-18",
+    "session": "midday",
+    "digits": [
+      5,
+      6,
+      5,
+      6
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868426+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-17",
+    "session": "midday",
+    "digits": [
+      7,
+      2,
+      8,
+      1
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868487+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-16",
+    "session": "midday",
+    "digits": [
+      2,
+      6,
+      5,
+      2
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868525+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-15",
+    "session": "midday",
+    "digits": [
+      3,
+      7,
+      1,
+      0
+    ],
+    "fetched_at": "2026-12-25T04:24:01.868557+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
   },
   {
     "game": "Pick 4",
@@ -128,110 +310,6 @@
     ],
     "fetched_at": "2026-12-25T01:03:02.784562+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-24",
-    "session": "midday",
-    "digits": [
-      8,
-      5,
-      4,
-      4
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107405+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-23",
-    "session": "midday",
-    "digits": [
-      3,
-      9,
-      3,
-      1
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107453+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-22",
-    "session": "midday",
-    "digits": [
-      6,
-      0,
-      2,
-      8
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107484+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-21",
-    "session": "midday",
-    "digits": [
-      6,
-      2,
-      7,
-      5
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107511+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-20",
-    "session": "midday",
-    "digits": [
-      0,
-      6,
-      2,
-      6
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107538+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-19",
-    "session": "midday",
-    "digits": [
-      6,
-      3,
-      4,
-      1
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107566+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-16",
-    "session": "midday",
-    "digits": [
-      2,
-      6,
-      5,
-      2
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107593+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-12-15",
-    "session": "midday",
-    "digits": [
-      3,
-      7,
-      1,
-      0
-    ],
-    "fetched_at": "2026-12-25T01:03:03.107618+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
   },
   {
     "game": "Pick 4",
@@ -1219,84 +1297,6 @@
       9
     ],
     "fetched_at": "2026-10-26T09:43:02.370130+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-15",
-    "session": "evening",
-    "digits": [
-      4,
-      2,
-      8,
-      8
-    ],
-    "fetched_at": "2026-10-26T00:03:01.103342+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-15",
-    "session": "midday",
-    "digits": [
-      3,
-      1,
-      9,
-      1
-    ],
-    "fetched_at": "2026-10-25T09:42:58.301357+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-14",
-    "session": "evening",
-    "digits": [
-      7,
-      1,
-      9,
-      5
-    ],
-    "fetched_at": "2026-10-25T00:02:57.875972+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-14",
-    "session": "midday",
-    "digits": [
-      4,
-      9,
-      7,
-      1
-    ],
-    "fetched_at": "2026-10-24T09:42:57.485437+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-13",
-    "session": "evening",
-    "digits": [
-      6,
-      6,
-      1,
-      7
-    ],
-    "fetched_at": "2026-10-24T00:02:57.773949+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4Win.aspx"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-13",
-    "session": "midday",
-    "digits": [
-      9,
-      4,
-      0,
-      3
-    ],
-    "fetched_at": "2026-10-23T09:43:00.100366+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick4MWin.aspx"
   }
 ]
