@@ -1,6 +1,19 @@
 [
   {
     "game": "the_numbers_game",
+    "draw_date": "2026-12-25",
+    "digits": [
+      5,
+      0,
+      7,
+      3
+    ],
+    "fetched_at": "2026-12-25T19:21:20.393268+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "session": "midday"
+  },
+  {
+    "game": "the_numbers_game",
     "draw_date": "2026-12-24",
     "digits": [
       6,
