@@ -1,6 +1,24 @@
 [
   {
     "game": "Triple Twist",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      11,
+      12,
+      15,
+      27,
+      31,
+      40
+    ],
+    "jackpot_amount": 260000,
+    "next_draw_date": "2026-12-26",
+    "next_jackpot_amount": 265000,
+    "winners_by_division": {},
+    "fetched_at": "2026-12-26T03:20:01.738815+00:00",
+    "source_url": "https://api.arizonalottery.com/v2/drawgames/15/drawings"
+  },
+  {
+    "game": "Triple Twist",
     "draw_date": "2026-12-24",
     "numbers": [
       7,
