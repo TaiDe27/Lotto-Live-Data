@@ -1,6 +1,23 @@
 [
   {
     "game": "Fantasy 5",
+    "draw_date": "2026-12-25",
+    "numbers": [
+      5,
+      7,
+      9,
+      35,
+      39
+    ],
+    "jackpot_amount": 180000,
+    "next_draw_date": "2026-12-26",
+    "next_jackpot_amount": 187000,
+    "winners_by_division": {},
+    "fetched_at": "2026-12-26T02:43:01.690863+00:00",
+    "source_url": "https://api.arizonalottery.com/v2/drawgames/4/drawings"
+  },
+  {
+    "game": "Fantasy 5",
     "draw_date": "2026-12-24",
     "numbers": [
       3,
