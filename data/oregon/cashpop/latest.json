@@ -1,6 +1,15 @@
 [
   {
     "draw_date": "2026-12-25",
+    "session": "5pm",
+    "number": "9",
+    "next_draw_date": "2026-12-26",
+    "draw_number": 11387,
+    "fetched_at": "2026-12-26T01:01:11.823318+00:00",
+    "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
+  },
+  {
+    "draw_date": "2026-12-25",
     "session": "4pm",
     "number": "7",
     "next_draw_date": "2026-12-26",
@@ -888,15 +897,6 @@
     "next_draw_date": "2026-11-12",
     "draw_number": 10682,
     "fetched_at": "2026-11-12T00:51:04.463981+00:00",
-    "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
-  },
-  {
-    "draw_date": "2026-11-11",
-    "session": "3pm",
-    "number": "14",
-    "next_draw_date": "2026-11-12",
-    "draw_number": 10681,
-    "fetched_at": "2026-11-11T23:52:01.208767+00:00",
     "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
   }
 ]
