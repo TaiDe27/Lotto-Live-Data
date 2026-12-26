@@ -1,6 +1,63 @@
 [
   {
     "game": "Daily Derby",
+    "draw_date": "2026-12-25",
+    "draw_number": "10567",
+    "first_place": "04 - Big Ben",
+    "second_place": "12 - Lucky Charms",
+    "third_place": "11 - Money Bags",
+    "derby_positions": [
+      4,
+      12,
+      11
+    ],
+    "race_time": "1:48.34",
+    "tiers": [
+      {
+        "label": "Grand Prize",
+        "winners": 0,
+        "prize": "$92,369"
+      },
+      {
+        "label": "Exacta / RT",
+        "winners": 0,
+        "prize": "$94"
+      },
+      {
+        "label": "Win / RT",
+        "winners": 0,
+        "prize": "$71"
+      },
+      {
+        "label": "Race Time",
+        "winners": 17,
+        "prize": "$68"
+      },
+      {
+        "label": "Trifecta",
+        "winners": 16,
+        "prize": "$520"
+      },
+      {
+        "label": "Exacta",
+        "winners": 140,
+        "prize": "$26"
+      },
+      {
+        "label": "Win",
+        "winners": 1718,
+        "prize": "$3"
+      }
+    ],
+    "grand_prize_winners": 0,
+    "grand_prize_amount": "$92,369",
+    "next_draw_date": "2026-12-26",
+    "next_jackpot_estimate": "$93,000",
+    "fetched_at": "2026-12-26T02:57:02.278128+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-derby"
+  },
+  {
+    "game": "Daily Derby",
     "draw_date": "2026-12-24",
     "draw_number": "10566",
     "first_place": "05 - California Classic",
