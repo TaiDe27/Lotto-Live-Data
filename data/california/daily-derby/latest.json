@@ -1,6 +1,63 @@
 [
   {
     "game": "Daily Derby",
+    "draw_date": "2026-12-26",
+    "draw_number": "10568",
+    "first_place": "02 - Lucky Star",
+    "second_place": "10 - Solid Gold",
+    "third_place": "08 - Gorgeous George",
+    "derby_positions": [
+      2,
+      10,
+      8
+    ],
+    "race_time": "1:48.26",
+    "tiers": [
+      {
+        "label": "Grand Prize",
+        "winners": 0,
+        "prize": "$97,008"
+      },
+      {
+        "label": "Exacta / RT",
+        "winners": 0,
+        "prize": "$82"
+      },
+      {
+        "label": "Win / RT",
+        "winners": 2,
+        "prize": "$61"
+      },
+      {
+        "label": "Race Time",
+        "winners": 22,
+        "prize": "$58"
+      },
+      {
+        "label": "Trifecta",
+        "winners": 20,
+        "prize": "$507"
+      },
+      {
+        "label": "Exacta",
+        "winners": 181,
+        "prize": "$24"
+      },
+      {
+        "label": "Win",
+        "winners": 2225,
+        "prize": "$3"
+      }
+    ],
+    "grand_prize_winners": 0,
+    "grand_prize_amount": "$97,008",
+    "next_draw_date": "2026-12-27",
+    "next_jackpot_estimate": "$97,000",
+    "fetched_at": "2026-12-27T02:57:03.233539+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-derby"
+  },
+  {
+    "game": "Daily Derby",
     "draw_date": "2026-12-25",
     "draw_number": "10567",
     "first_place": "04 - Big Ben",
