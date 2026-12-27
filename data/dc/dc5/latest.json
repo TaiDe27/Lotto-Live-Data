@@ -1,6 +1,20 @@
 [
   {
     "game": "DC 5",
+    "draw_date": "2026-12-27",
+    "session": "day",
+    "digits": [
+      9,
+      2,
+      9,
+      4,
+      8
+    ],
+    "fetched_at": "2026-12-27T19:15:01.160625+00:00",
+    "source_url": "https://dclottery.com/games/dc-5"
+  },
+  {
+    "game": "DC 5",
     "draw_date": "2026-12-26",
     "session": "evening",
     "digits": [
@@ -10,7 +24,7 @@
       8,
       4
     ],
-    "fetched_at": "2026-12-27T07:35:01.778262+00:00",
+    "fetched_at": "2026-12-27T19:15:01.160625+00:00",
     "source_url": "https://dclottery.com/games/dc-5"
   },
   {
@@ -24,7 +38,7 @@
       5,
       6
     ],
-    "fetched_at": "2026-12-27T07:35:01.778262+00:00",
+    "fetched_at": "2026-12-27T19:15:01.160625+00:00",
     "source_url": "https://dclottery.com/games/dc-5"
   },
   {
