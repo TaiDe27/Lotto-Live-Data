@@ -1,6 +1,22 @@
 [
   {
     "game": "mass_cash",
+    "draw_date": "2026-12-27",
+    "numbers": [
+      1,
+      14,
+      22,
+      25,
+      26
+    ],
+    "fetched_at": "2026-12-27T19:21:09.915545+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "session": "midday",
+    "next_jackpot_amount": 100000,
+    "next_draw_date": "2026-12-27"
+  },
+  {
+    "game": "mass_cash",
     "draw_date": "2026-12-26",
     "numbers": [
       10,
