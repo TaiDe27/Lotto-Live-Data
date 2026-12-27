@@ -11,7 +11,7 @@
     ],
     "red_ball": 18,
     "next_drawing": {
-      "next_draw_date": "Sat, Dec 26, 2026",
+      "next_draw_date": "Mon, Dec 28, 2026",
       "top_prize": "10 Million"
     },
     "winners_by_tier": {
@@ -19,10 +19,12 @@
         "states": []
       },
       "Match 5": {
-        "states": []
+        "states": [
+          "TN"
+        ]
       }
     },
-    "fetched_at": "2026-12-27T05:00:29.592593+00:00",
+    "fetched_at": "2026-12-27T05:20:26.119540+00:00",
     "source_url": "https://www.powerball.com/double-play"
   },
   {
