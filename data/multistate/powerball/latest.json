@@ -1,6 +1,42 @@
 [
   {
     "game": "Powerball",
+    "draw_date": "Sat, Dec 26, 2026",
+    "white_balls": [
+      27,
+      40,
+      52,
+      65,
+      66
+    ],
+    "red_ball": 3,
+    "power_play": 2,
+    "next_drawing": {
+      "next_draw_date": "Sat, Dec 26, 2026",
+      "estimated_jackpot": "113 Million",
+      "cash_value": "47.5 Million"
+    },
+    "winners_by_tier": {
+      "Powerball JACKPOT": {
+        "prize": null,
+        "states": []
+      },
+      "Match 5 + Power Play": {
+        "prize": "2 MILLION",
+        "states": []
+      },
+      "Match 5": {
+        "prize": "1 MILLION",
+        "states": []
+      }
+    },
+    "fetched_at": "2026-12-27T04:20:27.687629+00:00",
+    "source_url": "https://www.powerball.com/",
+    "settled_jackpot": "94 MILLION",
+    "settled_cash_value": "39.6 MILLION"
+  },
+  {
+    "game": "Powerball",
     "draw_date": "Wed, Dec 23, 2026",
     "white_balls": [
       31,
