@@ -1,6 +1,24 @@
 [
   {
     "game": "The Pick",
+    "draw_date": "2026-12-26",
+    "numbers": [
+      3,
+      10,
+      13,
+      20,
+      22,
+      31
+    ],
+    "jackpot_amount": 1000000,
+    "next_draw_date": "2026-12-28",
+    "next_jackpot_amount": 1000000,
+    "winners_by_division": {},
+    "fetched_at": "2026-12-27T02:41:03.252524+00:00",
+    "source_url": "https://api.arizonalottery.com/v2/drawgames/26/drawings"
+  },
+  {
+    "game": "The Pick",
     "draw_date": "2026-12-23",
     "numbers": [
       3,
