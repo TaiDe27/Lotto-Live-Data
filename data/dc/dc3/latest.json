@@ -2,13 +2,25 @@
   {
     "game": "DC 3",
     "draw_date": "2026-12-26",
+    "session": "evening",
+    "digits": [
+      1,
+      1,
+      4
+    ],
+    "fetched_at": "2026-12-27T01:31:00.044932+00:00",
+    "source_url": "https://dclottery.com/games/dc-3"
+  },
+  {
+    "game": "DC 3",
+    "draw_date": "2026-12-26",
     "session": "day",
     "digits": [
       2,
       2,
       8
     ],
-    "fetched_at": "2026-12-27T01:11:03.347465+00:00",
+    "fetched_at": "2026-12-27T01:31:00.044932+00:00",
     "source_url": "https://dclottery.com/games/dc-3"
   },
   {
@@ -20,7 +32,7 @@
       1,
       2
     ],
-    "fetched_at": "2026-12-27T01:11:03.347465+00:00",
+    "fetched_at": "2026-12-27T01:31:00.044932+00:00",
     "source_url": "https://dclottery.com/games/dc-3"
   },
   {
@@ -1185,18 +1197,6 @@
       8
     ],
     "fetched_at": "2026-10-22T18:10:57.653783+00:00",
-    "source_url": "https://dclottery.com/games/dc-3"
-  },
-  {
-    "game": "DC 3",
-    "draw_date": "2026-10-20",
-    "session": "night",
-    "digits": [
-      2,
-      7,
-      3
-    ],
-    "fetched_at": "2026-10-22T03:50:58.780888+00:00",
     "source_url": "https://dclottery.com/games/dc-3"
   }
 ]
