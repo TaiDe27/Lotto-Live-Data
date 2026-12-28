@@ -1,6 +1,18 @@
 [
   {
     "game": "Pick 3 (Midday)",
+    "draw_date": "2026-12-28",
+    "session": "midday",
+    "digits": [
+      4,
+      0,
+      4
+    ],
+    "fetched_at": "2026-12-28T17:48:02.035808+00:00",
+    "source_url": "https://www.mdlottery.com/games/pick-3-pick-4-pick-5/"
+  },
+  {
+    "game": "Pick 3 (Midday)",
     "draw_date": "2026-12-27",
     "session": "midday",
     "digits": [
@@ -1185,18 +1197,6 @@
       4
     ],
     "fetched_at": "2026-10-14T09:34:11.016758+00:00",
-    "source_url": "https://www.lotteryusa.com/maryland/pick-3/"
-  },
-  {
-    "game": "Pick 3 (Evening)",
-    "draw_date": "2026-10-05",
-    "session": "evening",
-    "digits": [
-      9,
-      6,
-      6
-    ],
-    "fetched_at": "2026-10-14T09:34:11.017147+00:00",
     "source_url": "https://www.lotteryusa.com/maryland/pick-3/"
   }
 ]
