@@ -116,19 +116,22 @@ jobs:
     steps:
       - name: Wait for other scrapers finishing now
         run: sleep 90
-      - name: Rebuild the site if main has new commits
+      - name: Rebuild the site if main has commits newer than its last build
         env:
           TOKEN: ${{ secrets.SITE_BUILD_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-          STARTED_AT: ${{ github.event.workflow_run.head_sha }}
+        # Compared with the site's last build, not with this run's own trigger: a newer notifier cancels an older one
+        # that was still waiting, and the newer scraper may have pushed nothing while the older one did.
         run: |
           if [ -z "$TOKEN" ]; then
             echo "::warning::SITE_BUILD_TOKEN is not set; the site keeps its own schedule"
             exit 0
           fi
-          now=$(gh api repos/${{ github.repository }}/commits/main -q .sha)
-          if [ "$now" = "$STARTED_AT" ]; then
-            echo "No new data pushed"
+          data_at=$(gh api repos/${{ github.repository }}/commits/main -q .commit.committer.date)
+          built_at=$(GH_TOKEN="$TOKEN" gh api "repos/TaiDe27/lottery-live-usa/actions/workflows/build.yml/runs?per_page=1" -q '.workflow_runs[0].created_at')
+          echo "newest data commit $data_at, last site build started $built_at"
+          if [ -n "$built_at" ] && [ "$(date -d "$data_at" +%s)" -le "$(date -d "$built_at" +%s)" ]; then
+            echo "Site already built after the newest data"
             exit 0
           fi
           curl -fsS -X POST \
