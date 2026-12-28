@@ -1,0 +1,138 @@
+name: Rebuild website after new data
+
+# GitHub runs lottery-live-usa's scheduled build only every few hours in practice, so the site showed last
+# night's draws late. This asks the site to rebuild as soon as any scraper here has pushed new data.
+# workflow_run needs every workflow by name: when adding a scrape-*.yml, add its name below.
+# Needs secret SITE_BUILD_TOKEN: a fine-grained token with Actions read/write on TaiDe27/lottery-live-usa only.
+on:
+  workflow_run:
+    types: [completed]
+    workflows:
+      - "Official results (NY Open Data + Texas CSVs)"
+      - "Scrape 2by2"
+      - "Scrape Arkansas Cash 3"
+      - "Scrape Arkansas Cash 4"
+      - "Scrape Arkansas LOTTO"
+      - "Scrape Arkansas Natural State Jackpot"
+      - "Scrape Arizona Fantasy 5"
+      - "Scrape Arizona Pick 3"
+      - "Scrape Arizona Pick 4"
+      - "Scrape Arizona The Pick"
+      - "Scrape Arizona Triple Twist"
+      - "Scrape California Daily Derby"
+      - "Scrape California Daily 3"
+      - "Scrape California Daily 4"
+      - "Scrape California Fantasy 5"
+      - "Scrape California SuperLotto Plus"
+      - "Scrape Colorado Cash 5"
+      - "Scrape Colorado Lotto Plus"
+      - "Scrape Colorado Pick 3"
+      - "Scrape Connecticut Cash5"
+      - "Scrape Connecticut LOTTO!"
+      - "Scrape Connecticut Play 3"
+      - "Scrape Connecticut Play 4"
+      - "Scrape DC 3"
+      - "Scrape DC 4"
+      - "Scrape DC 5"
+      - "Scrape Delaware Multi-Win Lotto"
+      - "Scrape Delaware Play 3"
+      - "Scrape Delaware Play 4"
+      - "Scrape Delaware Play 5"
+      - "Scrape Florida"
+      - "Scrape Georgia Cash 3"
+      - "Scrape Georgia Cash 4"
+      - "Scrape Georgia Fantasy 5"
+      - "Scrape Georgia Five"
+      - "Scrape Iowa Pick 3"
+      - "Scrape Iowa Pick 4"
+      - "Scrape Idaho Cash"
+      - "Scrape Idaho Pick 3"
+      - "Scrape Idaho Pick 4"
+      - "Scrape Illinois Lotto"
+      - "Scrape Illinois Lucky Day Lotto"
+      - "Scrape Illinois Pick 3"
+      - "Scrape Illinois Pick 4"
+      - "Scrape Indiana CA$H 5"
+      - "Scrape Indiana Cash POP"
+      - "Scrape Indiana Daily 3"
+      - "Scrape Indiana Daily 4"
+      - "Scrape Indiana Hoosier Lotto"
+      - "Scrape Indiana Quick Draw"
+      - "Scrape Kansas Pick 3"
+      - "Scrape Kansas Super Kansas Cash"
+      - "Scrape Kentucky Cash Ball 225"
+      - "Scrape Kentucky Pick 3"
+      - "Scrape Kentucky Pick 4"
+      - "Scrape Louisiana own-games"
+      - "Scrape Lotto America"
+      - "Scrape Massachusetts own-games"
+      - "Scrape Maryland own-games"
+      - "Scrape Maine own-games"
+      - "Scrape Mega Millions"
+      - "Scrape Michigan own-games"
+      - "Scrape Millionaire for Life"
+      - "Scrape Minnesota own-games"
+      - "Scrape Missouri own-games"
+      - "Scrape Mississippi own-games"
+      - "Scrape Montana own-games"
+      - "Scrape North Carolina own-games"
+      - "Scrape Nebraska own-games"
+      - "Scrape New Jersey own-games"
+      - "Scrape New Mexico own-games"
+      - "Scrape New York own-games"
+      - "Scrape Ohio own-games"
+      - "Scrape Oklahoma own-games"
+      - "Scrape Oregon own-games"
+      - "Scrape Pennsylvania own-games"
+      - "Scrape Powerball Double Play"
+      - "Scrape Powerball Xs & Os"
+      - "Scrape Powerball"
+      - "Scrape Puerto Rico own-games"
+      - "Scrape Rhode Island own-games"
+      - "Scrape South Carolina own-games"
+      - "Scrape South Dakota own-games"
+      - "Scrape Tennessee own-games"
+      - "Scrape Tri-State Megabucks Plus"
+      - "Scrape Texas own-games"
+      - "Scrape Virginia own-games"
+      - "Scrape US Virgin Islands own-games"
+      - "Scrape Washington own-games"
+      - "Scrape Wisconsin own-games"
+      - "Scrape West Virginia own-games"
+      - "Scrape Wyoming own-game"
+
+permissions:
+  contents: read
+
+# Several scrapers often finish within a minute or two; one rebuild covers them all.
+concurrency:
+  group: notify-site
+  cancel-in-progress: true
+
+jobs:
+  dispatch:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for other scrapers finishing now
+        run: sleep 90
+      - name: Rebuild the site if main has new commits
+        env:
+          TOKEN: ${{ secrets.SITE_BUILD_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          STARTED_AT: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::warning::SITE_BUILD_TOKEN is not set; the site keeps its own schedule"
+            exit 0
+          fi
+          now=$(gh api repos/${{ github.repository }}/commits/main -q .sha)
+          if [ "$now" = "$STARTED_AT" ]; then
+            echo "No new data pushed"
+            exit 0
+          fi
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
+            https://api.github.com/repos/TaiDe27/lottery-live-usa/actions/workflows/build.yml/dispatches \
+            -d '{"ref":"main"}'
+          echo "Site rebuild requested"
