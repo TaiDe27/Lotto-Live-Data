@@ -2,6 +2,23 @@
   {
     "game": "Pick 5",
     "draw_date": "2026-12-27",
+    "session": "night",
+    "digits": [
+      9,
+      8,
+      7,
+      2,
+      4
+    ],
+    "fireball": 1,
+    "next_draw_date": "2026-12-28",
+    "next_session": "day",
+    "fetched_at": "2026-12-28T04:23:14.851396+00:00",
+    "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
+  },
+  {
+    "game": "Pick 5",
+    "draw_date": "2026-12-27",
     "session": "day",
     "digits": [
       0,
@@ -13,8 +30,8 @@
     "fireball": 3,
     "next_draw_date": "2026-12-27",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.569183+00:00",
-    "source_url": "https://www.valottery.com/data/draw-games/pick5"
+    "fetched_at": "2026-12-28T04:23:14.851396+00:00",
+    "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
     "game": "Pick 5",
@@ -30,7 +47,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-27",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259259+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851426+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -47,7 +64,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-26",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259259+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851426+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -64,7 +81,7 @@
     "fireball": 9,
     "next_draw_date": "2026-12-26",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259298+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851437+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -81,7 +98,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-25",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259298+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851437+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -98,7 +115,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-25",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259311+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851446+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -115,7 +132,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-24",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259311+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851446+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -132,7 +149,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-24",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259320+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851453+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -149,7 +166,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-23",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259320+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851453+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -166,7 +183,7 @@
     "fireball": 6,
     "next_draw_date": "2026-12-23",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259328+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851460+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -183,7 +200,7 @@
     "fireball": 4,
     "next_draw_date": "2026-12-22",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259328+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851460+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -200,7 +217,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-22",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259336+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851467+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -217,7 +234,7 @@
     "fireball": 6,
     "next_draw_date": "2026-12-21",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259336+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851467+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -234,7 +251,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-21",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259343+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851474+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -251,7 +268,7 @@
     "fireball": 7,
     "next_draw_date": "2026-12-20",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259343+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851474+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -268,7 +285,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-20",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259350+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851481+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -285,7 +302,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-19",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259350+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851481+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -302,7 +319,7 @@
     "fireball": 9,
     "next_draw_date": "2026-12-19",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259357+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851487+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -319,7 +336,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-18",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259357+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851487+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -336,7 +353,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-18",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259364+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851495+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -353,7 +370,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-17",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259364+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851495+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -370,7 +387,7 @@
     "fireball": 6,
     "next_draw_date": "2026-12-17",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259372+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851501+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -387,7 +404,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-16",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259372+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851501+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -404,7 +421,7 @@
     "fireball": 9,
     "next_draw_date": "2026-12-16",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259379+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851508+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -421,7 +438,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-15",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259379+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851508+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -438,7 +455,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-15",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259386+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851515+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -455,7 +472,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-14",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259386+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851515+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -472,7 +489,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-14",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259393+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851522+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -489,7 +506,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-13",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259393+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851522+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -506,7 +523,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-13",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259401+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851528+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -523,7 +540,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-12",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259401+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851528+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -540,7 +557,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-12",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259408+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851534+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -557,7 +574,7 @@
     "fireball": 9,
     "next_draw_date": "2026-12-11",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259408+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851534+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -574,7 +591,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-11",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259415+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851541+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -591,7 +608,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-10",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259415+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851541+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -608,7 +625,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-10",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259423+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851548+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -625,7 +642,7 @@
     "fireball": 4,
     "next_draw_date": "2026-12-09",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259423+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851548+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -642,7 +659,7 @@
     "fireball": 4,
     "next_draw_date": "2026-12-09",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259430+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851679+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -659,7 +676,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-08",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259430+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851679+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -676,7 +693,7 @@
     "fireball": 9,
     "next_draw_date": "2026-12-08",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259437+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851687+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -693,7 +710,7 @@
     "fireball": 0,
     "next_draw_date": "2026-12-07",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259437+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851687+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -710,7 +727,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-07",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259445+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851694+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -727,7 +744,7 @@
     "fireball": 6,
     "next_draw_date": "2026-12-06",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259445+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851694+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -744,7 +761,7 @@
     "fireball": 0,
     "next_draw_date": "2026-12-06",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259452+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851701+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -761,7 +778,7 @@
     "fireball": 4,
     "next_draw_date": "2026-12-05",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259452+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851701+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -778,7 +795,7 @@
     "fireball": 2,
     "next_draw_date": "2026-12-05",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259459+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851708+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -795,7 +812,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-04",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259459+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851708+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -812,7 +829,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-04",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259466+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851715+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -829,7 +846,7 @@
     "fireball": 8,
     "next_draw_date": "2026-12-03",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259466+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851715+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -846,7 +863,7 @@
     "fireball": 3,
     "next_draw_date": "2026-12-03",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259474+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851721+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -863,7 +880,7 @@
     "fireball": 5,
     "next_draw_date": "2026-12-02",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259474+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851721+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -880,7 +897,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-02",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259481+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851728+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -897,7 +914,7 @@
     "fireball": 0,
     "next_draw_date": "2026-12-01",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259481+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851728+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -914,7 +931,7 @@
     "fireball": 1,
     "next_draw_date": "2026-12-01",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259488+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851735+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -931,7 +948,7 @@
     "fireball": 0,
     "next_draw_date": "2026-11-30",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259488+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851735+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -948,7 +965,7 @@
     "fireball": 9,
     "next_draw_date": "2026-11-30",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259496+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851742+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -965,7 +982,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-29",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259496+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851742+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -982,7 +999,7 @@
     "fireball": 1,
     "next_draw_date": "2026-11-29",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259504+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851749+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -999,7 +1016,7 @@
     "fireball": 6,
     "next_draw_date": "2026-11-28",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259504+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851749+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1016,7 +1033,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-28",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259511+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851755+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1033,7 +1050,7 @@
     "fireball": 7,
     "next_draw_date": "2026-11-27",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259511+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851755+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1050,7 +1067,7 @@
     "fireball": 6,
     "next_draw_date": "2026-11-27",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259518+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851762+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1067,7 +1084,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-26",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259518+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851762+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1084,7 +1101,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-26",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259525+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851769+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1101,7 +1118,7 @@
     "fireball": 2,
     "next_draw_date": "2026-11-25",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259525+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851769+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1118,7 +1135,7 @@
     "fireball": 0,
     "next_draw_date": "2026-11-25",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259532+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851775+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1135,7 +1152,7 @@
     "fireball": 2,
     "next_draw_date": "2026-11-24",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259532+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851775+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1152,7 +1169,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-24",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259540+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851782+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1169,7 +1186,7 @@
     "fireball": 5,
     "next_draw_date": "2026-11-23",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259540+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851782+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1186,7 +1203,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-23",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259547+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851788+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1203,7 +1220,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-22",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259547+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851788+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1220,7 +1237,7 @@
     "fireball": 4,
     "next_draw_date": "2026-11-22",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259554+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851795+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1237,7 +1254,7 @@
     "fireball": 4,
     "next_draw_date": "2026-11-21",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259554+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851795+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1254,7 +1271,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-21",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259561+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851802+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1271,7 +1288,7 @@
     "fireball": 6,
     "next_draw_date": "2026-11-20",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259561+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851802+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1288,7 +1305,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-20",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259569+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851809+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1305,7 +1322,7 @@
     "fireball": 2,
     "next_draw_date": "2026-11-19",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259569+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851809+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1322,7 +1339,7 @@
     "fireball": 1,
     "next_draw_date": "2026-11-19",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259577+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851819+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1339,7 +1356,7 @@
     "fireball": 4,
     "next_draw_date": "2026-11-18",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259577+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851819+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1356,7 +1373,7 @@
     "fireball": 5,
     "next_draw_date": "2026-11-18",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259586+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851827+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1373,7 +1390,7 @@
     "fireball": 6,
     "next_draw_date": "2026-11-17",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259586+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851827+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1390,7 +1407,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-17",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259593+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851835+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1407,7 +1424,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-16",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259593+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851835+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1424,7 +1441,7 @@
     "fireball": 0,
     "next_draw_date": "2026-11-16",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259601+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851843+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1441,7 +1458,7 @@
     "fireball": 9,
     "next_draw_date": "2026-11-15",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259601+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851843+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1458,7 +1475,7 @@
     "fireball": 4,
     "next_draw_date": "2026-11-15",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259609+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851851+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1475,7 +1492,7 @@
     "fireball": 5,
     "next_draw_date": "2026-11-14",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259609+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851851+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1492,7 +1509,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-14",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259616+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851859+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1509,7 +1526,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-13",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259616+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851859+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1526,7 +1543,7 @@
     "fireball": 0,
     "next_draw_date": "2026-11-13",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259623+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851867+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1543,7 +1560,7 @@
     "fireball": 7,
     "next_draw_date": "2026-11-12",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259623+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851867+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1560,7 +1577,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-12",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259631+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851875+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1577,7 +1594,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-11",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259631+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851875+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1594,7 +1611,7 @@
     "fireball": 8,
     "next_draw_date": "2026-11-11",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259638+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851883+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1611,7 +1628,7 @@
     "fireball": 3,
     "next_draw_date": "2026-11-10",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259638+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851883+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1628,7 +1645,7 @@
     "fireball": 5,
     "next_draw_date": "2026-11-10",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259646+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851890+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1645,7 +1662,7 @@
     "fireball": 9,
     "next_draw_date": "2026-11-09",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259646+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851890+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1662,7 +1679,7 @@
     "fireball": 0,
     "next_draw_date": "2026-11-09",
     "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259654+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851898+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   },
   {
@@ -1679,24 +1696,7 @@
     "fireball": 1,
     "next_draw_date": "2026-11-08",
     "next_session": "night",
-    "fetched_at": "2026-12-28T02:51:23.259654+00:00",
-    "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
-  },
-  {
-    "game": "Pick 5",
-    "draw_date": "2026-11-07",
-    "session": "night",
-    "digits": [
-      5,
-      3,
-      5,
-      3,
-      6
-    ],
-    "fireball": 8,
-    "next_draw_date": "2026-11-08",
-    "next_session": "day",
-    "fetched_at": "2026-12-28T02:51:23.259661+00:00",
+    "fetched_at": "2026-12-28T04:23:14.851898+00:00",
     "source_url": "https://www.valottery.com/data/draw-games/pick5?gameId=1035"
   }
 ]
