@@ -1,5 +1,21 @@
 [
   {
+    "draw_date": "2026-12-27",
+    "evening_digits": [
+      9,
+      2,
+      9
+    ],
+    "midday_digits": [
+      9,
+      7,
+      7
+    ],
+    "fetched_at": "2026-12-28T03:51:28.865261+00:00",
+    "midday_next_draw_date": "2026-12-28",
+    "evening_next_draw_date": "2026-12-28"
+  },
+  {
     "draw_date": "2026-12-26",
     "evening_digits": [
       0,
@@ -11,9 +27,9 @@
       7,
       1
     ],
-    "fetched_at": "2026-12-28T02:23:18.992805+00:00",
+    "fetched_at": "2026-12-28T03:51:28.865261+00:00",
     "midday_next_draw_date": "2026-12-28",
-    "evening_next_draw_date": "2026-12-27"
+    "evening_next_draw_date": "2026-12-28"
   },
   {
     "draw_date": "2026-12-25",
@@ -27,9 +43,9 @@
       6,
       2
     ],
-    "fetched_at": "2026-12-28T02:23:18.992805+00:00",
+    "fetched_at": "2026-12-28T03:51:28.865261+00:00",
     "midday_next_draw_date": "2026-12-28",
-    "evening_next_draw_date": "2026-12-27"
+    "evening_next_draw_date": "2026-12-28"
   },
   {
     "draw_date": "2026-12-24",
@@ -43,9 +59,9 @@
       6,
       2
     ],
-    "fetched_at": "2026-12-28T02:23:18.992805+00:00",
+    "fetched_at": "2026-12-28T03:51:28.865261+00:00",
     "midday_next_draw_date": "2026-12-28",
-    "evening_next_draw_date": "2026-12-27"
+    "evening_next_draw_date": "2026-12-28"
   },
   {
     "draw_date": "2026-12-23",
@@ -1422,20 +1438,6 @@
       9,
       0,
       7
-    ],
-    "fetched_at": "2026-10-16T07:22:57.186101+00:00"
-  },
-  {
-    "draw_date": "2026-08-19",
-    "midday_digits": [
-      4,
-      0,
-      3
-    ],
-    "evening_digits": [
-      2,
-      9,
-      0
     ],
     "fetched_at": "2026-10-16T07:22:57.186101+00:00"
   }
