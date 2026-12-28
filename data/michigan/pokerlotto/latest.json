@@ -1,6 +1,20 @@
 [
   {
     "game": "Poker Lotto",
+    "draw_date": "2026-12-27",
+    "cards": [
+      "6C",
+      "JC",
+      "5D",
+      "JD",
+      "3H"
+    ],
+    "next_draw_date": "2026-12-28",
+    "fetched_at": "2026-12-28T00:45:57.630502+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Poker Lotto",
     "draw_date": "2026-12-26",
     "cards": [
       "JS",
@@ -10,7 +24,7 @@
       "AS"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:40:57.038846+00:00",
+    "fetched_at": "2026-12-28T00:45:58.837531+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -24,7 +38,7 @@
       "KS"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:40:58.148113+00:00",
+    "fetched_at": "2026-12-28T00:46:00.089750+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -38,7 +52,7 @@
       "9C"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:40:59.305935+00:00",
+    "fetched_at": "2026-12-28T00:46:01.329372+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -52,7 +66,7 @@
       "2S"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:41:00.428643+00:00",
+    "fetched_at": "2026-12-28T00:46:02.537676+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -66,7 +80,7 @@
       "5D"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:41:01.568494+00:00",
+    "fetched_at": "2026-12-28T00:46:03.736411+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -80,7 +94,7 @@
       "5C"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:41:02.672683+00:00",
+    "fetched_at": "2026-12-28T00:46:04.948704+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -94,7 +108,7 @@
       "2D"
     ],
     "next_draw_date": "2026-12-28",
-    "fetched_at": "2026-12-28T00:41:03.810081+00:00",
+    "fetched_at": "2026-12-28T00:46:06.157472+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -1383,20 +1397,6 @@
     ],
     "next_draw_date": "2026-12-23",
     "fetched_at": "2026-12-23T07:58:30.907951+00:00",
-    "source_url": "https://api.michiganlottery.com/api"
-  },
-  {
-    "game": "Poker Lotto",
-    "draw_date": "2026-09-18",
-    "cards": [
-      "JH",
-      "9C",
-      "8S",
-      "KD",
-      "6H"
-    ],
-    "next_draw_date": "2026-12-23",
-    "fetched_at": "2026-12-23T07:58:33.256530+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   }
 ]
