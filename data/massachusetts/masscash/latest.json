@@ -3,15 +3,15 @@
     "game": "mass_cash",
     "draw_date": "2026-12-27",
     "numbers": [
-      7,
+      1,
       14,
-      15,
       22,
+      25,
       26
     ],
-    "fetched_at": "2026-12-28T02:58:02.860141+00:00",
+    "fetched_at": "2026-12-28T08:41:03.705639+00:00",
     "source_url": "https://www.masslottery.com/api/v1/draw-results",
-    "session": "evening",
+    "session": "midday",
     "next_jackpot_amount": 100000,
     "next_draw_date": "2026-12-28"
   },
@@ -19,15 +19,15 @@
     "game": "mass_cash",
     "draw_date": "2026-12-27",
     "numbers": [
-      1,
+      7,
       14,
+      15,
       22,
-      25,
       26
     ],
-    "fetched_at": "2026-12-28T02:58:02.860164+00:00",
+    "fetched_at": "2026-12-28T08:41:03.705659+00:00",
     "source_url": "https://www.masslottery.com/api/v1/draw-results",
-    "session": "midday",
+    "session": "evening",
     "next_jackpot_amount": 100000,
     "next_draw_date": "2026-12-28"
   },
