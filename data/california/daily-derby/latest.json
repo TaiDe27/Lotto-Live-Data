@@ -1,6 +1,63 @@
 [
   {
     "game": "Daily Derby",
+    "draw_date": "2026-12-28",
+    "draw_number": "10570",
+    "first_place": "05 - California Classic",
+    "second_place": "06 - Whirl Win",
+    "third_place": "04 - Big Ben",
+    "derby_positions": [
+      5,
+      6,
+      4
+    ],
+    "race_time": "1:42.54",
+    "tiers": [
+      {
+        "label": "Grand Prize",
+        "winners": 0,
+        "prize": "$106,446"
+      },
+      {
+        "label": "Exacta / RT",
+        "winners": 0,
+        "prize": "$82"
+      },
+      {
+        "label": "Win / RT",
+        "winners": 6,
+        "prize": "$64"
+      },
+      {
+        "label": "Race Time",
+        "winners": 19,
+        "prize": "$61"
+      },
+      {
+        "label": "Trifecta",
+        "winners": 27,
+        "prize": "$412"
+      },
+      {
+        "label": "Exacta",
+        "winners": 235,
+        "prize": "$21"
+      },
+      {
+        "label": "Win",
+        "winners": 2394,
+        "prize": "$3"
+      }
+    ],
+    "grand_prize_winners": 0,
+    "grand_prize_amount": "$106,446",
+    "next_draw_date": "2026-12-29",
+    "next_jackpot_estimate": "$107,000",
+    "fetched_at": "2026-12-29T02:57:06.508441+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-derby"
+  },
+  {
+    "game": "Daily Derby",
     "draw_date": "2026-12-27",
     "draw_number": "10569",
     "first_place": "06 - Whirl Win",
