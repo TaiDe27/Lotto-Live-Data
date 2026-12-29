@@ -1,5 +1,37 @@
 [
   {
+    "draw_date": "Mon, Dec 28, 2026",
+    "main_balls": [
+      14,
+      24,
+      34,
+      36,
+      48
+    ],
+    "star_ball": 3,
+    "all_star_bonus": 5,
+    "next_drawing": {
+      "next_draw_date": "Mon, Dec 28, 2026",
+      "estimated_jackpot": "6.51 Million",
+      "cash_value": "2.73 Million"
+    },
+    "winners_by_tier": {
+      "Jackpot": {
+        "states": []
+      },
+      "Match 5 + All Star Bonus": {
+        "states": []
+      },
+      "Match 5": {
+        "states": []
+      }
+    },
+    "fetched_at": "2026-12-29T03:36:17.598042+00:00",
+    "source_url": "https://www.powerball.com/lotto-america",
+    "settled_jackpot": "6.33 MILLION",
+    "settled_cash_value": "2.66 MILLION"
+  },
+  {
     "draw_date": "Sat, Dec 26, 2026",
     "main_balls": [
       14,
