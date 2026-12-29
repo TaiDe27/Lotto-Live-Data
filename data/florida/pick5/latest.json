@@ -1,6 +1,36 @@
 [
   {
     "game": "PICK 5",
+    "draw_date": "2026-12-28",
+    "digits": [
+      4,
+      1,
+      7,
+      6,
+      6
+    ],
+    "fetched_at": "2026-12-29T03:05:59.272499+00:00",
+    "source_url": "https://floridalottery.com/",
+    "fireball": 2,
+    "session": "midday"
+  },
+  {
+    "game": "PICK 5",
+    "draw_date": "2026-12-28",
+    "digits": [
+      0,
+      8,
+      8,
+      8,
+      9
+    ],
+    "fetched_at": "2026-12-29T03:05:59.272499+00:00",
+    "source_url": "https://floridalottery.com/",
+    "fireball": 7,
+    "session": "evening"
+  },
+  {
+    "game": "PICK 5",
     "draw_date": "2026-12-27",
     "digits": [
       7,
@@ -28,21 +58,6 @@
     "source_url": "https://floridalottery.com/",
     "fireball": 9,
     "session": "evening"
-  },
-  {
-    "game": "PICK 5",
-    "draw_date": "2026-12-28",
-    "digits": [
-      4,
-      1,
-      7,
-      6,
-      6
-    ],
-    "fetched_at": "2026-12-29T01:11:01.704393+00:00",
-    "source_url": "https://floridalottery.com/",
-    "fireball": 2,
-    "session": "midday"
   },
   {
     "game": "PICK 5",
