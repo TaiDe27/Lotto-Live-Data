@@ -3,12 +3,25 @@
     "game": "the_numbers_game",
     "draw_date": "2026-12-28",
     "digits": [
+      4,
+      9,
+      9,
+      3
+    ],
+    "fetched_at": "2026-12-29T02:21:08.682929+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "session": "evening"
+  },
+  {
+    "game": "the_numbers_game",
+    "draw_date": "2026-12-28",
+    "digits": [
       6,
       2,
       5,
       1
     ],
-    "fetched_at": "2026-12-29T01:46:05.387241+00:00",
+    "fetched_at": "2026-12-29T02:21:08.682932+00:00",
     "source_url": "https://www.masslottery.com/api/v1/draw-results",
     "session": "midday"
   },
