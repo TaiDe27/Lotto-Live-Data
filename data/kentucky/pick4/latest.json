@@ -1,6 +1,19 @@
 [
   {
     "game": "Pick 4",
+    "draw_date": "2026-12-29",
+    "session": "midday",
+    "digits": [
+      5,
+      4,
+      3,
+      2
+    ],
+    "fetched_at": "2026-12-29T18:43:17.950416+00:00",
+    "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
+  },
+  {
+    "game": "Pick 4",
     "draw_date": "2026-12-28",
     "session": "evening",
     "digits": [
@@ -9,7 +22,7 @@
       3,
       1
     ],
-    "fetched_at": "2026-12-29T10:43:05.519279+00:00",
+    "fetched_at": "2026-12-29T18:43:17.950435+00:00",
     "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
   },
   {
@@ -1284,19 +1297,6 @@
       3
     ],
     "fetched_at": "2026-10-14T09:30:24.466016+00:00",
-    "source_url": "https://www.lotteryusa.com/kentucky/midday-pick-4/"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-07",
-    "session": "midday",
-    "digits": [
-      2,
-      7,
-      7,
-      4
-    ],
-    "fetched_at": "2026-10-14T09:30:24.466427+00:00",
     "source_url": "https://www.lotteryusa.com/kentucky/midday-pick-4/"
   }
 ]
