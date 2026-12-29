@@ -1,6 +1,18 @@
 [
   {
     "game": "Daily 3",
+    "draw_date": "2026-12-29",
+    "session": "midday",
+    "digits": [
+      8,
+      0,
+      8
+    ],
+    "fetched_at": "2026-12-29T18:36:14.740782+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Daily 3",
     "draw_date": "2026-12-28",
     "session": "evening",
     "digits": [
@@ -8,7 +20,7 @@
       6,
       2
     ],
-    "fetched_at": "2026-12-29T15:57:20.551179+00:00",
+    "fetched_at": "2026-12-29T18:36:15.889848+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -20,7 +32,7 @@
       0,
       1
     ],
-    "fetched_at": "2026-12-29T15:57:20.551159+00:00",
+    "fetched_at": "2026-12-29T18:36:15.889830+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -32,7 +44,7 @@
       7,
       6
     ],
-    "fetched_at": "2026-12-29T15:57:21.821424+00:00",
+    "fetched_at": "2026-12-29T18:36:17.026149+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -44,7 +56,7 @@
       0,
       6
     ],
-    "fetched_at": "2026-12-29T15:57:21.821406+00:00",
+    "fetched_at": "2026-12-29T18:36:17.026130+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -56,7 +68,7 @@
       4,
       5
     ],
-    "fetched_at": "2026-12-29T15:57:23.079583+00:00",
+    "fetched_at": "2026-12-29T18:36:18.212564+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -68,7 +80,7 @@
       0,
       6
     ],
-    "fetched_at": "2026-12-29T15:57:23.079563+00:00",
+    "fetched_at": "2026-12-29T18:36:18.212527+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -80,7 +92,7 @@
       3,
       2
     ],
-    "fetched_at": "2026-12-29T15:57:24.337160+00:00",
+    "fetched_at": "2026-12-29T18:36:19.370986+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -92,7 +104,7 @@
       3,
       3
     ],
-    "fetched_at": "2026-12-29T15:57:24.337144+00:00",
+    "fetched_at": "2026-12-29T18:36:19.370968+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -104,7 +116,7 @@
       4,
       6
     ],
-    "fetched_at": "2026-12-29T15:57:25.576179+00:00",
+    "fetched_at": "2026-12-29T18:36:20.521378+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -116,7 +128,7 @@
       8,
       1
     ],
-    "fetched_at": "2026-12-29T15:57:25.576160+00:00",
+    "fetched_at": "2026-12-29T18:36:20.521361+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -128,7 +140,7 @@
       7,
       7
     ],
-    "fetched_at": "2026-12-29T15:57:26.838370+00:00",
+    "fetched_at": "2026-12-29T18:36:21.660117+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -140,7 +152,7 @@
       7,
       8
     ],
-    "fetched_at": "2026-12-29T15:57:26.838354+00:00",
+    "fetched_at": "2026-12-29T18:36:21.660099+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -152,7 +164,7 @@
       9,
       9
     ],
-    "fetched_at": "2026-12-29T15:57:28.095001+00:00",
+    "fetched_at": "2026-12-29T18:36:22.787628+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -164,7 +176,7 @@
       9,
       0
     ],
-    "fetched_at": "2026-12-29T15:57:28.094983+00:00",
+    "fetched_at": "2026-12-29T18:36:22.787610+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -1185,18 +1197,6 @@
       1
     ],
     "fetched_at": "2026-12-23T07:34:04.061252+00:00",
-    "source_url": "https://api.michiganlottery.com/api"
-  },
-  {
-    "game": "Daily 3",
-    "draw_date": "2026-11-09",
-    "session": "midday",
-    "digits": [
-      4,
-      8,
-      6
-    ],
-    "fetched_at": "2026-12-23T07:34:04.061199+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   }
 ]
