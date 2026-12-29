@@ -27,6 +27,11 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 log = logging.getLogger("me_scraper")
 
 URL = "https://www.mainelottery.com/"
+# Since Dec 2026 the homepage stalls mid-page and every request times out, so the result blocks are read from each
+# game's own page instead (same .win-numbers markup, about a second each). Keys are the homepage block indexes the
+# parsers below were written against.
+GAME_PAGES = [("games/gimme5.html", [7]), ("games/pickThreeDailyNumbers.shtml", [8, 9]),
+              ("games/pickFourDailyNumbers.shtml", [10, 11]), ("games/CashPOP.shtml", [12])]
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 REQUEST_TIMEOUT_SEC = 15
 MAX_RETRIES = 3
@@ -85,29 +90,38 @@ def fetch_all() -> tuple[dict[str, list[Result]], list[tuple[str, Exception]]]:
     import requests
     from bs4 import BeautifulSoup
 
-    last_err = None
-    html = None
-    for attempt in range(1, MAX_RETRIES + 1):
-        try:
-            resp = requests.get(URL, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT_SEC)
-            resp.raise_for_status()
-            html = resp.text
-            break
-        except Exception as e:  # noqa: BLE001
-            last_err = e
-            log.warning("第 %d 次尝试失败: %s", attempt, e)
-            if attempt < MAX_RETRIES:
-                time.sleep(RETRY_BACKOFF_SEC * attempt)
-    if html is None:
-        raise RuntimeError("重试多次后仍然失败") from last_err
+    def get(url: str) -> str:
+        last_err = None
+        for attempt in range(1, MAX_RETRIES + 1):
+            try:
+                resp = requests.get(url, headers={"User-Agent": USER_AGENT}, timeout=REQUEST_TIMEOUT_SEC)
+                resp.raise_for_status()
+                return resp.text
+            except Exception as e:  # noqa: BLE001
+                last_err = e
+                log.warning("%s 第 %d 次尝试失败: %s", url, attempt, e)
+                if attempt < MAX_RETRIES:
+                    time.sleep(RETRY_BACKOFF_SEC * attempt)
+        raise RuntimeError(f"{url} 重试多次后仍然失败") from last_err
 
-    soup = BeautifulSoup(html, "html.parser")
-    blocks = soup.select(".win-numbers")
-    if len(blocks) < 13:
-        raise ValueError(f"预期至少 13 个 .win-numbers block，实际只找到 {len(blocks)} 个 — 页面结构可能变了")
+    blocks: dict[int, object] = {}
+    page_errors: list[tuple[str, Exception]] = []
+    for path, indexes in GAME_PAGES:
+        try:
+            # Cash POP nests one .win-numbers inside another: top-level blocks only, in page order.
+            found = [b for b in BeautifulSoup(get(URL + path), "html.parser").select(".win-numbers")
+                     if not b.find_parent(class_="win-numbers")]
+            if len(found) < len(indexes):
+                raise ValueError(f"{path}: 预期 {len(indexes)} 个 .win-numbers block，实际 {len(found)} 个 — 页面结构可能变了")
+            blocks.update(zip(indexes, found))
+        except Exception as e:  # noqa: BLE001
+            log.error("[%s] 失败: %s", path, e)
+            page_errors.append((path, e))
+    if not blocks:
+        raise RuntimeError("所有游戏页都失败") from page_errors[0][1]
 
     out: dict[str, list[Result]] = {}
-    errors: list[tuple[str, Exception]] = []
+    errors: list[tuple[str, Exception]] = list(page_errors)
 
     # Per-section try/except (added 2026-10-23, defensive — no real incident observed for ME
     # specifically yet, unlike PA/WI/MD's confirmed ones, but the homepage's block-per-game layout
@@ -163,6 +177,8 @@ def fetch_all() -> tuple[dict[str, list[Result]], list[tuple[str, Exception]]]:
     digit_block(11, "pick4", "Pick 4 (Evening)", "evening", 4)
 
     # Cash POP: one block, 5 cycles each with its own single ball — emit 5 separate "session" results.
+    if 12 not in blocks:
+        return out, errors
     cp_block = blocks[12]
     cycle_labels = {"cycle1": "early_bird", "cycle2": "brunch", "cycle3": "matinee",
                      "cycle4": "supper_time", "cycle5": "night_owl"}

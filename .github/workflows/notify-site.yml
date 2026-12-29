@@ -127,10 +127,13 @@ jobs:
             echo "::warning::SITE_BUILD_TOKEN is not set; the site keeps its own schedule"
             exit 0
           fi
-          data_at=$(gh api repos/${{ github.repository }}/commits/main -q .commit.committer.date)
-          built_at=$(GH_TOKEN="$TOKEN" gh api "repos/TaiDe27/lottery-live-usa/actions/workflows/build.yml/runs?per_page=1" -q '.workflow_runs[0].created_at')
+          # Both reads use this run's own token (lottery-live-usa is public), not SITE_BUILD_TOKEN: that token's
+          # rate limit is the owner's personal 5,000/hour, shared with everything else they run, and ran out on
+          # 2026-12-28. If a read fails anyway, rebuild rather than fail.
+          data_at=$(gh api repos/${{ github.repository }}/commits/main -q .commit.committer.date || true)
+          built_at=$(gh api "repos/TaiDe27/lottery-live-usa/actions/workflows/build.yml/runs?per_page=1" -q '.workflow_runs[0].created_at' || true)
           echo "newest data commit $data_at, last site build started $built_at"
-          if [ -n "$built_at" ] && [ "$(date -d "$data_at" +%s)" -le "$(date -d "$built_at" +%s)" ]; then
+          if [ -n "$data_at" ] && [ -n "$built_at" ] && [ "$(date -d "$data_at" +%s)" -le "$(date -d "$built_at" +%s)" ]; then
             echo "Site already built after the newest data"
             exit 0
           fi

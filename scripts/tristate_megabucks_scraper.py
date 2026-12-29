@@ -23,7 +23,9 @@ from typing import Optional
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("tristate_megabucks_scraper")
 
-URL = "https://www.mainelottery.com/"
+# The game's own page, not the homepage: since Dec 2026 the homepage stalls mid-page and times out, while this
+# page (same .win-numbers markup) answers in about a second.
+URL = "https://www.mainelottery.com/games/megabucksplus.shtml"
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"
 REQUEST_TIMEOUT_SEC = 15
 MAX_RETRIES = 3
@@ -84,14 +86,10 @@ def fetch() -> list[TriStateMegabucksResult]:
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
 
-            logo_img = soup.select_one('img[alt="Tri-State Megabucks Plus"]')
-            if not logo_img:
-                raise ValueError("Tri-State Megabucks Plus 的 gamelogo 没找到")
-            row = logo_img.find_parent("div", class_="clearfix row") or logo_img.find_parent("div")
+            row = soup.select_one(".windrawnums")
             if row is None:
-                raise ValueError("找不到 Tri-State Megabucks Plus 所在的结果区块")
-
-            date_el = row.select_one(".homewinners h2")
+                raise ValueError("找不到 Tri-State Megabucks Plus 的结果区块 (.windrawnums)")
+            date_el = row.select_one("h2")
             if not date_el:
                 raise ValueError("找不到开奖日期")
             draw_date = iso_date(date_el.get_text(strip=True))
@@ -102,7 +100,7 @@ def fetch() -> list[TriStateMegabucksResult]:
             rball = row.select_one(".win-numbers .rball span")
             megaball = int(rball.get_text(strip=True)) if rball else None
 
-            jackpot_el = row.select_one(".homejackpot .cash")
+            jackpot_el = row.select_one(".cash")
             jackpot_amount = jackpot_el.get_text(strip=True) if jackpot_el else None
             # `.homejackpot`'s own label text is literally "Next estimated jackpot is $X" — this
             # page never shows the amount actually WON by `draw_date` above, only the forward-looking

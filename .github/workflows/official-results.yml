@@ -54,6 +54,18 @@ jobs:
             fi
             git commit -m "Official results update $(date -u +%Y-%m-%dT%H:%MZ)"
             if git push; then exit 0; fi
+            # Re-running the scripts takes minutes, long enough for another scraper to push again in busy evening
+            # hours (that failed 3 times on 2026-12-29). Most pushes touch other files: try a quick rebase first and
+            # only start over from main when it really conflicts.
+            for quick in 1 2 3; do
+              sleep $(( (RANDOM % 20) + 5 ))
+              if git pull --rebase origin main; then
+                if git push; then exit 0; fi
+              else
+                git rebase --abort
+                break
+              fi
+            done
           done
           echo "::error::git push failed after 3 attempts"
           exit 1
