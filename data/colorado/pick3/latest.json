@@ -2,13 +2,25 @@
   {
     "game": "Pick 3",
     "draw_date": "2026-12-28",
+    "session": "evening",
+    "digits": [
+      3,
+      4,
+      0
+    ],
+    "fetched_at": "2026-12-29T03:11:19.286354+00:00",
+    "source_url": "https://www.coloradolottery.com/en/games/pick3/"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-28",
     "session": "midday",
     "digits": [
       4,
       1,
       2
     ],
-    "fetched_at": "2026-12-29T02:51:11.339663+00:00",
+    "fetched_at": "2026-12-29T03:11:19.286238+00:00",
     "source_url": "https://www.coloradolottery.com/en/games/pick3/"
   },
   {
