@@ -1,15 +1,28 @@
 [
   {
     "draw_date": "2026-12-29",
+    "session": "evening",
+    "digits": [
+      "5",
+      "8"
+    ],
+    "wild_ball": "7",
+    "next_draw_date": "2026-12-30",
+    "next_session": "day",
+    "fetched_at": "2026-12-30T00:40:52.461535+00:00",
+    "source_url": "https://www.lottery.net/pennsylvania/pick-2/numbers"
+  },
+  {
+    "draw_date": "2026-12-29",
     "session": "day",
     "digits": [
       "4",
       "1"
     ],
     "wild_ball": "7",
-    "next_draw_date": "2026-12-29",
-    "next_session": "evening",
-    "fetched_at": "2026-12-29T19:43:19.990044+00:00",
+    "next_draw_date": "2026-12-30",
+    "next_session": "day",
+    "fetched_at": "2026-12-30T00:40:52.461415+00:00",
     "source_url": "https://www.lottery.net/pennsylvania/pick-2/numbers"
   },
   {
