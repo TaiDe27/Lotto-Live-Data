@@ -1,6 +1,80 @@
 [
   {
     "game": "JACKPOT TRIPLE PLAY",
+    "draw_date": "2026-12-29",
+    "numbers": [
+      5,
+      12,
+      14,
+      17,
+      18,
+      21
+    ],
+    "fetched_at": "2026-12-30T04:58:04.281577+00:00",
+    "source_url": "https://floridalottery.com/",
+    "next_jackpot_amount": "$2.05 Million",
+    "next_draw_date": "2027-01-01",
+    "tiers": [
+      {
+        "PrizeLevel": "6-of-6",
+        "PrizeAmount": "$1.9 Million",
+        "Winners": 0
+      },
+      {
+        "PrizeLevel": "5-of-6",
+        "PrizeAmount": "410",
+        "Winners": 32
+      },
+      {
+        "PrizeLevel": "4-of-6",
+        "PrizeAmount": "20",
+        "Winners": 1576
+      },
+      {
+        "PrizeLevel": "3-of-6",
+        "PrizeAmount": "1",
+        "Winners": 26068
+      },
+      {
+        "PrizeLevel": "Combo10+",
+        "PrizeAmount": "10000",
+        "Winners": 0
+      },
+      {
+        "PrizeLevel": "Combo9",
+        "PrizeAmount": "500",
+        "Winners": 14
+      },
+      {
+        "PrizeLevel": "Combo8",
+        "PrizeAmount": "50",
+        "Winners": 101
+      },
+      {
+        "PrizeLevel": "Combo7",
+        "PrizeAmount": "20",
+        "Winners": 680
+      },
+      {
+        "PrizeLevel": "Combo6",
+        "PrizeAmount": "10",
+        "Winners": 3483
+      },
+      {
+        "PrizeLevel": "Combo5",
+        "PrizeAmount": "5",
+        "Winners": 12985
+      },
+      {
+        "PrizeLevel": "Combo4",
+        "PrizeAmount": "Free Ticket",
+        "Winners": 34121
+      }
+    ],
+    "jackpot_amount": "$1.9 Million"
+  },
+  {
+    "game": "JACKPOT TRIPLE PLAY",
     "draw_date": "2026-12-25",
     "numbers": [
       17,
