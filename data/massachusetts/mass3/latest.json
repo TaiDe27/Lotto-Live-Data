@@ -1,6 +1,17 @@
 [
   {
     "game": "mass_3",
+    "draw_date": "2026-12-29",
+    "digits": [
+      7,
+      5,
+      3
+    ],
+    "fetched_at": "2026-12-30T08:41:01.655302+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results"
+  },
+  {
+    "game": "mass_3",
     "draw_date": "2026-12-28",
     "digits": [
       5,
