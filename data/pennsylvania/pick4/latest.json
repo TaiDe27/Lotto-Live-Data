@@ -1,6 +1,21 @@
 [
   {
     "draw_date": "2026-12-30",
+    "session": "evening",
+    "digits": [
+      "1",
+      "0",
+      "0",
+      "1"
+    ],
+    "wild_ball": "9",
+    "next_draw_date": "2026-12-31",
+    "next_session": "day",
+    "fetched_at": "2026-12-31T00:46:09.386445+00:00",
+    "source_url": "https://www.lottery.net/pennsylvania/pick-4/numbers"
+  },
+  {
+    "draw_date": "2026-12-30",
     "session": "day",
     "digits": [
       "6",
@@ -11,7 +26,7 @@
     "wild_ball": "5",
     "next_draw_date": "2026-12-31",
     "next_session": "day",
-    "fetched_at": "2026-12-31T00:21:06.807120+00:00",
+    "fetched_at": "2026-12-31T00:46:09.386319+00:00",
     "source_url": "https://www.lottery.net/pennsylvania/pick-4/numbers"
   },
   {
