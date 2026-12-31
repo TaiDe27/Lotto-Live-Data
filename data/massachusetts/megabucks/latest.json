@@ -1,6 +1,23 @@
 [
   {
     "game": "megabucks",
+    "draw_date": "2026-12-30",
+    "numbers": [
+      4,
+      7,
+      16,
+      22,
+      25,
+      42
+    ],
+    "fetched_at": "2026-12-31T02:21:03.436904+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": 5500000,
+    "next_cash_value": 3550000
+  },
+  {
+    "game": "megabucks",
     "draw_date": "2026-12-28",
     "numbers": [
       4,

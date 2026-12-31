@@ -3,17 +3,33 @@
     "game": "mass_cash",
     "draw_date": "2026-12-30",
     "numbers": [
+      9,
+      21,
+      25,
+      30,
+      35
+    ],
+    "fetched_at": "2026-12-31T02:21:03.436928+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "session": "evening",
+    "next_jackpot_amount": 100000,
+    "next_draw_date": "2026-12-31"
+  },
+  {
+    "game": "mass_cash",
+    "draw_date": "2026-12-30",
+    "numbers": [
       11,
       12,
       15,
       18,
       31
     ],
-    "fetched_at": "2026-12-31T01:45:59.620728+00:00",
+    "fetched_at": "2026-12-31T02:21:03.436946+00:00",
     "source_url": "https://www.masslottery.com/api/v1/draw-results",
     "session": "midday",
     "next_jackpot_amount": 100000,
-    "next_draw_date": "2026-12-30"
+    "next_draw_date": "2026-12-31"
   },
   {
     "game": "mass_cash",
