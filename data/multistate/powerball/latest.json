@@ -12,9 +12,9 @@
     "red_ball": 10,
     "power_play": 3,
     "next_drawing": {
-      "next_draw_date": "Wed, Dec 30, 2026",
-      "estimated_jackpot": "146 Million",
-      "cash_value": "61.3 Million"
+      "next_draw_date": "Sat, Jan 2, 2027",
+      "estimated_jackpot": "165 Million",
+      "cash_value": "69.3 Million"
     },
     "winners_by_tier": {
       "Powerball JACKPOT": {
@@ -23,14 +23,18 @@
       },
       "Match 5 + Power Play": {
         "prize": "2 MILLION",
-        "states": []
+        "states": [
+          "OH"
+        ]
       },
       "Match 5": {
         "prize": "1 MILLION",
-        "states": []
+        "states": [
+          "FL"
+        ]
       }
     },
-    "fetched_at": "2026-12-31T04:51:22.286106+00:00",
+    "fetched_at": "2026-12-31T10:40:18.713266+00:00",
     "source_url": "https://www.powerball.com/",
     "settled_jackpot": "130 MILLION",
     "settled_cash_value": "54.6 MILLION"
