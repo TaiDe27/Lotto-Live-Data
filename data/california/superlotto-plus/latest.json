@@ -1,6 +1,72 @@
 [
   {
     "game": "SuperLotto Plus",
+    "draw_date": "2026-12-30",
+    "draw_number": "4147",
+    "main_numbers": [
+      11,
+      22,
+      26,
+      40,
+      42
+    ],
+    "mega_number": 18,
+    "jackpot_amount": "$8,000,000",
+    "tiers": [
+      {
+        "label": "5 + Mega",
+        "winners": 0,
+        "prize": "$8,000,000"
+      },
+      {
+        "label": "5",
+        "winners": 0,
+        "prize": "$26,632"
+      },
+      {
+        "label": "4 + Mega",
+        "winners": 6,
+        "prize": "$2,219"
+      },
+      {
+        "label": "4",
+        "winners": 237,
+        "prize": "$93"
+      },
+      {
+        "label": "3 + Mega",
+        "winners": 379,
+        "prize": "$52"
+      },
+      {
+        "label": "3",
+        "winners": 9120,
+        "prize": "$10"
+      },
+      {
+        "label": "2 + Mega",
+        "winners": 4961,
+        "prize": "$10"
+      },
+      {
+        "label": "1 + Mega",
+        "winners": 23539,
+        "prize": "$2"
+      },
+      {
+        "label": "Mega",
+        "winners": 36516,
+        "prize": "$1"
+      }
+    ],
+    "fetched_at": "2026-12-31T04:18:07.659662+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/superlotto-plus",
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": "$9 MILLION",
+    "next_cash_value": "$3,700,000"
+  },
+  {
+    "game": "SuperLotto Plus",
     "draw_date": "2026-12-26",
     "draw_number": "4146",
     "main_numbers": [
