@@ -1,5 +1,22 @@
 [
   {
+    "draw_date": "2026-12-30",
+    "numbers": [
+      8,
+      20,
+      21,
+      23,
+      31
+    ],
+    "special_number": 4,
+    "multiplier": 3,
+    "next_jackpot_amount": 510000.0,
+    "next_draw_date": "2027-01-01",
+    "drawing_number": 3413,
+    "fetched_at": "2026-12-31T02:21:08.817216+00:00",
+    "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing"
+  },
+  {
     "draw_date": "2026-12-28",
     "numbers": [
       5,
