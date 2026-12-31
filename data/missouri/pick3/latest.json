@@ -1,6 +1,20 @@
 [
   {
     "draw_date": "2026-12-30",
+    "session": "evening",
+    "digits": [
+      6,
+      3,
+      3
+    ],
+    "wild_ball": 9,
+    "fetched_at": "2026-12-31T03:40:00.965502+00:00",
+    "source_url": "https://www.molottery.com/pick3/winning-numbers.do",
+    "next_draw_date": "2026-12-31",
+    "next_session": "midday"
+  },
+  {
+    "draw_date": "2026-12-30",
     "session": "midday",
     "digits": [
       0,
@@ -8,21 +22,7 @@
       0
     ],
     "wild_ball": 0,
-    "fetched_at": "2026-12-31T03:20:02.989925+00:00",
-    "source_url": "https://www.molottery.com/pick3/winning-numbers.do",
-    "next_draw_date": "2026-12-31",
-    "next_session": "midday"
-  },
-  {
-    "draw_date": "2026-12-30",
-    "session": "evening",
-    "digits": [
-      2,
-      4,
-      2
-    ],
-    "wild_ball": 3,
-    "fetched_at": "2026-12-31T03:20:02.990001+00:00",
+    "fetched_at": "2026-12-31T03:40:00.965661+00:00",
     "source_url": "https://www.molottery.com/pick3/winning-numbers.do",
     "next_draw_date": "2026-12-31",
     "next_session": "midday"
