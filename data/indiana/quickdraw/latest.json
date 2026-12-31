@@ -2,6 +2,38 @@
   {
     "game": "Quick Draw",
     "draw_date": "2026-12-30",
+    "session": "evening",
+    "numbers": [
+      1,
+      10,
+      11,
+      14,
+      18,
+      20,
+      27,
+      30,
+      35,
+      40,
+      48,
+      52,
+      53,
+      58,
+      62,
+      64,
+      68,
+      73,
+      74,
+      76
+    ],
+    "bonus_number": 18,
+    "next_draw_date": "2026-12-31",
+    "next_session": "midday",
+    "fetched_at": "2026-12-31T04:26:36.407524+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/quick-draw/"
+  },
+  {
+    "game": "Quick Draw",
+    "draw_date": "2026-12-30",
     "session": "midday",
     "numbers": [
       1,
