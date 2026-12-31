@@ -1,5 +1,28 @@
 [
   {
+    "draw_date": "Wed, Dec 30, 2026",
+    "red_balls": [
+      7,
+      14
+    ],
+    "white_balls": [
+      14,
+      17
+    ],
+    "next_drawing": {
+      "next_draw_date": "Wed, Dec 30, 2026",
+      "top_prize": "$22,000"
+    },
+    "winners_by_tier": {
+      "Top Prize": {
+        "prize": "$22,000",
+        "states": []
+      }
+    },
+    "fetched_at": "2026-12-31T03:51:21.601699+00:00",
+    "source_url": "https://www.powerball.com/2by2"
+  },
+  {
     "draw_date": "Tue, Dec 29, 2026",
     "red_balls": [
       18,
