@@ -1,6 +1,24 @@
 [
   {
     "game": "Colorado Lotto+",
+    "draw_date": "2026-12-30",
+    "numbers": [
+      9,
+      11,
+      13,
+      24,
+      30,
+      35
+    ],
+    "jackpot_amount": 7781013,
+    "fetched_at": "2026-12-31T09:16:11.378334+00:00",
+    "source_url": "https://www.coloradolottery.com/en/games/lotto/",
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": 7900000,
+    "next_cash_value": 3950000
+  },
+  {
+    "game": "Colorado Lotto+",
     "draw_date": "2026-12-28",
     "numbers": [
       22,
