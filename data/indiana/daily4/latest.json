@@ -1,18 +1,18 @@
 [
   {
     "game": "Daily 4",
-    "draw_date": "2026-12-30",
+    "draw_date": "2026-12-31",
     "session": "midday",
     "digits": [
-      2,
+      4,
       3,
-      1,
+      4,
       2
     ],
-    "superball": 7,
+    "superball": 4,
     "next_draw_date": "2026-12-31",
-    "next_session": "midday",
-    "fetched_at": "2026-12-31T10:44:58.354786+00:00",
+    "next_session": "evening",
+    "fetched_at": "2026-12-31T18:43:02.064797+00:00",
     "source_url": "https://www.hoosierlottery.com/games/draw/daily-4/"
   },
   {
@@ -27,8 +27,24 @@
     ],
     "superball": 9,
     "next_draw_date": "2026-12-31",
+    "next_session": "evening",
+    "fetched_at": "2026-12-31T18:43:02.064983+00:00",
+    "source_url": "https://www.hoosierlottery.com/games/draw/daily-4/"
+  },
+  {
+    "game": "Daily 4",
+    "draw_date": "2026-12-30",
+    "session": "midday",
+    "digits": [
+      2,
+      3,
+      1,
+      2
+    ],
+    "superball": 7,
+    "next_draw_date": "2026-12-31",
     "next_session": "midday",
-    "fetched_at": "2026-12-31T10:44:58.354927+00:00",
+    "fetched_at": "2026-12-31T10:44:58.354786+00:00",
     "source_url": "https://www.hoosierlottery.com/games/draw/daily-4/"
   },
   {
