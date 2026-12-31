@@ -1,6 +1,22 @@
 [
   {
     "game": "Classic Lotto 47",
+    "draw_date": "2026-12-30",
+    "numbers": [
+      7,
+      13,
+      17,
+      18,
+      21,
+      36
+    ],
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": "$6.65 Million",
+    "fetched_at": "2026-12-31T00:50:40.593282+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Classic Lotto 47",
     "draw_date": "2026-12-26",
     "numbers": [
       4,
@@ -12,7 +28,7 @@
     ],
     "next_draw_date": "2027-01-02",
     "next_jackpot_amount": "$6.65 Million",
-    "fetched_at": "2026-12-31T00:40:42.385322+00:00",
+    "fetched_at": "2026-12-31T00:50:41.645274+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -28,7 +44,7 @@
     ],
     "next_draw_date": "2027-01-02",
     "next_jackpot_amount": "$6.65 Million",
-    "fetched_at": "2026-12-31T00:40:43.425421+00:00",
+    "fetched_at": "2026-12-31T00:50:42.682075+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
