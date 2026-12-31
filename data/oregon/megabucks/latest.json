@@ -1,5 +1,21 @@
 [
   {
+    "draw_date": "2026-12-30",
+    "numbers": [
+      1,
+      10,
+      11,
+      22,
+      26,
+      36
+    ],
+    "draw_number": 5547,
+    "fetched_at": "2026-12-31T03:41:11.513949+00:00",
+    "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws",
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": 4500000.0
+  },
+  {
     "draw_date": "2026-12-28",
     "numbers": [
       21,
