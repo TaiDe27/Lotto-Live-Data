@@ -2,13 +2,25 @@
   {
     "game": "Pick 3",
     "draw_date": "2026-12-31",
+    "session": "evening",
+    "digits": [
+      3,
+      9,
+      3
+    ],
+    "fetched_at": "2027-01-01T03:20:01.086852+00:00",
+    "source_url": "https://www.idaholottery.com/games/draw/pick-3"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-31",
     "session": "midday",
     "digits": [
       7,
       5,
       0
     ],
-    "fetched_at": "2026-12-31T21:49:57.792115+00:00",
+    "fetched_at": "2027-01-01T03:20:01.086852+00:00",
     "source_url": "https://www.idaholottery.com/games/draw/pick-3"
   },
   {
