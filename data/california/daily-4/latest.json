@@ -1,6 +1,42 @@
 [
   {
     "game": "Daily 4",
+    "draw_date": "2026-12-31",
+    "draw_number": "6801",
+    "digits": [
+      6,
+      7,
+      6,
+      4
+    ],
+    "session": "evening",
+    "tiers": [
+      {
+        "label": "Straight",
+        "winners": 4,
+        "prize": "$5,316"
+      },
+      {
+        "label": "Box",
+        "winners": 18,
+        "prize": "$424"
+      },
+      {
+        "label": "Straight and Box",
+        "winners": 5,
+        "prize": "$2,870"
+      },
+      {
+        "label": "Box Only",
+        "winners": 50,
+        "prize": "$212"
+      }
+    ],
+    "fetched_at": "2027-01-01T02:53:00.918067+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-4"
+  },
+  {
+    "game": "Daily 4",
     "draw_date": "2026-12-30",
     "draw_number": "6800",
     "digits": [
