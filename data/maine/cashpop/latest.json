@@ -1,6 +1,13 @@
 [
   {
     "session": "early_bird",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      14
+    ]
+  },
+  {
+    "session": "early_bird",
     "draw_date": "2026-12-31",
     "numbers": [
       12
@@ -690,13 +697,6 @@
     "draw_date": "2026-11-05",
     "numbers": [
       8
-    ]
-  },
-  {
-    "session": "early_bird",
-    "draw_date": "2026-11-04",
-    "numbers": [
-      14
     ]
   }
 ]
