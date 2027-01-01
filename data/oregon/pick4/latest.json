@@ -1,6 +1,21 @@
 [
   {
     "draw_date": "2026-12-31",
+    "session": "10pm",
+    "digits": [
+      "2",
+      "6",
+      "9",
+      "6"
+    ],
+    "next_draw_date": "2027-01-01",
+    "next_session": "1pm",
+    "draw_number": 37018,
+    "fetched_at": "2027-01-01T06:19:55.277605+00:00",
+    "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
+  },
+  {
+    "draw_date": "2026-12-31",
     "session": "7pm",
     "digits": [
       "1",
@@ -1363,19 +1378,6 @@
     ],
     "draw_number": 36771,
     "fetched_at": "2026-10-31T22:51:59.633522+00:00",
-    "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
-  },
-  {
-    "draw_date": "2026-10-30",
-    "session": "10pm",
-    "digits": [
-      "9",
-      "3",
-      "3",
-      "6"
-    ],
-    "draw_number": 36770,
-    "fetched_at": "2026-10-31T19:49:56.004506+00:00",
     "source_url": "https://api2.oregonlottery.org/drawresults/MostRecentDraws"
   }
 ]
