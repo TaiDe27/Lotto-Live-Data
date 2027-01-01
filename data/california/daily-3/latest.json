@@ -27,6 +27,19 @@
   },
   {
     "game": "Daily 3",
+    "draw_date": "2027-01-01",
+    "session": "midday",
+    "draw_number": "21506",
+    "digits": [
+      1,
+      8,
+      8
+    ],
+    "fetched_at": "2027-01-01T21:20:58.457025+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-3"
+  },
+  {
+    "game": "Daily 3",
     "draw_date": "2026-12-31",
     "session": "evening",
     "draw_number": "21505",
@@ -35,7 +48,7 @@
       8,
       6
     ],
-    "fetched_at": "2027-01-01T09:10:56.506530+00:00",
+    "fetched_at": "2027-01-01T21:20:58.457157+00:00",
     "source_url": "https://www.calottery.com/en/draw-games/daily-3"
   },
   {
