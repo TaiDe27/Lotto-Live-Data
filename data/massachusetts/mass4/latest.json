@@ -1,6 +1,18 @@
 [
   {
     "game": "mass_4",
+    "draw_date": "2026-12-31",
+    "digits": [
+      2,
+      5,
+      3,
+      8
+    ],
+    "fetched_at": "2027-01-01T08:41:00.298465+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results"
+  },
+  {
+    "game": "mass_4",
     "draw_date": "2026-12-30",
     "digits": [
       8,
