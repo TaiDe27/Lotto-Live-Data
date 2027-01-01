@@ -2,6 +2,21 @@
   {
     "game": "Pick 4",
     "draw_date": "2026-12-31",
+    "session": "evening",
+    "digits": [
+      5,
+      7,
+      0,
+      2
+    ],
+    "next_draw_date": "2027-01-01",
+    "next_session": "midday",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
+    "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
+  },
+  {
+    "game": "Pick 4",
+    "draw_date": "2026-12-31",
     "session": "midday",
     "digits": [
       5,
@@ -11,7 +26,7 @@
     ],
     "next_draw_date": "2026-12-31",
     "next_session": "evening",
-    "fetched_at": "2027-01-01T02:26:57.882630+00:00",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   },
   {
@@ -26,7 +41,7 @@
     ],
     "next_draw_date": "2026-12-31",
     "next_session": "midday",
-    "fetched_at": "2027-01-01T02:26:57.882630+00:00",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   },
   {
@@ -41,7 +56,7 @@
     ],
     "next_draw_date": "2026-12-30",
     "next_session": "evening",
-    "fetched_at": "2027-01-01T02:26:57.882630+00:00",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   },
   {
@@ -56,7 +71,7 @@
     ],
     "next_draw_date": "2026-12-30",
     "next_session": "midday",
-    "fetched_at": "2027-01-01T02:26:57.882630+00:00",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   },
   {
@@ -71,7 +86,7 @@
     ],
     "next_draw_date": "2026-12-29",
     "next_session": "evening",
-    "fetched_at": "2027-01-01T02:26:57.882630+00:00",
+    "fetched_at": "2027-01-01T02:46:58.582757+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   },
   {
@@ -1482,21 +1497,6 @@
     "next_draw_date": "2026-10-12",
     "next_session": "evening",
     "fetched_at": "2026-10-15T19:23:00.922848+00:00",
-    "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
-  },
-  {
-    "game": "Pick 4",
-    "draw_date": "2026-10-11",
-    "session": "evening",
-    "digits": [
-      4,
-      9,
-      3,
-      7
-    ],
-    "next_draw_date": "2026-10-12",
-    "next_session": "midday",
-    "fetched_at": "2026-10-15T02:27:02.376101+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/25/drawings"
   }
 ]
