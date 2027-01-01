@@ -1,6 +1,22 @@
 [
   {
     "game": "Multi-Match",
+    "draw_date": "2026-12-31",
+    "numbers": [
+      2,
+      3,
+      16,
+      20,
+      23,
+      32
+    ],
+    "jackpot_amount": null,
+    "next_draw_date": "2027-12-31",
+    "fetched_at": "2027-01-01T01:19:03.324118+00:00",
+    "source_url": "https://www.mdlottery.com/games/multi-match/"
+  },
+  {
+    "game": "Multi-Match",
     "draw_date": "2026-12-28",
     "numbers": [
       11,
