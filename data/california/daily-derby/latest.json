@@ -1,6 +1,63 @@
 [
   {
     "game": "Daily Derby",
+    "draw_date": "2026-12-31",
+    "draw_number": "10573",
+    "first_place": "12 - Lucky Charms",
+    "second_place": "11 - Money Bags",
+    "third_place": "08 - Gorgeous George",
+    "derby_positions": [
+      12,
+      11,
+      8
+    ],
+    "race_time": "1:42.67",
+    "tiers": [
+      {
+        "label": "Grand Prize",
+        "winners": 0,
+        "prize": "$124,149"
+      },
+      {
+        "label": "Exacta / RT",
+        "winners": 0,
+        "prize": "$62"
+      },
+      {
+        "label": "Win / RT",
+        "winners": 5,
+        "prize": "$46"
+      },
+      {
+        "label": "Race Time",
+        "winners": 43,
+        "prize": "$43"
+      },
+      {
+        "label": "Trifecta",
+        "winners": 39,
+        "prize": "$381"
+      },
+      {
+        "label": "Exacta",
+        "winners": 333,
+        "prize": "$19"
+      },
+      {
+        "label": "Win",
+        "winners": 3101,
+        "prize": "$3"
+      }
+    ],
+    "grand_prize_winners": 0,
+    "grand_prize_amount": "$124,149",
+    "next_draw_date": "2027-01-01",
+    "next_jackpot_estimate": "$125,000",
+    "fetched_at": "2027-01-01T02:56:59.423043+00:00",
+    "source_url": "https://www.calottery.com/en/draw-games/daily-derby"
+  },
+  {
+    "game": "Daily Derby",
     "draw_date": "2026-12-30",
     "draw_number": "10572",
     "first_place": "11 - Money Bags",
