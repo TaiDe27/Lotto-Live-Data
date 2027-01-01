@@ -1,18 +1,18 @@
 [
   {
-    "draw_date": "2026-12-30",
+    "draw_date": "2026-12-31",
     "session": "night",
     "digits": [
+      "9",
+      "6",
       "2",
-      "8",
-      "4",
-      "3"
+      "2"
     ],
     "wild_ball": 9,
     "next_draw_date": "2026-12-31",
     "next_session": "night",
-    "drawing_number": 6942,
-    "fetched_at": "2026-12-31T18:51:01.769660+00:00",
+    "drawing_number": 6943,
+    "fetched_at": "2027-01-01T00:41:03.198947+00:00",
     "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing"
   },
   {
@@ -28,6 +28,22 @@
     "next_draw_date": "2026-12-31",
     "next_session": "night",
     "drawing_number": 4154,
+    "fetched_at": "2027-01-01T00:41:03.198947+00:00",
+    "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing"
+  },
+  {
+    "draw_date": "2026-12-30",
+    "session": "night",
+    "digits": [
+      "2",
+      "8",
+      "4",
+      "3"
+    ],
+    "wild_ball": 9,
+    "next_draw_date": "2026-12-31",
+    "next_session": "night",
+    "drawing_number": 6942,
     "fetched_at": "2026-12-31T18:51:01.769660+00:00",
     "source_url": "https://wordpresswebapi.azurewebsites.net/api/ElectronicDrawing"
   },
