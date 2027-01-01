@@ -2,13 +2,25 @@
   {
     "game": "Pick 3",
     "draw_date": "2026-12-31",
+    "session": "evening",
+    "digits": [
+      0,
+      0,
+      1
+    ],
+    "fetched_at": "2027-01-01T04:21:03.478079+00:00",
+    "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-31",
     "session": "midday",
     "digits": [
       3,
       4,
       8
     ],
-    "fetched_at": "2027-01-01T01:01:19.482086+00:00",
+    "fetched_at": "2027-01-01T04:21:03.478102+00:00",
     "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
   },
   {
@@ -1186,17 +1198,5 @@
     ],
     "fetched_at": "2026-10-14T09:30:20.541694+00:00",
     "source_url": "https://www.lotteryusa.com/kentucky/pick-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-12",
-    "session": "midday",
-    "digits": [
-      8,
-      4,
-      7
-    ],
-    "fetched_at": "2026-10-14T09:30:21.462101+00:00",
-    "source_url": "https://www.lotteryusa.com/kentucky/midday-pick-3/"
   }
 ]
