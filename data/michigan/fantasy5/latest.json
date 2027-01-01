@@ -1,6 +1,21 @@
 [
   {
     "game": "Fantasy 5",
+    "draw_date": "2026-12-31",
+    "numbers": [
+      3,
+      10,
+      15,
+      35,
+      37
+    ],
+    "next_draw_date": "2027-01-01",
+    "next_jackpot_amount": "$110,000",
+    "fetched_at": "2027-01-01T00:51:29.518816+00:00",
+    "source_url": "https://api.michiganlottery.com/api"
+  },
+  {
+    "game": "Fantasy 5",
     "draw_date": "2026-12-30",
     "numbers": [
       2,
@@ -11,7 +26,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:27.779712+00:00",
+    "fetched_at": "2027-01-01T00:51:30.655812+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -26,7 +41,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:28.814675+00:00",
+    "fetched_at": "2027-01-01T00:51:31.779798+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -41,7 +56,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:29.852268+00:00",
+    "fetched_at": "2027-01-01T00:51:32.895285+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -56,7 +71,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:30.892894+00:00",
+    "fetched_at": "2027-01-01T00:51:34.025555+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -71,7 +86,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:31.929759+00:00",
+    "fetched_at": "2027-01-01T00:51:35.137694+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -86,7 +101,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:32.967438+00:00",
+    "fetched_at": "2027-01-01T00:51:36.259224+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -101,7 +116,7 @@
     ],
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": "$110,000",
-    "fetched_at": "2027-01-01T00:46:34.002570+00:00",
+    "fetched_at": "2027-01-01T00:51:37.404825+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   },
   {
@@ -1482,21 +1497,6 @@
     "next_draw_date": "2026-12-23",
     "next_jackpot_amount": "$105,000",
     "fetched_at": "2026-12-23T07:48:37.349228+00:00",
-    "source_url": "https://api.michiganlottery.com/api"
-  },
-  {
-    "game": "Fantasy 5",
-    "draw_date": "2026-09-22",
-    "numbers": [
-      1,
-      6,
-      12,
-      16,
-      17
-    ],
-    "next_draw_date": "2026-12-23",
-    "next_jackpot_amount": "$105,000",
-    "fetched_at": "2026-12-23T07:48:39.661582+00:00",
     "source_url": "https://api.michiganlottery.com/api"
   }
 ]
