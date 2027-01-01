@@ -2,6 +2,16 @@
   {
     "game": "Cash POP",
     "draw_date": "2027-01-01",
+    "session": "afternoon",
+    "numbers": [
+      1
+    ],
+    "fetched_at": "2027-01-01T18:07:56.847153+00:00",
+    "source_url": "https://www.mdlottery.com/games/cash-pop/"
+  },
+  {
+    "game": "Cash POP",
+    "draw_date": "2027-01-01",
     "session": "morning",
     "numbers": [
       10
@@ -987,16 +997,6 @@
       5
     ],
     "fetched_at": "2026-11-01T10:51:02.104164+00:00",
-    "source_url": "https://www.mdlottery.com/games/cash-pop/"
-  },
-  {
-    "game": "Cash POP",
-    "draw_date": "2026-10-31",
-    "session": "evening",
-    "numbers": [
-      6
-    ],
-    "fetched_at": "2026-11-01T01:01:00.554852+00:00",
     "source_url": "https://www.mdlottery.com/games/cash-pop/"
   }
 ]
