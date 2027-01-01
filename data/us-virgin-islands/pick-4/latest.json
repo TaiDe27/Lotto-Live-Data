@@ -1,5 +1,83 @@
 [
   {
+    "draw_date": "2026-12-31",
+    "session": "sunset",
+    "mega_ball_drawn": false,
+    "digits": [
+      3,
+      9,
+      8,
+      2
+    ],
+    "digits_2nd": [
+      6,
+      0,
+      4,
+      4
+    ],
+    "digits_3rd": [
+      1,
+      4,
+      7,
+      1
+    ],
+    "next_draw_date": "2027-01-01",
+    "fetched_at": "2027-01-01T00:13:06.649612+00:00",
+    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
+  },
+  {
+    "draw_date": "2026-12-31",
+    "session": "morning",
+    "mega_ball_drawn": false,
+    "digits": [
+      5,
+      2,
+      8,
+      9
+    ],
+    "digits_2nd": [
+      0,
+      3,
+      7,
+      4
+    ],
+    "digits_3rd": [
+      7,
+      5,
+      1,
+      0
+    ],
+    "next_draw_date": "2027-01-01",
+    "fetched_at": "2027-01-01T00:13:06.649626+00:00",
+    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
+  },
+  {
+    "draw_date": "2026-12-31",
+    "session": "midday",
+    "mega_ball_drawn": false,
+    "digits": [
+      1,
+      0,
+      6,
+      2
+    ],
+    "digits_2nd": [
+      1,
+      9,
+      7,
+      8
+    ],
+    "digits_3rd": [
+      1,
+      2,
+      9,
+      2
+    ],
+    "next_draw_date": "2027-01-01",
+    "fetched_at": "2027-01-01T00:13:06.649622+00:00",
+    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
+  },
+  {
     "draw_date": "2026-12-30",
     "session": "sunset",
     "mega_ball_drawn": false,
@@ -2490,81 +2568,6 @@
       1
     ],
     "fetched_at": "2026-11-02T23:53:07.708957+00:00",
-    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
-  },
-  {
-    "draw_date": "2026-11-01",
-    "session": "morning",
-    "mega_ball_drawn": true,
-    "digits": [
-      5,
-      4,
-      0,
-      1
-    ],
-    "digits_2nd": [
-      3,
-      1,
-      6,
-      7
-    ],
-    "digits_3rd": [
-      6,
-      6,
-      1,
-      2
-    ],
-    "fetched_at": "2026-11-02T23:53:07.708962+00:00",
-    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
-  },
-  {
-    "draw_date": "2026-11-01",
-    "session": "midday",
-    "mega_ball_drawn": false,
-    "digits": [
-      3,
-      0,
-      4,
-      2
-    ],
-    "digits_2nd": [
-      4,
-      3,
-      3,
-      1
-    ],
-    "digits_3rd": [
-      9,
-      4,
-      5,
-      7
-    ],
-    "fetched_at": "2026-11-02T23:53:07.708960+00:00",
-    "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
-  },
-  {
-    "draw_date": "2026-11-01",
-    "session": "evening",
-    "mega_ball_drawn": false,
-    "digits": [
-      3,
-      4,
-      4,
-      0
-    ],
-    "digits_2nd": [
-      4,
-      7,
-      7,
-      0
-    ],
-    "digits_3rd": [
-      4,
-      0,
-      0,
-      5
-    ],
-    "fetched_at": "2026-11-02T23:53:07.708942+00:00",
     "source_url": "https://www.thecaribbeanlottery.com/games/pick-4"
   }
 ]
