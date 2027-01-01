@@ -1,6 +1,22 @@
 [
   {
     "game": "Cash 5",
+    "draw_date": "2026-12-31",
+    "numbers": [
+      22,
+      23,
+      25,
+      28,
+      30
+    ],
+    "jackpot_amount": 20000,
+    "fetched_at": "2027-01-01T03:18:56.432041+00:00",
+    "source_url": "https://www.coloradolottery.com/en/games/cash5/",
+    "next_draw_date": "2027-01-01",
+    "next_jackpot_amount": 20000
+  },
+  {
+    "game": "Cash 5",
     "draw_date": "2026-12-30",
     "numbers": [
       2,
