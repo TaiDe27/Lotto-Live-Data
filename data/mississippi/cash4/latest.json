@@ -1,5 +1,20 @@
 [
   {
+    "draw_date": "2027-01-01",
+    "session": "midday",
+    "numbers": [
+      0,
+      7,
+      5,
+      1
+    ],
+    "fireball": 8,
+    "fetched_at": "2027-01-01T20:51:07.953288+00:00",
+    "source_url": "https://www.mslottery.com/games/cash-4/",
+    "next_draw_date": "2027-01-01",
+    "next_session": "evening"
+  },
+  {
     "draw_date": "2026-12-31",
     "session": "evening",
     "numbers": [
@@ -9,10 +24,10 @@
       7
     ],
     "fireball": 8,
-    "fetched_at": "2027-01-01T10:10:59.754221+00:00",
+    "fetched_at": "2027-01-01T20:51:07.953434+00:00",
     "source_url": "https://www.mslottery.com/games/cash-4/",
     "next_draw_date": "2027-01-01",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-31",

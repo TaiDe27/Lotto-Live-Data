@@ -1,15 +1,27 @@
 [
   {
+    "draw_date": "2027-01-01",
+    "session": "midday",
+    "numbers": [
+      1
+    ],
+    "fireball": null,
+    "fetched_at": "2027-01-01T20:51:08.967328+00:00",
+    "source_url": "https://www.mslottery.com/games/cash-pop/",
+    "next_draw_date": "2027-01-01",
+    "next_session": "evening"
+  },
+  {
     "draw_date": "2026-12-31",
     "session": "evening",
     "numbers": [
       5
     ],
     "fireball": null,
-    "fetched_at": "2027-01-01T10:11:00.746513+00:00",
+    "fetched_at": "2027-01-01T20:51:08.967431+00:00",
     "source_url": "https://www.mslottery.com/games/cash-pop/",
     "next_draw_date": "2027-01-01",
-    "next_session": "midday"
+    "next_session": "evening"
   },
   {
     "draw_date": "2026-12-31",
