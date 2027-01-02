@@ -1,6 +1,19 @@
 [
   {
     "game": "the_numbers_game",
+    "draw_date": "2027-01-02",
+    "digits": [
+      5,
+      2,
+      2,
+      0
+    ],
+    "fetched_at": "2027-01-02T19:21:06.901580+00:00",
+    "source_url": "https://www.masslottery.com/api/v1/draw-results",
+    "session": "midday"
+  },
+  {
+    "game": "the_numbers_game",
     "draw_date": "2027-01-01",
     "digits": [
       3,
