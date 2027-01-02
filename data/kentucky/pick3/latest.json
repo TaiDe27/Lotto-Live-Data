@@ -1,6 +1,18 @@
 [
   {
     "game": "Pick 3",
+    "draw_date": "2027-01-02",
+    "session": "midday",
+    "digits": [
+      5,
+      7,
+      4
+    ],
+    "fetched_at": "2027-01-02T18:41:01.304093+00:00",
+    "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
+  },
+  {
+    "game": "Pick 3",
     "draw_date": "2027-01-01",
     "session": "evening",
     "digits": [
@@ -8,7 +20,7 @@
       3,
       3
     ],
-    "fetched_at": "2027-01-02T10:40:58.867301+00:00",
+    "fetched_at": "2027-01-02T18:41:01.304115+00:00",
     "source_url": "https://www.kylottery.com/webhandlers/WinningNumbers.xhtml"
   },
   {
@@ -1185,18 +1197,6 @@
       3
     ],
     "fetched_at": "2026-10-14T09:30:20.540575+00:00",
-    "source_url": "https://www.lotteryusa.com/kentucky/pick-3/"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-06",
-    "session": "evening",
-    "digits": [
-      0,
-      8,
-      0
-    ],
-    "fetched_at": "2026-10-14T09:30:20.540947+00:00",
     "source_url": "https://www.lotteryusa.com/kentucky/pick-3/"
   }
 ]
