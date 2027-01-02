@@ -1,6 +1,23 @@
 [
   {
     "game": "Fantasy 5",
+    "draw_date": "2027-01-01",
+    "numbers": [
+      16,
+      24,
+      25,
+      28,
+      35
+    ],
+    "jackpot_amount": 54000,
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": 55000,
+    "winners_by_division": {},
+    "fetched_at": "2027-01-02T02:42:58.079620+00:00",
+    "source_url": "https://api.arizonalottery.com/v2/drawgames/4/drawings"
+  },
+  {
+    "game": "Fantasy 5",
     "draw_date": "2026-12-31",
     "numbers": [
       8,
