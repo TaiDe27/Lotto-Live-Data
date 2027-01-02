@@ -1,6 +1,19 @@
 [
   {
     "game": "Play 4",
+    "draw_date": "2027-01-02",
+    "session": "day",
+    "digits": [
+      7,
+      0,
+      1,
+      1
+    ],
+    "fetched_at": "2027-01-02T19:21:02.063120+00:00",
+    "source_url": "https://www.delottery.com/Drawing-Games/Play-4"
+  },
+  {
+    "game": "Play 4",
     "draw_date": "2027-01-01",
     "session": "night",
     "digits": [
@@ -9,7 +22,7 @@
       3,
       6
     ],
-    "fetched_at": "2027-01-02T07:39:58.315458+00:00",
+    "fetched_at": "2027-01-02T19:21:02.063345+00:00",
     "source_url": "https://www.delottery.com/Drawing-Games/Play-4"
   },
   {
