@@ -1,5 +1,19 @@
 [
   {
+    "draw_date": "2027-01-01",
+    "numbers": [
+      5,
+      15,
+      21,
+      29,
+      36
+    ],
+    "fetched_at": "2027-01-02T04:41:26.634842+00:00",
+    "source_url": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=hit5",
+    "next_draw_date": "2027-01-02",
+    "next_jackpot_amount": "$230,000"
+  },
+  {
     "draw_date": "2026-12-31",
     "numbers": [
       6,
@@ -8,9 +22,8 @@
       28,
       35
     ],
-    "fetched_at": "2027-01-02T04:21:12.975296+00:00",
-    "source_url": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=hit5",
-    "next_jackpot_amount": "$195,000"
+    "fetched_at": "2027-01-02T04:41:26.634855+00:00",
+    "source_url": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=hit5"
   },
   {
     "draw_date": "2026-12-30",
@@ -21,7 +34,7 @@
       28,
       33
     ],
-    "fetched_at": "2027-01-02T04:21:12.975312+00:00",
+    "fetched_at": "2027-01-02T04:41:26.634857+00:00",
     "source_url": "https://walottery.com/WinningNumbers/PastDrawings.aspx?gamename=hit5"
   },
   {
