@@ -1,6 +1,18 @@
 [
   {
     "game": "Pick 3",
+    "draw_date": "2027-01-01",
+    "session": "evening",
+    "digits": [
+      7,
+      7,
+      5
+    ],
+    "fetched_at": "2027-01-02T04:21:01.262793+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
+  },
+  {
+    "game": "Pick 3",
     "draw_date": "2026-12-31",
     "session": "evening",
     "digits": [
@@ -8,7 +20,7 @@
       0,
       3
     ],
-    "fetched_at": "2027-01-02T01:01:15.022774+00:00",
+    "fetched_at": "2027-01-02T04:21:01.262917+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -20,7 +32,7 @@
       0,
       3
     ],
-    "fetched_at": "2027-01-02T01:01:15.022923+00:00",
+    "fetched_at": "2027-01-02T04:21:01.262974+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -32,7 +44,7 @@
       3,
       8
     ],
-    "fetched_at": "2027-01-02T01:01:15.022978+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263015+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -44,7 +56,7 @@
       8,
       3
     ],
-    "fetched_at": "2027-01-02T01:01:15.023021+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263053+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -56,7 +68,7 @@
       3,
       9
     ],
-    "fetched_at": "2027-01-02T01:01:15.023062+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263088+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -68,7 +80,7 @@
       1,
       6
     ],
-    "fetched_at": "2027-01-02T01:01:15.023101+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263121+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -80,7 +92,7 @@
       3,
       9
     ],
-    "fetched_at": "2027-01-02T01:01:15.023136+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263152+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -92,7 +104,7 @@
       1,
       8
     ],
-    "fetched_at": "2027-01-02T01:01:15.023173+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263182+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   },
   {
@@ -104,8 +116,128 @@
       6,
       2
     ],
-    "fetched_at": "2027-01-02T01:01:15.023207+00:00",
+    "fetched_at": "2027-01-02T04:21:01.263214+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2027-01-01",
+    "session": "midday",
+    "digits": [
+      5,
+      3,
+      1
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601082+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-31",
+    "session": "midday",
+    "digits": [
+      6,
+      8,
+      9
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601149+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-30",
+    "session": "midday",
+    "digits": [
+      6,
+      7,
+      3
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601186+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-29",
+    "session": "midday",
+    "digits": [
+      6,
+      0,
+      9
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601219+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-28",
+    "session": "midday",
+    "digits": [
+      3,
+      5,
+      8
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601250+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-27",
+    "session": "midday",
+    "digits": [
+      8,
+      1,
+      4
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601281+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-26",
+    "session": "midday",
+    "digits": [
+      4,
+      1,
+      6
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601311+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-25",
+    "session": "midday",
+    "digits": [
+      6,
+      7,
+      2
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601341+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-24",
+    "session": "midday",
+    "digits": [
+      0,
+      7,
+      6
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601372+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2026-12-23",
+    "session": "midday",
+    "digits": [
+      7,
+      8,
+      2
+    ],
+    "fetched_at": "2027-01-02T04:21:01.601404+00:00",
+    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
   },
   {
     "game": "Pick 3",
@@ -118,126 +250,6 @@
     ],
     "fetched_at": "2027-01-02T01:01:15.023241+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2027-01-01",
-    "session": "midday",
-    "digits": [
-      5,
-      3,
-      1
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587084+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-31",
-    "session": "midday",
-    "digits": [
-      6,
-      8,
-      9
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587144+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-30",
-    "session": "midday",
-    "digits": [
-      6,
-      7,
-      3
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587179+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-29",
-    "session": "midday",
-    "digits": [
-      6,
-      0,
-      9
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587214+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-28",
-    "session": "midday",
-    "digits": [
-      3,
-      5,
-      8
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587245+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-27",
-    "session": "midday",
-    "digits": [
-      8,
-      1,
-      4
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587277+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-26",
-    "session": "midday",
-    "digits": [
-      4,
-      1,
-      6
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587306+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-25",
-    "session": "midday",
-    "digits": [
-      6,
-      7,
-      2
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587335+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-24",
-    "session": "midday",
-    "digits": [
-      0,
-      7,
-      6
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587364+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-12-23",
-    "session": "midday",
-    "digits": [
-      7,
-      8,
-      2
-    ],
-    "fetched_at": "2027-01-02T01:01:15.587393+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
   },
   {
     "game": "Pick 3",
@@ -1186,17 +1198,5 @@
     ],
     "fetched_at": "2026-11-03T10:40:58.348057+00:00",
     "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3MWin.aspx"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-23",
-    "session": "evening",
-    "digits": [
-      8,
-      2,
-      6
-    ],
-    "fetched_at": "2026-11-03T01:01:01.921584+00:00",
-    "source_url": "https://www.ialottery.com/Pages/Games-Online/Pick3Win.aspx"
   }
 ]
