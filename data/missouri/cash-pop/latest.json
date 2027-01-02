@@ -1,5 +1,60 @@
 [
   {
+    "draw_date": "2027-01-02",
+    "session": "early_bird",
+    "numbers": [
+      7
+    ],
+    "fetched_at": "2027-01-02T14:21:05.070747+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "late_morning"
+  },
+  {
+    "draw_date": "2027-01-02",
+    "session": "night_owl",
+    "numbers": [
+      6
+    ],
+    "fetched_at": "2027-01-02T14:21:05.070747+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "late_morning"
+  },
+  {
+    "draw_date": "2027-01-02",
+    "session": "prime_time",
+    "numbers": [
+      8
+    ],
+    "fetched_at": "2027-01-02T14:21:05.070747+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "late_morning"
+  },
+  {
+    "draw_date": "2027-01-02",
+    "session": "matinee",
+    "numbers": [
+      4
+    ],
+    "fetched_at": "2027-01-02T14:21:05.070747+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "late_morning"
+  },
+  {
+    "draw_date": "2027-01-02",
+    "session": "late_morning",
+    "numbers": [
+      1
+    ],
+    "fetched_at": "2027-01-02T14:21:05.070747+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "late_morning"
+  },
+  {
     "draw_date": "2027-01-01",
     "session": "night_owl",
     "numbers": [
@@ -982,51 +1037,6 @@
       8
     ],
     "fetched_at": "2026-11-10T09:40:10.120124+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
-  },
-  {
-    "draw_date": "2026-11-09",
-    "session": "late_morning",
-    "numbers": [
-      9
-    ],
-    "fetched_at": "2026-11-10T09:40:10.120124+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
-  },
-  {
-    "draw_date": "2026-11-09",
-    "session": "early_bird",
-    "numbers": [
-      3
-    ],
-    "fetched_at": "2026-11-10T09:40:10.120124+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
-  },
-  {
-    "draw_date": "2026-11-08",
-    "session": "night_owl",
-    "numbers": [
-      8
-    ],
-    "fetched_at": "2026-11-09T09:40:01.526248+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
-  },
-  {
-    "draw_date": "2026-11-08",
-    "session": "prime_time",
-    "numbers": [
-      13
-    ],
-    "fetched_at": "2026-11-09T09:40:01.526248+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
-  },
-  {
-    "draw_date": "2026-11-08",
-    "session": "matinee",
-    "numbers": [
-      11
-    ],
-    "fetched_at": "2026-11-09T09:40:01.526248+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do"
   }
 ]
