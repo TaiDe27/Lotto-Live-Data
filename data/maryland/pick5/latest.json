@@ -1,6 +1,20 @@
 [
   {
     "game": "Pick 5 (Midday)",
+    "draw_date": "2027-01-02",
+    "session": "midday",
+    "digits": [
+      1,
+      0,
+      2,
+      7,
+      1
+    ],
+    "fetched_at": "2027-01-02T17:48:56.106701+00:00",
+    "source_url": "https://www.mdlottery.com/games/pick-3-pick-4-pick-5/"
+  },
+  {
+    "game": "Pick 5 (Midday)",
     "draw_date": "2027-01-01",
     "session": "midday",
     "digits": [
@@ -1383,20 +1397,6 @@
       7
     ],
     "fetched_at": "2026-10-14T09:34:14.499167+00:00",
-    "source_url": "https://www.lotteryusa.com/maryland/midday-pick-5/"
-  },
-  {
-    "game": "Pick 5 (Midday)",
-    "draw_date": "2026-10-06",
-    "session": "midday",
-    "digits": [
-      9,
-      4,
-      8,
-      3,
-      0
-    ],
-    "fetched_at": "2026-10-14T09:34:14.499921+00:00",
     "source_url": "https://www.lotteryusa.com/maryland/midday-pick-5/"
   }
 ]
