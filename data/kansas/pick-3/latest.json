@@ -2,13 +2,25 @@
   {
     "game": "Pick 3",
     "draw_date": "2027-01-01",
+    "session": "evening",
+    "digits": [
+      5,
+      9,
+      1
+    ],
+    "fetched_at": "2027-01-02T03:30:58.485367+00:00",
+    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
+  },
+  {
+    "game": "Pick 3",
+    "draw_date": "2027-01-01",
     "session": "midday",
     "digits": [
       1,
       0,
       4
     ],
-    "fetched_at": "2027-01-02T01:50:56.840544+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331811+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -20,7 +32,7 @@
       0,
       4
     ],
-    "fetched_at": "2027-01-02T01:50:57.050143+00:00",
+    "fetched_at": "2027-01-02T03:30:58.485378+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -32,7 +44,7 @@
       5,
       2
     ],
-    "fetched_at": "2027-01-02T01:50:56.840564+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331828+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -44,7 +56,7 @@
       0,
       2
     ],
-    "fetched_at": "2027-01-02T01:50:57.050161+00:00",
+    "fetched_at": "2027-01-02T03:30:58.485382+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -56,7 +68,7 @@
       1,
       5
     ],
-    "fetched_at": "2027-01-02T01:50:56.840572+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331834+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -68,7 +80,7 @@
       6,
       5
     ],
-    "fetched_at": "2027-01-02T01:50:57.050166+00:00",
+    "fetched_at": "2027-01-02T03:30:58.485386+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -80,7 +92,7 @@
       7,
       2
     ],
-    "fetched_at": "2027-01-02T01:50:56.840576+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331838+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -92,7 +104,7 @@
       0,
       3
     ],
-    "fetched_at": "2027-01-02T01:50:57.050170+00:00",
+    "fetched_at": "2027-01-02T03:30:58.485388+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -104,7 +116,7 @@
       5,
       0
     ],
-    "fetched_at": "2027-01-02T01:50:56.840580+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331841+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -116,7 +128,7 @@
       2,
       3
     ],
-    "fetched_at": "2027-01-02T01:50:57.050174+00:00",
+    "fetched_at": "2027-01-02T03:30:58.485392+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -128,7 +140,7 @@
       5,
       8
     ],
-    "fetched_at": "2027-01-02T01:50:56.840585+00:00",
+    "fetched_at": "2027-01-02T03:30:58.331846+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   },
   {
@@ -1186,17 +1198,5 @@
     ],
     "fetched_at": "2026-10-22T08:50:56.262839+00:00",
     "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=9&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
-  },
-  {
-    "game": "Pick 3",
-    "draw_date": "2026-10-15",
-    "session": "evening",
-    "digits": [
-      0,
-      6,
-      4
-    ],
-    "fetched_at": "2026-10-22T00:50:56.412075+00:00",
-    "source_url": "https://gateway-web.loyalty.playonkansas.com/services/jackpot/api/v1/jackpot-results?gameId=10&jackpotStatus=COMPLETE&page=0&size=6&sort=externalId,drawDate,desc&doublePlay=FALSE"
   }
 ]
