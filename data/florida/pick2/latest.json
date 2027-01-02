@@ -1,6 +1,30 @@
 [
   {
     "game": "PICK 2",
+    "draw_date": "2027-01-01",
+    "digits": [
+      8,
+      3
+    ],
+    "fetched_at": "2027-01-02T03:06:03.856726+00:00",
+    "source_url": "https://floridalottery.com/",
+    "fireball": 1,
+    "session": "midday"
+  },
+  {
+    "game": "PICK 2",
+    "draw_date": "2027-01-01",
+    "digits": [
+      4,
+      6
+    ],
+    "fetched_at": "2027-01-02T03:06:03.856726+00:00",
+    "source_url": "https://floridalottery.com/",
+    "fireball": 7,
+    "session": "evening"
+  },
+  {
+    "game": "PICK 2",
     "draw_date": "2026-12-31",
     "digits": [
       3,
@@ -22,18 +46,6 @@
     "source_url": "https://floridalottery.com/",
     "fireball": 4,
     "session": "evening"
-  },
-  {
-    "game": "PICK 2",
-    "draw_date": "2027-01-01",
-    "digits": [
-      8,
-      3
-    ],
-    "fetched_at": "2027-01-02T01:10:57.527100+00:00",
-    "source_url": "https://floridalottery.com/",
-    "fireball": 1,
-    "session": "midday"
   },
   {
     "game": "PICK 2",
