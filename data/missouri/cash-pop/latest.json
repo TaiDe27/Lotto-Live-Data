@@ -1,14 +1,25 @@
 [
   {
     "draw_date": "2027-01-02",
+    "session": "late_morning",
+    "numbers": [
+      8
+    ],
+    "fetched_at": "2027-01-02T17:21:20.262727+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-02",
+    "next_session": "matinee"
+  },
+  {
+    "draw_date": "2027-01-02",
     "session": "early_bird",
     "numbers": [
       7
     ],
-    "fetched_at": "2027-01-02T14:51:03.046414+00:00",
+    "fetched_at": "2027-01-02T17:21:20.262727+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-02",
-    "next_session": "late_morning"
+    "next_session": "matinee"
   },
   {
     "draw_date": "2027-01-02",
@@ -16,10 +27,10 @@
     "numbers": [
       6
     ],
-    "fetched_at": "2027-01-02T14:51:03.046414+00:00",
+    "fetched_at": "2027-01-02T17:21:20.262727+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-02",
-    "next_session": "late_morning"
+    "next_session": "matinee"
   },
   {
     "draw_date": "2027-01-02",
@@ -27,10 +38,10 @@
     "numbers": [
       8
     ],
-    "fetched_at": "2027-01-02T14:51:03.046414+00:00",
+    "fetched_at": "2027-01-02T17:21:20.262727+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-02",
-    "next_session": "late_morning"
+    "next_session": "matinee"
   },
   {
     "draw_date": "2027-01-02",
@@ -38,21 +49,10 @@
     "numbers": [
       4
     ],
-    "fetched_at": "2027-01-02T14:51:03.046414+00:00",
+    "fetched_at": "2027-01-02T17:21:20.262727+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-02",
-    "next_session": "late_morning"
-  },
-  {
-    "draw_date": "2027-01-02",
-    "session": "late_morning",
-    "numbers": [
-      1
-    ],
-    "fetched_at": "2027-01-02T14:51:03.046414+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
-    "next_draw_date": "2027-01-02",
-    "next_session": "late_morning"
+    "next_session": "matinee"
   },
   {
     "draw_date": "2027-01-01",
