@@ -12,8 +12,14 @@
     "jackpot_amount": 53000,
     "next_draw_date": "2027-01-01",
     "next_jackpot_amount": 54000,
-    "winners_by_division": {},
-    "fetched_at": "2027-01-01T08:43:19.455558+00:00",
+    "winners_by_division": {
+      "division1": 3708,
+      "division2": 339,
+      "division3": 8,
+      "division4": 344,
+      "division5": 48
+    },
+    "fetched_at": "2027-01-02T02:22:58.341286+00:00",
     "source_url": "https://api.arizonalottery.com/v2/drawgames/4/drawings"
   },
   {
