@@ -1,14 +1,25 @@
 [
   {
     "draw_date": "2027-01-01",
+    "session": "prime_time",
+    "numbers": [
+      8
+    ],
+    "fetched_at": "2027-01-02T01:21:00.229683+00:00",
+    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
+    "next_draw_date": "2027-01-01",
+    "next_session": "night_owl"
+  },
+  {
+    "draw_date": "2027-01-01",
     "session": "matinee",
     "numbers": [
       4
     ],
-    "fetched_at": "2027-01-01T23:41:16.283967+00:00",
+    "fetched_at": "2027-01-02T01:21:00.229683+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-01",
-    "next_session": "prime_time"
+    "next_session": "night_owl"
   },
   {
     "draw_date": "2027-01-01",
@@ -16,10 +27,10 @@
     "numbers": [
       1
     ],
-    "fetched_at": "2027-01-01T23:41:16.283967+00:00",
+    "fetched_at": "2027-01-02T01:21:00.229683+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-01",
-    "next_session": "prime_time"
+    "next_session": "night_owl"
   },
   {
     "draw_date": "2027-01-01",
@@ -27,10 +38,10 @@
     "numbers": [
       14
     ],
-    "fetched_at": "2027-01-01T23:41:16.283967+00:00",
+    "fetched_at": "2027-01-02T01:21:00.229683+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-01",
-    "next_session": "prime_time"
+    "next_session": "night_owl"
   },
   {
     "draw_date": "2027-01-01",
@@ -38,21 +49,10 @@
     "numbers": [
       4
     ],
-    "fetched_at": "2027-01-01T23:41:16.283967+00:00",
+    "fetched_at": "2027-01-02T01:21:00.229683+00:00",
     "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
     "next_draw_date": "2027-01-01",
-    "next_session": "prime_time"
-  },
-  {
-    "draw_date": "2027-01-01",
-    "session": "prime_time",
-    "numbers": [
-      7
-    ],
-    "fetched_at": "2027-01-01T23:41:16.283967+00:00",
-    "source_url": "https://www.molottery.com/cash-pop/winning-numbers.do",
-    "next_draw_date": "2027-01-01",
-    "next_session": "prime_time"
+    "next_session": "night_owl"
   },
   {
     "draw_date": "2026-12-31",
